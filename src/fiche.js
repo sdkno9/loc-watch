@@ -26,6 +26,17 @@ export function analyserFiche(html, adresse) {
   }
   for (const el of doc.querySelectorAll('nav, footer, body > header, [role="navigation"]')) el.remove();
   const zone = doc.querySelector('main') || doc.querySelector('article') || doc.body || doc.documentElement;
+  if (!photo && zone) {
+    // Pas de photo déclarée : première image de la fiche qui n'est ni un logo ni une icône.
+    for (const img of zone.querySelectorAll('img')) {
+      const src = img.getAttribute('src') || img.getAttribute('data-src') || img.getAttribute('data-lazy-src') || '';
+      if (!/\.(jpe?g|webp|png)(\?|$)/i.test(src) || /logo|icon|picto|sprite|avatar|flag|drapeau|marker|pixel/i.test(src)) continue;
+      try {
+        photo = new URL(src, adresse).href;
+        break;
+      } catch {}
+    }
+  }
   let texte = zone ? texteDe(zone) : '';
   if (texte.length < 200 && doc.body) texte = texteDe(doc.body);
   const depart = Math.min(300, Math.floor(texte.length / 3));

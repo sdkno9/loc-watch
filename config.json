@@ -350,7 +350,11 @@
       "pages": 2,
       "paris": true,
       "lien": "/appartement/LPA\\d+",
-      "maxFiches": 60
+      "maxFiches": 60,
+      "photo": {
+        "motif": "LPA(\\d+)",
+        "modele": "https://www.lodgis.com/photos/lpa/ap/$1/G/G11.jpg"
+      }
     },
     {
       "nom": "Paris Attitude (studios 30 m²)",

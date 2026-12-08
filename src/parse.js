@@ -162,14 +162,26 @@ function iso(a, m, j) {
   return `${a}-${String(m).padStart(2, '0')}-${String(j).padStart(2, '0')}`;
 }
 
-/** Mention de disponibilité : l'extrait tel qu'écrit, et la date si elle est lisible. */
+/**
+ * Mention de disponibilité : l'extrait tel qu'écrit, et la date si elle est lisible.
+ * Ne retient qu'une mention qui donne une date ou dit « tout de suite » ; le reste est trop vague pour être affiché.
+ */
 export function disponibilite(texte) {
   const t = norm(texte);
-  const m = t.match(/(?:disponib\w*|available|availability|libre (?:le|au|d[èe]s|imm[ée]diatement|de suite|à partir))[^.|•]{0,70}/i);
-  if (!m) return { extrait: null, date: null, immediate: false };
-  const extrait = m[0].trim();
-  const immediate = /imm[ée]diat|maintenant|de suite|now\b|immediately/i.test(extrait);
-  return { extrait, date: date(extrait), immediate };
+  const re = /(?:disponib\w*|available|availability|libre (?:le|au|d[èe]s|imm[ée]diatement|de suite|à partir))[^.|•]{0,70}/gi;
+  for (const m of t.matchAll(re)) {
+    const extrait = m[0].trim();
+    if (/calendar updated|mis[e]? à jour|calendrier/i.test(extrait)) continue;
+    const tout = extrait.match(/imm[ée]diat\w*|maintenant|de suite|\bnow\b|immediately/i);
+    const quand = date(extrait);
+    if (quand) {
+      // On coupe juste après la date : ce qui suit appartient à une autre rubrique de la page.
+      const annee = extrait.match(/^.*?(?:\d{1,2}[\/.\-]\d{1,2}[\/.\-](?:\d{4}|\d{2})|\d{1,2}(?:er)?\s+[A-Za-zéûÉ]+\.?\s+\d{4})/);
+      return { extrait: (annee ? annee[0] : extrait).trim(), date: quand, immediate: false };
+    }
+    if (tout) return { extrait: extrait.slice(0, tout.index + tout[0].length).trim(), date: null, immediate: true };
+  }
+  return { extrait: null, date: null, immediate: false };
 }
 
 /** Lit d'un coup tout ce qu'on sait tirer d'un texte d'annonce. */

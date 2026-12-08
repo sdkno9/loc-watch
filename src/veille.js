@@ -42,6 +42,13 @@ function ajouterJours(jour, n) {
   return d.toISOString().slice(0, 10);
 }
 
+/** Photo déduite de l'adresse de la fiche, pour un site dont on connaît le rangement des images. */
+function photoPropre(source, url) {
+  if (!source.photo) return null;
+  const m = new RegExp(source.photo.motif).exec(url);
+  return m ? source.photo.modele.replace('$1', m[1]) : null;
+}
+
 function accueil(adresse) {
   try {
     return ['', '/'].includes(new URL(adresse).pathname);
@@ -68,8 +75,8 @@ export async function examinerFiche({ url, carte, infos, entree, source, mode, l
     surface: infos.surface ?? f.surface,
     arr: null,
     meuble: infos.meuble ?? f.meuble,
-    dispo: f.dispo.extrait ? f.dispo.extrait.slice(0, 90) : null,
-    photo: f.photo,
+    dispo: (disponibilite(carte?.texte || '').extrait || f.dispo.extrait || '').slice(0, 90) || null,
+    photo: photoPropre(source, url) || f.photo,
     drapeaux: [],
   };
   // Où est le bien ? On ne croit que la carte, le titre de la fiche et l'adresse de la page ; le reste du texte
