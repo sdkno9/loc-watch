@@ -1,0 +1,72 @@
+name: Veille location
+
+on:
+  schedule:
+    # Toutes les 30 minutes, aux minutes 7 et 37 (le début de l'heure est le moment le plus chargé chez GitHub).
+    - cron: "7,37 * * * *"
+  # Permet aussi de lancer un passage à la main depuis l'onglet Actions.
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Installer Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Installer les bibliothèques
+        run: npm ci
+
+      - name: Retrouver le navigateur déjà téléchargé
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+
+      - name: Installer le navigateur sans écran
+        run: npx playwright install --with-deps chromium
+
+      - name: Vérifications intégrées
+        run: npm test
+
+      - name: Veille
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+        run: node src/main.js
+
+      - name: Enregistrer la mémoire et le compte rendu
+        if: always()
+        env:
+          MANUEL: ${{ github.event_name == 'workflow_dispatch' }}
+        run: |
+          git config user.name "loc-watch"
+          git config user.email "loc-watch@users.noreply.github.com"
+          git add data
+          # Un passage planifié n'enregistre que si la mémoire a changé ; un passage lancé à la main enregistre toujours.
+          if git diff --cached --quiet -- data/etat.json && [ "$MANUEL" != "true" ]; then
+            echo "Mémoire inchangée : rien à enregistrer."
+          elif git diff --cached --quiet; then
+            echo "Rien à enregistrer."
+          else
+            git commit -m "Veille du $(date -u +'%F %H:%M') UTC"
+            git push || (git pull --rebase && git push)
+          fi

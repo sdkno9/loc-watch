@@ -1,0 +1,450 @@
+{
+  "criteres": {
+    "loyerMax": 1300,
+    "surfaceMin": 24,
+    "surfaceMax": 41,
+    "arrondissementsExclus": [
+      10,
+      18,
+      19,
+      20
+    ],
+    "disponibleSousJours": 100
+  },
+  "reglages": {
+    "userAgent": "Mozilla/5.0 (compatible; loc-watch/1.0; +https://github.com/sdkno9/loc-watch)",
+    "jetonRobots": "loc-watch",
+    "delaiMs": 1000,
+    "parallele": 6,
+    "maxFichesParSource": 15,
+    "dureeMaxMinutes": 14,
+    "joursDeSuivi": 45,
+    "joursDeMemoire": 120,
+    "domainesExclus": [
+      "pap.fr",
+      "seloger.com",
+      "123loger.com",
+      "locservice.fr",
+      "inli.fr",
+      "gensdeconfiance.com"
+    ]
+  },
+  "sources": [
+    {
+      "nom": "Cabinet Gerloge",
+      "urls": [
+        "https://cabinetgerloge.com/annonces/location"
+      ]
+    },
+    {
+      "nom": "GTF",
+      "urls": [
+        "https://www.gtf.fr/fr/louer-liste-des-biens?field_ad_type%5Beq%5D=renting"
+      ]
+    },
+    {
+      "nom": "Paris Gestion Immobilier",
+      "urls": [
+        "https://www.paris-gestion-immobilier.com/agence-immobiliere-location-paris-75/"
+      ],
+      "mode": "navigateur"
+    },
+    {
+      "nom": "Agesloc",
+      "urls": [
+        "https://www.agesloc.com/annonces/transaction/Location.html"
+      ]
+    },
+    {
+      "nom": "Léon Immobilier",
+      "urls": [
+        "https://leonimmobilier.fr/louer/"
+      ]
+    },
+    {
+      "nom": "Parisloc",
+      "urls": [
+        "https://www.parisloc.com/"
+      ]
+    },
+    {
+      "nom": "Groupe Thisse",
+      "urls": [
+        "https://www.thisse.com/annonces/transaction/Location.html"
+      ]
+    },
+    {
+      "nom": "Cabinet Roche",
+      "urls": [
+        "https://www.cabinet-roche.fr/location/1"
+      ]
+    },
+    {
+      "nom": "Patrimoine Immo",
+      "urls": [
+        "https://patrimoine-immo.com/louer/"
+      ]
+    },
+    {
+      "nom": "Doly",
+      "urls": [
+        "https://doly.me/louer/"
+      ]
+    },
+    {
+      "nom": "Oqoro",
+      "urls": [
+        "https://www.oqoro.com/locations/paris-75000/page/{p}"
+      ],
+      "pages": 6,
+      "paris": true,
+      "indispo": "Occupé"
+    },
+    {
+      "nom": "Palisseaux Immobilier",
+      "urls": [
+        "https://www.palisseaux-immobilier.fr/fr/locations-biens-immobiliers.htm"
+      ]
+    },
+    {
+      "nom": "Perenium",
+      "urls": [
+        "https://www.perenium.eu/location.php"
+      ]
+    },
+    {
+      "nom": "OYD Gestion",
+      "urls": [
+        "https://oydgestion.fr"
+      ]
+    },
+    {
+      "nom": "Immotec",
+      "urls": [
+        "https://agence-immotec.com/louer/"
+      ]
+    },
+    {
+      "nom": "Cabinet Michou",
+      "urls": [
+        "https://cabinet-michou.vercel.app/annonces"
+      ]
+    },
+    {
+      "nom": "Plusse",
+      "urls": [
+        "https://plusse.co/biens-en-location/locations-paris/locations-paris-disponible/"
+      ]
+    },
+    {
+      "nom": "Marnie Immobilier",
+      "urls": [
+        "https://www.marnieimmobilier.com/annonces/transaction/Location.html"
+      ]
+    },
+    {
+      "nom": "Deseyne",
+      "urls": [
+        "https://www.deseyne.com/nos-biens-location"
+      ]
+    },
+    {
+      "nom": "Samcoger",
+      "urls": [
+        "https://www.samcoger.fr/annonces/transaction/Location.html"
+      ]
+    },
+    {
+      "nom": "Cabinet Courtois",
+      "urls": [
+        "https://www.cabinetcourtois.com/locations"
+      ]
+    },
+    {
+      "nom": "CPAB",
+      "urls": [
+        "https://www.cpab-paris.fr/location"
+      ]
+    },
+    {
+      "nom": "Cogeim",
+      "urls": [
+        "https://www.cogeim.fr/location.php"
+      ]
+    },
+    {
+      "nom": "Sogestim",
+      "urls": [
+        "https://www.sogestim.fr/annonces/transaction/Location.html"
+      ]
+    },
+    {
+      "nom": "Paris Seine Immobilier",
+      "urls": [
+        "https://www.paris-seine-immobilier.com/annonces/transaction/Location.html"
+      ]
+    },
+    {
+      "nom": "Cabinet KMI",
+      "urls": [
+        "https://www.cabinet-kmi.com/louer/"
+      ]
+    },
+    {
+      "nom": "IVA Immo",
+      "urls": [
+        "https://ivaimmo.com/biens"
+      ]
+    },
+    {
+      "nom": "Les Agences de Nohé",
+      "urls": [
+        "https://lesagencesdenohe.com"
+      ]
+    },
+    {
+      "nom": "Cattalan Johnson",
+      "urls": [
+        "https://www.cattalanjohnson.com/fr/recherche.aspx?meuble=-1"
+      ]
+    },
+    {
+      "nom": "Avant-Garde",
+      "urls": [
+        "https://avant-garde.immo/biens/locations"
+      ]
+    },
+    {
+      "nom": "My Apartment in Paris",
+      "urls": [
+        "https://www.my-apartment-in-paris.com/apt/"
+      ]
+    },
+    {
+      "nom": "Foncière 17",
+      "urls": [
+        "https://www.fonciere17.com/location"
+      ],
+      "mode": "navigateur"
+    },
+    {
+      "nom": "STH Immo",
+      "urls": [
+        "https://www.sth-immo.fr/location"
+      ],
+      "mode": "navigateur"
+    },
+    {
+      "nom": "Henri Martin Immobilier",
+      "urls": [
+        "https://henrimartinimmobilier.com/location.html"
+      ],
+      "mode": "navigateur"
+    },
+    {
+      "nom": "Imodirect",
+      "urls": [
+        "https://annonces.imodirect.com/annonces?Search=Paris&BudgetMax=1300"
+      ],
+      "mode": "navigateur"
+    },
+    {
+      "nom": "Manda",
+      "urls": [
+        "https://www.manda.fr/location-immobiliere"
+      ]
+    },
+    {
+      "nom": "CDC Habitat",
+      "urls": [
+        "https://www.cdc-habitat.fr/recherche/location/ile-de-france/paris"
+      ]
+    },
+    {
+      "nom": "LeSiteImmo",
+      "urls": [
+        "https://www.lesiteimmo.com/louer/appartement/paris-75000"
+      ]
+    },
+    {
+      "nom": "Cosy Home",
+      "urls": [
+        {
+          "url": "https://www.cosyhome.net/resultatRef.php",
+          "methode": "POST",
+          "corps": "secteur%5B%5D=paris&meuble=meuble&vide=vide&type=&loyer=1300&surface=24"
+        }
+      ],
+      "mode": "http",
+      "paris": true,
+      "lien": "/detail/appartement/a-louer/"
+    },
+    {
+      "nom": "Lodgis",
+      "urls": [
+        {
+          "url": "https://www.lodgis.com/fr/paris,location-meublee/location-meuble-paris-1_16513.cat.html?order=price&p={p}",
+          "arr": 1
+        },
+        {
+          "url": "https://www.lodgis.com/fr/paris,location-meublee/location-meuble-paris-2_16514.cat.html?order=price&p={p}",
+          "arr": 2
+        },
+        {
+          "url": "https://www.lodgis.com/fr/paris,location-meublee/location-meuble-paris-3_16515.cat.html?order=price&p={p}",
+          "arr": 3
+        },
+        {
+          "url": "https://www.lodgis.com/fr/paris,location-meublee/location-meuble-paris-4_16516.cat.html?order=price&p={p}",
+          "arr": 4
+        },
+        {
+          "url": "https://www.lodgis.com/fr/paris,location-meublee/location-meuble-paris-5_16517.cat.html?order=price&p={p}",
+          "arr": 5
+        },
+        {
+          "url": "https://www.lodgis.com/fr/paris,location-meublee/location-meuble-paris-6_16518.cat.html?order=price&p={p}",
+          "arr": 6
+        },
+        {
+          "url": "https://www.lodgis.com/fr/paris,location-meublee/location-meuble-paris-7_16519.cat.html?order=price&p={p}",
+          "arr": 7
+        },
+        {
+          "url": "https://www.lodgis.com/fr/paris,location-meublee/location-meuble-paris-8_16520.cat.html?order=price&p={p}",
+          "arr": 8
+        },
+        {
+          "url": "https://www.lodgis.com/fr/paris,location-meublee/location-meuble-paris-9_16521.cat.html?order=price&p={p}",
+          "arr": 9
+        },
+        {
+          "url": "https://www.lodgis.com/fr/paris,location-meublee/location-meuble-paris-11_16523.cat.html?order=price&p={p}",
+          "arr": 11
+        },
+        {
+          "url": "https://www.lodgis.com/fr/paris,location-meublee/location-meuble-paris-12_16524.cat.html?order=price&p={p}",
+          "arr": 12
+        },
+        {
+          "url": "https://www.lodgis.com/fr/paris,location-meublee/location-meuble-paris-13_16525.cat.html?order=price&p={p}",
+          "arr": 13
+        },
+        {
+          "url": "https://www.lodgis.com/fr/paris,location-meublee/location-meuble-paris-14_16526.cat.html?order=price&p={p}",
+          "arr": 14
+        },
+        {
+          "url": "https://www.lodgis.com/fr/paris,location-meublee/location-meuble-paris-15_16527.cat.html?order=price&p={p}",
+          "arr": 15
+        },
+        {
+          "url": "https://www.lodgis.com/fr/paris,location-meublee/location-meuble-paris-16_16528.cat.html?order=price&p={p}",
+          "arr": 16
+        },
+        {
+          "url": "https://www.lodgis.com/fr/paris,location-meublee/location-meuble-paris-17_16529.cat.html?order=price&p={p}",
+          "arr": 17
+        }
+      ],
+      "pages": 2,
+      "paris": true,
+      "lien": "/appartement/LPA\\d+"
+    },
+    {
+      "nom": "Paris Attitude (studios 30 m²)",
+      "urls": [
+        "https://www.parisattitude.com/rent-apartment/size/rent-studio-30m2.aspx?p={p}"
+      ],
+      "pages": 5,
+      "paris": true,
+      "lien": ",\\d+\\.aspx"
+    },
+    {
+      "nom": "Paris Attitude (catalogue)",
+      "urls": [
+        "https://www.parisattitude.com/rent-apartment/furnished-rental/index,rentals.aspx?p={p}"
+      ],
+      "pages": 100,
+      "paris": true,
+      "lien": ",\\d+\\.aspx",
+      "toutesLesMinutes": 360
+    },
+    {
+      "nom": "Paris Housing",
+      "urls": [
+        "https://www.paris-housing.com/listings/properties-to-rent/paris/studio?page={p}",
+        {
+          "url": "https://www.paris-housing.com/listings/properties-to-rent/paris/apartment?page={p}",
+          "pages": 10
+        }
+      ],
+      "pages": 3,
+      "paris": true,
+      "lien": "/rent/[a-z]+/\\d+",
+      "toutesLesMinutes": 360
+    },
+    {
+      "nom": "Foncia",
+      "urls": [
+        "https://fr.foncia.com/location/paris-75/appartement"
+      ]
+    },
+    {
+      "nom": "Laforêt",
+      "urls": [
+        "https://www.laforet.com/ville/location-appartement-paris-75000"
+      ]
+    },
+    {
+      "nom": "Orpi",
+      "urls": [
+        "https://www.orpi.com/recherche/rent?transaction=rent&realEstateTypes%5B0%5D=appartement&locations%5B0%5D%5Bvalue%5D=paris&locations%5B0%5D%5Blabel%5D=Paris&maxPrice=1300"
+      ]
+    },
+    {
+      "nom": "Century 21",
+      "urls": [
+        "https://www.century21.fr/annonces/location-appartement/v-paris/"
+      ]
+    },
+    {
+      "nom": "Guy Hoquet",
+      "urls": [
+        "https://www.guy-hoquet.com/location-immobiliere/paris/appartement"
+      ]
+    },
+    {
+      "nom": "Citya",
+      "urls": [
+        "https://www.citya.com/annonces/location/appartement/paris-75"
+      ]
+    },
+    {
+      "nom": "ERA Immobilier",
+      "urls": [
+        "https://www.eraimmobilier.com/location-appartement/ile-de-france-1/paris-80"
+      ]
+    },
+    {
+      "nom": "Oralia",
+      "urls": [
+        "https://oralia.fr/location/nos-biens-a-louer/ile-de-france/paris-75"
+      ]
+    },
+    {
+      "nom": "Stéphane Plaza Immobilier",
+      "urls": [
+        "https://www.stephaneplazaimmobilier.com/louer/ville/paris_75056/"
+      ],
+      "mode": "navigateur"
+    },
+    {
+      "nom": "Bien'ici",
+      "urls": [
+        "https://www.bienici.com/recherche/location/paris-75000/appartement?prix-max=1300"
+      ],
+      "mode": "navigateur"
+    }
+  ]
+}

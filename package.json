@@ -1,0 +1,19 @@
+{
+  "name": "loc-watch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Veille des annonces de location à Paris, avec alerte par e-mail",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "veille": "node src/main.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "linkedom": "^0.18.15",
+    "nodemailer": "^10.6.5",
+    "playwright": "^1.65.2"
+  }
+}
