@@ -3,7 +3,7 @@
 
 import { extraire } from './extract.js';
 import { document, analyserFiche } from './fiche.js';
-import { lire, typeExclu, indisponible, montants } from './parse.js';
+import { lire, lieu, typeExclu, indisponible, montants, disponibilite } from './parse.js';
 
 /** Pages de liste d'une source : [{ adresses: [...], arr, paris, methode, corps }]. */
 export function pagesDe(source) {
@@ -17,18 +17,21 @@ export function pagesDe(source) {
 }
 
 /** Juge une carte de liste d'après ce qu'elle affiche. Ce qui manque sera lu sur la fiche. */
-export function jugerCarte(carte, entree, criteres, source) {
+export function jugerCarte(carte, entree, criteres, source, jour) {
   const infos = lire(carte.texte);
   if (entree.arr) infos.arr = entree.arr;
   const rejet = (raison) => ({ ok: false, raison, infos });
   const type = typeExclu(carte.texte);
   if (type) return rejet('type de bien');
+  if (carte.url && /parking|stationnement|garage|bureau|local-commercial|commerce/i.test(carte.url)) return rejet('type de bien');
   if (/parking|\bbox\b|garage|\bcave\b/i.test(carte.texte) && infos.surface === null && Math.min(...montants(carte.texte), Infinity) < 300) return rejet('type de bien');
   if (montants(carte.texte).some((v) => v > 20000)) return rejet('vente');
   if (infos.loyer !== null && infos.loyer > criteres.loyerMax) return rejet('loyer');
   if (infos.surface !== null && (infos.surface < criteres.surfaceMin || infos.surface > criteres.surfaceMax)) return rejet('surface');
   if (infos.arr && criteres.arrondissementsExclus.includes(infos.arr)) return rejet('arrondissement');
   if (infos.horsParis) return rejet('hors Paris');
+  const dispo = disponibilite(carte.texte);
+  if (jour && dispo.date && dispo.date > ajouterJours(jour, criteres.disponibleSousJours)) return rejet('libre trop tard');
   if (indisponible(carte.texte) || (source.indispo && new RegExp(source.indispo).test(carte.texte))) return rejet('déjà loué');
   return { ok: true, infos };
 }
@@ -63,12 +66,23 @@ export async function examinerFiche({ url, carte, infos, entree, source, mode, l
     titre: (f.titre || carte?.texte || '').slice(0, 140),
     loyer: infos.loyer ?? f.loyer,
     surface: infos.surface ?? f.surface,
-    arr: entree.arr ?? infos.arr ?? f.arr,
+    arr: null,
     meuble: infos.meuble ?? f.meuble,
     dispo: f.dispo.extrait ? f.dispo.extrait.slice(0, 90) : null,
     photo: f.photo,
     drapeaux: [],
   };
+  // Où est le bien ? On ne croit que la carte, le titre de la fiche et l'adresse de la page ; le reste du texte
+  // (adresse de l'agence, quartiers voisins) ne sert qu'à préciser l'arrondissement quand Paris est déjà établi.
+  let adresseLisible = url;
+  try {
+    adresseLisible = decodeURIComponent(new URL(url).pathname);
+  } catch {}
+  const preuve = lieu(`${carte?.texte || ''} ${f.enTete}`);
+  const preuveAdresse = lieu(adresseLisible.replace(/[\/\-_+.,]/g, ' '));
+  const horsParis = preuve.arr === null && (preuve.horsParis || preuveAdresse.horsParis);
+  const parisEtabli = entree.paris || preuve.paris || preuveAdresse.paris;
+  a.arr = entree.arr ?? infos.arr ?? f.arrTitre ?? preuve.arr ?? preuveAdresse.arr ?? (parisEtabli && !horsParis ? f.arrTexte : null);
   const propre = source.indispo ? new RegExp(source.indispo).exec(f.texte) : null;
   const mention = f.indisponible || (propre ? propre[0] : null);
   const exclure = (statut, raison) => ({ ...a, statut, raison });
@@ -77,7 +91,7 @@ export async function examinerFiche({ url, carte, infos, entree, source, mode, l
   if (a.loyer > criteres.loyerMax) return exclure('ecartee', 'loyer');
   if (a.surface != null && (a.surface < criteres.surfaceMin || a.surface > criteres.surfaceMax)) return exclure('ecartee', 'surface');
   if (a.arr && criteres.arrondissementsExclus.includes(a.arr)) return exclure('ecartee', 'arrondissement');
-  if (!a.arr && !entree.paris && (f.horsParis || infos.horsParis || !(f.paris || infos.paris))) return exclure('ecartee', 'hors Paris');
+  if (!a.arr && (horsParis || !parisEtabli)) return exclure('ecartee', 'hors Paris');
   if (f.dispo.date && f.dispo.date > ajouterJours(jour, criteres.disponibleSousJours)) return exclure('ecartee', `libre trop tard (${f.dispo.date})`);
   if (infos.loyer == null) a.drapeaux.push('loyer (lu sur la fiche, pas sur la liste)');
   if (a.surface == null) a.drapeaux.push('surface');
@@ -120,7 +134,7 @@ export async function traiterSource(source, { lecteur, etat, criteres, reglages,
         pagesLues++;
         st.statuts[r.status] = (st.statuts[r.status] || 0) + 1;
         let nouveaux = 0;
-        for (const c of extraire(document(r.html), r.url, { lien: source.lien, exclus: reglages.domainesExclus })) {
+        for (const c of extraire(document(r.html), r.url, { lien: source.lien, exclus: reglages.domainesExclus, sansParametres: source.sansParametres })) {
           if (candidats.has(c.url)) continue;
           candidats.set(c.url, { ...c, entree });
           nouveaux++;
@@ -158,7 +172,7 @@ export async function traiterSource(source, { lecteur, etat, criteres, reglages,
   let fiches = 0;
   for (const [url, c] of candidats) {
     if (!st.exemple) st.exemple = `${c.texte.slice(0, 110)} → ${url}`;
-    const avis = jugerCarte(c, c.entree, criteres, source);
+    const avis = jugerCarte(c, c.entree, criteres, source, jour);
     if (!avis.ok) {
       st.motifs[avis.raison] = (st.motifs[avis.raison] || 0) + 1;
       continue;
@@ -168,7 +182,7 @@ export async function traiterSource(source, { lecteur, etat, criteres, reglages,
       st.connus++;
       continue;
     }
-    if (fiches >= reglages.maxFichesParSource || lecteur.tempsEcoule) continue; // le reste au prochain passage
+    if (fiches >= (source.maxFiches ?? reglages.maxFichesParSource) || lecteur.tempsEcoule) continue; // le reste au prochain passage
     fiches++;
     const a = await examinerFiche({ url, carte: c, infos: avis.infos, entree: c.entree, source, mode, lecteur, criteres, jour });
     if (a.erreur) {

@@ -3,7 +3,7 @@
 
 import { lireRobots, autorise } from './robots.js';
 
-const TAILLE_MAX = 6 * 1024 * 1024;
+const TAILLE_MAX = 20 * 1024 * 1024;
 
 export class Lecteur {
   constructor({ userAgent, jeton, delaiMs, etat, jour, echeance }) {

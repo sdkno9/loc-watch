@@ -16,7 +16,7 @@
     "jetonRobots": "loc-watch",
     "delaiMs": 1000,
     "parallele": 6,
-    "maxFichesParSource": 15,
+    "maxFichesParSource": 25,
     "dureeMaxMinutes": 14,
     "joursDeSuivi": 45,
     "joursDeMemoire": 120,
@@ -349,7 +349,8 @@
       ],
       "pages": 2,
       "paris": true,
-      "lien": "/appartement/LPA\\d+"
+      "lien": "/appartement/LPA\\d+",
+      "maxFiches": 60
     },
     {
       "nom": "Paris Attitude (studios 30 m²)",
@@ -358,7 +359,8 @@
       ],
       "pages": 5,
       "paris": true,
-      "lien": ",\\d+\\.aspx"
+      "lien": ",\\d+\\.aspx",
+      "maxFiches": 60
     },
     {
       "nom": "Paris Attitude (catalogue)",
@@ -368,7 +370,8 @@
       "pages": 100,
       "paris": true,
       "lien": ",\\d+\\.aspx",
-      "toutesLesMinutes": 360
+      "toutesLesMinutes": 360,
+      "maxFiches": 250
     },
     {
       "nom": "Paris Housing",
@@ -382,7 +385,8 @@
       "pages": 3,
       "paris": true,
       "lien": "/rent/[a-z]+/\\d+",
-      "toutesLesMinutes": 360
+      "toutesLesMinutes": 360,
+      "maxFiches": 40
     },
     {
       "nom": "Foncia",
@@ -444,7 +448,8 @@
       "urls": [
         "https://www.bienici.com/recherche/location/paris-75000/appartement?prix-max=1300"
       ],
-      "mode": "navigateur"
+      "mode": "navigateur",
+      "sansParametres": true
     }
   ]
 }

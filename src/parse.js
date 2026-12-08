@@ -86,12 +86,22 @@ export function lieu(texte) {
   }
   if (!arr) {
     // « Paris 15 », mais pas « Paris 2 pièces » ni « Paris 30 m² »
-    m = t.match(/Paris[\s\-]+(\d{1,2})(?![\d.,])(?!\s*(?:pi[èe]ce|p\b|chambre|ch\b|m\s?[²2]|€|euro))/i);
+    m = t.match(/Paris[\s\-]+(\d{1,2})(?![\d.,])(?!\s\d{3}(?:[.,]\d+)?\s*(?:€|euro))(?!\s*(?:pi[èe]ce|p\b|chambre|ch\b|m\s?[²2]|€|euro))/i);
     if (m && +m[1] >= 1 && +m[1] <= 20) arr = +m[1];
   }
   const paris = arr !== null || /\bparis\b/i.test(t) || /\b75\d{3}\b/.test(t);
-  const horsParis = arr === null && !/\b75\d{3}\b/.test(t) && /\b(?:7[78]|9[1-5])\d{3}\b/.test(t);
+  const horsParis = arr === null && !/\b75\d{3}\b/.test(t) && autreCodePostal(t);
   return { arr, paris, horsParis };
+}
+
+/** Vrai si le texte contient un code postal français qui n'est pas parisien (et pas une référence d'annonce). */
+function autreCodePostal(t) {
+  for (const m of t.matchAll(/(?<![\d.,])(?!75)(?:0[1-9]|[1-8]\d|9[0-5])\d{3}(?![\d.,]|\s*(?:€|m\s?[²2]|euros?))/g)) {
+    const avant = t.slice(Math.max(0, m.index - 14), m.index);
+    if (/(?:r\s?[ée]\s?f\w*|n°|mandat|lot|id)\W{0,4}$/i.test(avant)) continue;
+    return true;
+  }
+  return false;
 }
 
 /** true = meublé, false = vide, null = non précisé. */
@@ -143,6 +153,8 @@ export function date(texte) {
     const mo = MOIS.indexOf(nom) + 1;
     if (mo > 0) return iso(+m[3], mo, +m[1]);
   }
+  m = t.match(/(?<!\d)(\d{1,2})\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{4})/i);
+  if (m) return iso(+m[3], ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'].indexOf(m[2].toLowerCase()) + 1, +m[1]);
   return null;
 }
 

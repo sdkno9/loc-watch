@@ -36,6 +36,7 @@ export function extraire(document, adressePage, options = {}) {
   const cache = new Map();
   const page = sansAncre(adressePage);
   const cartes = new Map(); // texte de la carte -> Map(adresse -> nombre de liens)
+  const formes = new Map(); // bloc -> formes des adresses de ses liens
 
   for (const a of document.querySelectorAll('a[href]')) {
     const brut = a.getAttribute('href') || '';
@@ -52,6 +53,16 @@ export function extraire(document, adressePage, options = {}) {
     if (adresse === page) continue;
     if (exclus.some((d) => url.hostname === d || url.hostname.endsWith('.' + d))) continue;
     if (lien && !lien.test(adresse)) continue;
+    if (options.sansParametres) {
+      url.search = '';
+    }
+    const adresseFinale = url.href;
+    if (!lien) {
+      // Sans modèle d'adresse : une annonce est sur le même site, à une adresse qui a un numéro ou au moins deux niveaux.
+      if (domaine(url.hostname) !== domaine(new URL(adressePage).hostname)) continue;
+      const niveaux = url.pathname.split('/').filter(Boolean).length;
+      if (niveaux < 2 && !/\d/.test(url.pathname + url.search)) continue;
+    }
 
     // Remonte jusqu'au plus petit bloc qui affiche un prix et une surface.
     let el = a;
@@ -62,6 +73,8 @@ export function extraire(document, adressePage, options = {}) {
       if (t.length > tailleMax) break;
       // Plus de deux surfaces différentes : ce bloc contient plusieurs annonces, on est sorti de la carte.
       if (surfaces(t).length > 2) break;
+      // Le bloc contient un lien vers une autre annonce (adresse de même forme) : même conclusion.
+      if (niveau > 0 && autresAnnonces(el, url, adressePage, formes)) break;
       if (A_PRIX.test(t)) {
         if (!repli) repli = t;
         if (A_SURFACE.test(t)) {
@@ -76,7 +89,7 @@ export function extraire(document, adressePage, options = {}) {
 
     if (!cartes.has(carte)) cartes.set(carte, new Map());
     const liens = cartes.get(carte);
-    liens.set(adresse, (liens.get(adresse) || 0) + 1);
+    liens.set(adresseFinale, (liens.get(adresseFinale) || 0) + 1);
   }
 
   // Une carte peut contenir plusieurs liens (annonce, agence, favoris) : on garde le plus probable.
@@ -100,6 +113,34 @@ export function extraire(document, adressePage, options = {}) {
     if (!deja || deja.length > texte.length) parAdresse.set(meilleur, texte);
   }
   return [...parAdresse].map(([url, texte]) => ({ url, texte }));
+}
+
+function domaine(hote) {
+  return hote.replace(/^www\./, '').split('.').slice(-2).join('.');
+}
+
+/** Forme d'une adresse : site, premier niveau et nombre de niveaux. Deux annonces d'un même site ont la même forme. */
+function forme(url) {
+  const niveaux = url.pathname.split('/').filter(Boolean);
+  return `${url.hostname}/${niveaux[0] || ''}/${niveaux.length}/${[...url.searchParams.keys()].join(',')}`;
+}
+
+function autresAnnonces(el, url, adressePage, formes) {
+  if (!formes.has(el)) {
+    const vues = new Map();
+    for (const a of el.querySelectorAll('a[href]')) {
+      try {
+        const u = new URL(a.getAttribute('href'), adressePage);
+        u.hash = '';
+        const f = forme(u);
+        if (!vues.has(f)) vues.set(f, new Set());
+        vues.get(f).add(u.pathname + u.search);
+      } catch {}
+    }
+    formes.set(el, vues);
+  }
+  const memes = formes.get(el).get(forme(url));
+  return memes ? memes.size > 1 : false;
 }
 
 function sansAncre(adresse) {
