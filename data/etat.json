@@ -3,7 +3,7 @@
   "https://cabinetgerloge.com/annonces/location/paris/appartement-1-piece-230": {
    "source": "Cabinet Gerloge",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Studio meublé avec mezzanine — Cabinet Gerloge",
    "loyer": 1007,
    "surface": 26.65,
@@ -17,7 +17,7 @@
   "https://leonimmobilier.fr/bien/appartement-paris-1-piece-34-5-m2/": {
    "source": "Léon Immobilier",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Appartement Paris 1 pièce 34.5 m2",
    "loyer": 1231,
    "surface": 34.51,
@@ -31,7 +31,7 @@
   "https://cabinetgerloge.com/annonces/location/paris/appartement-2-pieces-214": {
    "source": "Cabinet Gerloge",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Appartement 2 pièces — Cabinet Gerloge",
    "loyer": 1102,
    "surface": 34.4,
@@ -45,7 +45,7 @@
   "https://www.parisloc.com/pl_liste.pl?ACTION=DETAIL&NUM=10195": {
    "source": "Parisloc",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Annonce Immobilière",
    "loyer": 1260,
    "surface": 35.92,
@@ -59,7 +59,7 @@
   "https://www.agesloc.com/annonces/fiches/3-32-35_43052922/appartement-2-pieces-meuble-paris-75017-bail-mobilite.html": {
    "source": "Agesloc",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Recherche avancée - AGES@LOC",
    "loyer": 1270,
    "surface": 35,
@@ -73,7 +73,7 @@
   "https://cabinetgerloge.com/annonces/location/paris/appartement-2-pieces-209": {
    "source": "Cabinet Gerloge",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "BEAU 2 PIECES DE 38,90 m² — Cabinet Gerloge",
    "loyer": 1238,
    "surface": 38.9,
@@ -87,7 +87,7 @@
   "https://cabinetgerloge.com/annonces/location/paris/bien-2-pieces-188": {
    "source": "Cabinet Gerloge",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Local de 35m² dans les Batignolles, Paris 17ème ! — Cabinet Gerloge",
    "loyer": 1033,
    "surface": 35,
@@ -101,7 +101,7 @@
   "https://www.agesloc.com/annonces/fiches/3-32-35_19140934/appartement-2-pieces-30-m2-meuble-paris-75017.html": {
    "source": "Agesloc",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Recherche avancée - AGES@LOC",
    "loyer": 1050,
    "surface": 30,
@@ -115,7 +115,7 @@
   "https://www.cabinet-roche.fr/location/75-paris/1-paris/15-paris-15eme-arrondissement/4-studio/t/1044-paris-15eme-convention-a-louer-joli-studio-avec-balcon/": {
    "source": "Cabinet Roche",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "PARIS 15ème .Convention . A louer joli studio avec Balcon",
    "loyer": 1210,
    "surface": 32.53,
@@ -144,7 +144,7 @@
   "https://patrimoine-immo.com/annonce-immobiliere/48142698-location-appartement-27m2-paris-15/": {
    "source": "Patrimoine Immo",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Meublé 27 m² · Paris 15e · 1 140 € (48142698) | Patrimoine Immo",
    "loyer": 1140,
    "surface": 26.72,
@@ -158,7 +158,7 @@
   "https://www.perenium.eu/fiche-type-1-a-louer-paris-5eme-arrondissement-ref-3010871.php": {
    "source": "Perenium",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "APPARTEMENT T1 A LOUER - PARIS 5EME ARRONDISSEMENT Jardin des Plantes - 27.87 m2 - 1 150 € charges comprises par mois : Immobilier PARIS 5EM",
    "loyer": 1150,
    "surface": 27.87,
@@ -172,7 +172,7 @@
   "https://www.perenium.eu/fiche-type-2-a-louer-paris-17eme-arrondissement-ref-3010843.php": {
    "source": "Perenium",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "APPARTEMENT T2 A LOUER - PARIS 17EME ARRONDISSEMENT Batignolles 10 - 35.31 m2 - 1 260 € charges comprises par mois : Immobilier PARIS 17EME ",
    "loyer": 1260,
    "surface": 35.31,
@@ -186,7 +186,7 @@
   "https://agence-immotec.com/louer-un-bien2/paris-15e-boucicaut-studio-a-louer-27m2/": {
    "source": "Immotec",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Studio à louer Paris 15e – Boucicaut, 27 m² | IMMOTEC",
    "loyer": 1225,
    "surface": 27.17,
@@ -215,7 +215,7 @@
   "https://www.samcoger.fr/annonces/fiches/3-32-35_37304566/paris-12-2-piece-s-31-06-m2.html": {
    "source": "Samcoger",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Recherche avancée - SAMCOGER Paris",
    "loyer": 1228,
    "surface": 31.06,
@@ -229,7 +229,7 @@
   "https://www.lesiteimmo.com/louer/appartement-2pieces/paris-17-75017/34327461": {
    "source": "LeSiteImmo",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location appartement 2 p. 35 m² à Paris 17 (1 100 €) — Réf. LS-2648512",
    "loyer": 1100,
    "surface": 35,
@@ -243,7 +243,7 @@
   "https://www.cosyhome.net/detail/appartement/a-louer/paris-12eme-/1015/1956.html": {
    "source": "Cosy Home",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Appartement en location | Paris 12ème 1 015 €/mois Disponible le 27/7/26",
    "loyer": 1015,
    "surface": 31,
@@ -257,7 +257,7 @@
   "https://www.cosyhome.net/detail/appartement/a-louer/paris-11eme-/1076/914.html": {
    "source": "Cosy Home",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Appartement en location | Paris 11ème 1 076.65 €/mois Disponible le 4/1/27",
    "loyer": 1076.65,
    "surface": 28,
@@ -271,7 +271,7 @@
   "https://www.cosyhome.net/detail/appartement/a-louer/paris-15eme-/1180/3435.html": {
    "source": "Cosy Home",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Appartement en location | Paris 15ème 1 180 €/mois Disponible le 30/11/26",
    "loyer": 1180,
    "surface": 32,
@@ -300,7 +300,7 @@
   "https://www.cosyhome.net/detail/appartement/a-louer/paris-5eme-/1200/2899.html": {
    "source": "Cosy Home",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Appartement en location | Paris 5ème 1 200 €/mois Disponible le 4/1/27",
    "loyer": 1200,
    "surface": 30,
@@ -314,7 +314,7 @@
   "https://www.cosyhome.net/detail/appartement/a-louer/paris-17eme-/1220/1219.html": {
    "source": "Cosy Home",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Appartement en location | Paris 17ème 1 220 €/mois Disponible le 13/12/26",
    "loyer": 1220,
    "surface": 25,
@@ -328,7 +328,7 @@
   "https://www.cosyhome.net/detail/appartement/a-louer/paris-4eme-/1222/2628.html": {
    "source": "Cosy Home",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Appartement en location | Paris 4ème 1 222 €/mois Charges :68 €/mois Disponible le 2/1/27",
    "loyer": 1222,
    "surface": 25,
@@ -342,7 +342,7 @@
   "https://www.parisattitude.com/rent-apartment/nation,apartment,studio,22706.aspx": {
    "source": "Paris Attitude (studios 30 m²)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished studio - 33m² - Nation - Paris 12 75012 - 22706 | Paris Attitude",
    "loyer": 1200,
    "surface": 33,
@@ -356,7 +356,7 @@
   "https://www.cosyhome.net/detail/appartement/a-louer/paris-15eme-/1250/3823.html": {
    "source": "Cosy Home",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Appartement en location | Paris 15ème 1 250 €/mois Disponible le 22/11/26",
    "loyer": 1250,
    "surface": 27,
@@ -370,7 +370,7 @@
   "https://www.manda.fr/flats/location-rue-rodier-75009-paris-cadet-meublee-26": {
    "source": "Manda",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location d'un T1 à Cadet 75009 Paris",
    "loyer": 1004,
    "surface": 25.86,
@@ -384,7 +384,7 @@
   "https://www.cosyhome.net/detail/appartement/a-louer/paris-9eme-/1290/3726.html": {
    "source": "Cosy Home",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Appartement en location | Paris 9ème 1 290 €/mois Disponible le 16/10/26",
    "loyer": 1290,
    "surface": 35,
@@ -398,7 +398,7 @@
   "https://www.parisattitude.com/rent-apartment/quais-de-seine,apartment,studio-alcove,21424.aspx": {
    "source": "Paris Attitude (studios 30 m²)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished studio alcove - 32m² - Quais de Seine - Paris 12 75012 - 21424 | Paris Attitude",
    "loyer": 1290,
    "surface": 32,
@@ -412,7 +412,7 @@
   "https://www.parisattitude.com/rent-apartment/convention,apartment,studio,17208.aspx": {
    "source": "Paris Attitude (studios 30 m²)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished studio - 30m² - Convention - Paris 15 75015 - 17208 | Paris Attitude",
    "loyer": 1200,
    "surface": 30,
@@ -426,7 +426,7 @@
   "https://www.manda.fr/flats/location-rue-de-la-montagne-sainte-genevieve-75005-paris-t1-meuble-50-rue-de-la-montagne-sainte-genevieve-75005-paris-france-meublee-25": {
    "source": "Manda",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location d'un T1 à T1 meublé - 50, Rue de la Montagne Sainte-Geneviève, 75005, Paris, France 75005 Paris",
    "loyer": 1250,
    "surface": 24.66,
@@ -440,7 +440,7 @@
   "https://fr.foncia.com/location/paris-75005/appartement/331736332.htm": {
    "source": "Foncia",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Appartement 2 pièces T2 F2 40 m² à louer - 1295 €/mois - Paris 5ᵉ (75005)",
    "loyer": 1295,
    "surface": 40,
@@ -454,7 +454,7 @@
   "https://fr.foncia.com/location/paris-75013/appartement/331723298.htm": {
    "source": "Foncia",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Studio T1 F1 31.29 m² à louer - 999 €/mois - Paris 13ᵉ (75013)",
    "loyer": 999,
    "surface": 31.29,
@@ -468,7 +468,7 @@
   "https://www.parisattitude.com/rent-apartment/place-monge,apartment,studio-alcove,3650.aspx": {
    "source": "Paris Attitude (studios 30 m²)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished studio alcove - 33m² - Place Monge - Paris 5 75005 - 3650 | Paris Attitude",
    "loyer": 1263,
    "surface": 33,
@@ -482,7 +482,7 @@
   "https://www.laforet.com/agence-immobiliere/paris-09-martyrs-gestion/louer/paris-15/appartement-1-piece-53060363": {
    "source": "Laforêt",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location appartement PARIS - 1 pièce(s) - 26 m² - 1 131 €/mois",
    "loyer": 1131,
    "surface": 26,
@@ -496,7 +496,7 @@
   "https://www.parisattitude.com/rent-apartment/belleville,apartment,studio,13426.aspx": {
    "source": "Paris Attitude (studios 30 m²)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished studio - 29m² - Belleville - Paris 11 75011 - 13426 | Paris Attitude",
    "loyer": 1300,
    "surface": 29,
@@ -510,7 +510,7 @@
   "https://www.century21.fr/trouver_logement/detail/17175751081/": {
    "source": "Century 21",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Appartement F2 à louer - 2 pièces - 32,59 m2 - Paris - 75012 - ILE-DE-FRANCE",
    "loyer": 1198,
    "surface": 32.59,
@@ -524,7 +524,7 @@
   "https://www.laforet.com/agence-immobiliere/paris13-arago/louer/paris-14/appartement-1-piece-53049306": {
    "source": "Laforêt",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location appartement PARIS - 1 pièce(s) - 33 m² - 1 020 €/mois",
    "loyer": 1020,
    "surface": 33,
@@ -538,7 +538,7 @@
   "https://www.parisattitude.com/rent-apartment/denfert-rochereau,apartment,studio,15195.aspx": {
    "source": "Paris Attitude (studios 30 m²)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished studio - 27m² - Denfert Rochereau - Paris 14 75014 - 15195 | Paris Attitude",
    "loyer": 1290,
    "surface": 27,
@@ -552,7 +552,7 @@
   "https://www.laforet.com/agence-immobiliere/paris11parmentier/louer/paris-12/appartement-1-piece-53048225": {
    "source": "Laforêt",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location appartement PARIS - 1 pièce(s) - 26 m² - 1 200 €/mois",
    "loyer": 1200,
    "surface": 26,
@@ -581,7 +581,7 @@
   "https://www.parisattitude.com/rent-apartment/batignolles,apartment,studio,9310.aspx": {
    "source": "Paris Attitude (studios 30 m²)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished studio - 33m² - Batignolles - Paris 17 75017 - 9310 | Paris Attitude",
    "loyer": 1300,
    "surface": 33,
@@ -610,7 +610,7 @@
   "https://www.laforet.com/agence-immobiliere/paris14alesia/louer/paris-14/appartement-1-piece-52965845": {
    "source": "Laforêt",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location appartement PARIS - 1 pièce(s) - 27 m² - 1 255 €/mois",
    "loyer": 1255,
    "surface": 27,
@@ -639,7 +639,7 @@
   "https://www.laforet.com/agence-immobiliere/paris-09-martyrs-gestion/louer/paris/appartement-1-piece-20838696": {
    "source": "Laforêt",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location appartement près de PARIS - 1 pièce(s) - 32 m² - 1 138 €/mois",
    "loyer": 1138,
    "surface": 32,
@@ -653,7 +653,7 @@
   "https://www.parisattitude.com/rent-apartment/place-d-italie,apartment,studio,12074.aspx": {
    "source": "Paris Attitude (studios 30 m²)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished studio - 28m² - Place d'Italie - Paris 13 75013 - 12074 | Paris Attitude",
    "loyer": 1290,
    "surface": 28,
@@ -697,7 +697,7 @@
   "https://www.parisattitude.com/rent-apartment/convention,apartment,studio,12803.aspx": {
    "source": "Paris Attitude (studios 30 m²)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished studio - 28m² - Convention - Paris 15 75015 - 12803 | Paris Attitude",
    "loyer": 1290,
    "surface": 28,
@@ -861,7 +861,7 @@
   "https://www.paris-housing.com/rent/studios/160100": {
    "source": "Paris Housing",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Studio for rent unfurnished, Paris 14ème, 1 room, 25.04 m 2",
    "loyer": 983,
    "surface": 25.04,
@@ -905,7 +905,7 @@
   "https://www.bienici.com/annonce/location/paris-15e/appartement/2pieces/hektor-cmb-10590": {
    "source": "Bien'ici",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location appartement 2 pièces 38 m², Paris 15e - 1 257 €",
    "loyer": 1257,
    "surface": 38,
@@ -1009,7 +1009,7 @@
   "https://www.bienici.com/annonce/location/paris-16e/appartement/1piece/immo-facile-61818725": {
    "source": "Bien'ici",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location appartement 1 pièce 26 m², Paris 16e - 973 €",
    "loyer": 973,
    "surface": 26,
@@ -1038,7 +1038,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA24237-rue-des-coutures-st-gervais-appartement-paris-3.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio Paris 3° (Rue Des Coutures St Gervais) | Meublé 24 m² Le Marais | Lodgis",
    "loyer": 1219,
    "surface": 24,
@@ -1052,7 +1052,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA18576-rue-beautreillis-appartement-paris-4.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio Paris 4° (Rue Beautreillis) | Meublé 30 m² Saint Paul | Lodgis",
    "loyer": 1250,
    "surface": 30,
@@ -1066,7 +1066,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA11518-rue-princesse-appartement-paris-6.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio Paris 6° (Rue Princesse) | Meublé 24 m² Saint Germain des Prés | Lodgis",
    "loyer": 1300,
    "surface": 24,
@@ -1080,7 +1080,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA18736-rue-cler-appartement-paris-7.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio avec cheminée Paris 7° (Rue Cler) | Meublé 24 m² Champs de Mars | Lodgis",
    "loyer": 1225,
    "surface": 24,
@@ -1094,7 +1094,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA13473-avenue-de-la-bourdonnais-appartement-paris-7.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio avec ascenseur Paris 7° (Avenue De La Bourdonnais) | Meublé 26 m² Champs de Mars | Lodgis",
    "loyer": 1240,
    "surface": 26,
@@ -1108,7 +1108,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA1252-passage-jean-nicot-appartement-paris-7.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio Paris 7° (Passage Jean Nicot) | Meublé 26 m² Invalides | Lodgis",
    "loyer": 1250,
    "surface": 26,
@@ -1122,7 +1122,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA10882-rue-victor-masse-appartement-paris-9.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio avec concierge Paris 9° (Rue Victor Massé) | Meublé 30 m² | Lodgis",
    "loyer": 1100,
    "surface": 30,
@@ -1136,7 +1136,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA12385-rue-de-rochechouart-appartement-paris-9.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio avec concierge Paris 9° (Rue De Rochechouart) | Meublé 27 m² Pigalle | Lodgis",
    "loyer": 1230,
    "surface": 27,
@@ -1150,7 +1150,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA21706-rue-saint-bernard-appartement-paris-11.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio Paris 11° (RUE SAINT BERNARD) | Meublé 26 m² Bastille | Lodgis",
    "loyer": 971,
    "surface": 25,
@@ -1164,7 +1164,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA25121-rue-victor-gelez-appartement-paris-11.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio Paris 11° (Rue Victor Gelez) | Meublé 25 m² République | Lodgis",
    "loyer": 1150,
    "surface": 25,
@@ -1178,7 +1178,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA22833-bis-rue-guenot-appartement-paris-11.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location appartement 1 chambre Paris 11° (Bis Rue Guénot) | Meublé 25 m² Nation | Lodgis",
    "loyer": 1187,
    "surface": 25,
@@ -1192,7 +1192,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA11166-rue-oberkampf-appartement-paris-11.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio Paris 11° (Rue Oberkampf) | Meublé 30 m² République | Lodgis",
    "loyer": 1200,
    "surface": 30,
@@ -1206,7 +1206,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA8369-rue-du-chemin-vert-appartement-paris-11.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location appartement 1 chambre Paris 11° (Rue Du Chemin Vert) | Meublé 29 m² République | Lodgis",
    "loyer": 1295,
    "surface": 29,
@@ -1220,7 +1220,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA21815-rue-crespin-du-gast-appartement-paris-11.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio avec ascenseur et concierge Paris 11° (RUE CRESPIN DU GAST) | Meublé 28 m² République | Lodgis",
    "loyer": 1300,
    "surface": 28,
@@ -1234,7 +1234,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA11567-rue-breguet-appartement-paris-11.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location appartement 1 chambre avec ascenseur Paris 11° (Rue Bréguet) | Meublé 28 m² Bastille | Lodgis",
    "loyer": 1300,
    "surface": 28,
@@ -1263,7 +1263,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA26875-appartement-paris-12.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio Paris 12° | Meublé 25 m² Gare de Lyon | Lodgis",
    "loyer": 1168,
    "surface": 25,
@@ -1277,7 +1277,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA21804-rue-pierre-bourdan-appartement-paris-12.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio avec ascenseur Paris 12° (Rue Pierre Bourdan) | Meublé 29 m² Picpus | Lodgis",
    "loyer": 1250,
    "surface": 29,
@@ -1291,7 +1291,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA23079-rue-de-reuilly-appartement-paris-12.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio Paris 12° (Rue De Reuilly) | Meublé 24 m² Gare de Lyon | Lodgis",
    "loyer": 1250,
    "surface": 24,
@@ -1305,7 +1305,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA5830-rue-de-fecamp-appartement-paris-12.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location appartement 1 chambre Paris 12° (Rue De Fécamp) | Meublé 33 m² Picpus | Lodgis",
    "loyer": 1290,
    "surface": 33,
@@ -1334,7 +1334,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA18493-rue-de-la-colonie-appartement-paris-13.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio avec terrasse Paris 13° (Rue De La Colonie) | Meublé 30 m² Place d'Italie | Lodgis",
    "loyer": 1120,
    "surface": 30,
@@ -1348,7 +1348,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA21892-rue-pascal-appartement-paris-13.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location appartement 1 chambre Paris 13° (Rue Pascal) | Meublé 29 m² Gobelins | Lodgis",
    "loyer": 1250,
    "surface": 29,
@@ -1362,7 +1362,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA17254-avenue-de-choisy-appartement-paris-13.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio avec ascenseur et concierge Paris 13° (Avenue De Choisy) | Meublé 30 m² Quartier Chinois | Lodgis",
    "loyer": 1280,
    "surface": 30,
@@ -1391,7 +1391,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA4532-rue-hippolyte-maindron-appartement-paris-14.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location appartement 1 chambre Paris 14° (Rue Hippolyte Maindron) | Meublé 28 m² Alésia | Lodgis",
    "loyer": 997,
    "surface": 28,
@@ -1405,7 +1405,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA21530-rue-didot-appartement-paris-14.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio Paris 14° (Rue Didot) | Meublé 35 m² Alésia | Lodgis",
    "loyer": 1195,
    "surface": 35,
@@ -1419,7 +1419,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA11492-rue-des-plantes-appartement-paris-14.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio avec ascenseur et concierge Paris 14° (Rue Des Plantes) | Meublé 34 m² Alésia | Lodgis",
    "loyer": 1195,
    "surface": 34,
@@ -1433,7 +1433,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA22206-rue-vercingetorix-appartement-paris-14.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location appartement 1 chambre avec ascenseur Paris 14° (Rue Vercingétorix) | Meublé 31 m² Alésia | Lodgis",
    "loyer": 1200,
    "surface": 31,
@@ -1462,7 +1462,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA23305-rue-de-la-tombe-issoire-appartement-paris-14.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio avec ascenseur et concierge Paris 14° (Rue De La Tombe Issoire) | Meublé 30 m² Alésia | Lodgis",
    "loyer": 1300,
    "surface": 30,
@@ -1491,7 +1491,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA8637-rue-de-la-croix-nivert-appartement-paris-15.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location appartement 1 chambre avec concierge Paris 15° (Rue De La Croix Nivert) | Meublé 29 m² Commerce | Lodgis",
    "loyer": 1250,
    "surface": 29,
@@ -1505,7 +1505,7 @@
   "https://www.parisattitude.com/rent-apartment/tolbiac,apartment,1-bedroom,17063.aspx": {
    "source": "Paris Attitude (catalogue)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished apartment - 26m² - 1 bedroom - Tolbiac - Paris 13 75013 - 17063 | Paris Attitude",
    "loyer": 1251,
    "surface": 26,
@@ -1519,7 +1519,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA9878-rue-vouille-appartement-paris-15.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio avec ascenseur, concierge et local à vélos Paris 15° (Rue Vouillé) | Meublé 30 m² Vaugirard | Lodgis",
    "loyer": 1290,
    "surface": 30,
@@ -1533,7 +1533,7 @@
   "https://www.parisattitude.com/rent-apartment/guy-moquet,apartment,1-bedroom,14340.aspx": {
    "source": "Paris Attitude (catalogue)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished apartment - 29m² - 1 bedroom - Guy Môquet - Paris 17 75017 - 14340 | Paris Attitude",
    "loyer": 1290,
    "surface": 29,
@@ -1547,7 +1547,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA6494-rue-de-l-amiral-roussin-appartement-paris-15.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location appartement 1 chambre avec cheminée, concierge et local à vélos Paris 15° (Rue De L'amiral Roussin) | Meublé 25 m² Commerce | Lodgi",
    "loyer": 1290,
    "surface": 25,
@@ -1561,7 +1561,7 @@
   "https://www.parisattitude.com/rent-apartment/convention,apartment,studio,22755.aspx": {
    "source": "Paris Attitude (catalogue)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished studio - 24m² - Convention - Paris 15 75015 - 22755 | Paris Attitude",
    "loyer": 1150,
    "surface": 24,
@@ -1575,7 +1575,7 @@
   "https://www.parisattitude.com/rent-apartment/place-d-italie,apartment,studio,14358.aspx": {
    "source": "Paris Attitude (catalogue)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished studio - 24m² - Place d'Italie - Paris 13 75013 - 14358 | Paris Attitude",
    "loyer": 1200,
    "surface": 24,
@@ -1589,7 +1589,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA16800-rue-de-la-convention-appartement-paris-15.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio avec terrasse et ascenseur Paris 15° (Rue De La Convention) | Meublé 36 m² Porte de Versailles | Lodgis",
    "loyer": 1300,
    "surface": 36,
@@ -1603,7 +1603,7 @@
   "https://www.parisattitude.com/rent-apartment/porte-dauphine,apartment,studio,15288.aspx": {
    "source": "Paris Attitude (catalogue)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished studio - 25m² - Porte Dauphine - Paris 16 75016 - 15288 | Paris Attitude",
    "loyer": 1285,
    "surface": 25,
@@ -1617,7 +1617,7 @@
   "https://www.parisattitude.com/rent-apartment/quartier-latin-st-michel,apartment,studio-alcove,15001.aspx": {
    "source": "Paris Attitude (catalogue)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished studio alcove - 24m² - Latin / Saint-Michel - Paris 5 75005 - 15001 | Paris Attitude",
    "loyer": 1300,
    "surface": 24,
@@ -1631,7 +1631,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA24372-rue-lauriston-appartement-paris-16.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio Paris 16° (Rue Lauriston) | Meublé 28 m² Arc de Triomphe | Lodgis",
    "loyer": 1200,
    "surface": 28,
@@ -1645,7 +1645,7 @@
   "https://www.parisattitude.com/rent-apartment/bercy,apartment,1-bedroom,13423.aspx": {
    "source": "Paris Attitude (catalogue)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished apartment - 38m² - 1 bedroom - Bercy - Paris 12 75012 - 13423 | Paris Attitude",
    "loyer": 1200,
    "surface": 38,
@@ -1659,7 +1659,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA25026-bis-rue-de-musset-appartement-paris-16.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio avec ascenseur et concierge Paris 16° (Bis Rue De Musset) | Meublé 28 m² Auteuil | Lodgis",
    "loyer": 1300,
    "surface": 28,
@@ -1673,7 +1673,7 @@
   "https://www.parisattitude.com/rent-apartment/denfert-rochereau,apartment,studio,11364.aspx": {
    "source": "Paris Attitude (catalogue)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished studio - 35m² - Denfert Rochereau - Paris 14 75014 - 11364 | Paris Attitude",
    "loyer": 1250,
    "surface": 35,
@@ -1687,7 +1687,7 @@
   "https://www.parisattitude.com/rent-apartment/batignolles,apartment,studio-alcove,13997.aspx": {
    "source": "Paris Attitude (catalogue)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished studio alcove - 25m² - Batignolles - Paris 17 75017 - 13997 | Paris Attitude",
    "loyer": 1290,
    "surface": 25,
@@ -1701,7 +1701,7 @@
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA6724-rue-jean-leclaire-appartement-paris-17.mod.html": {
    "source": "Lodgis",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Location studio avec ascenseur et concierge Paris 17° (Rue Jean Leclaire) | Meublé 34 m² Batignolles | Lodgis",
    "loyer": 1135,
    "surface": 34,
@@ -1715,7 +1715,7 @@
   "https://www.parisattitude.com/rent-apartment/guy-moquet,apartment,1-bedroom,22556.aspx": {
    "source": "Paris Attitude (catalogue)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished apartment - 24m² - 1 bedroom - Guy Môquet - Paris 17 75017 - 22556 | Paris Attitude",
    "loyer": 1300,
    "surface": 24,
@@ -1729,7 +1729,7 @@
   "https://www.parisattitude.com/rent-apartment/arc-de-triomphe,apartment,studio,5338.aspx": {
    "source": "Paris Attitude (catalogue)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished studio - 26m² - Arc de Triomphe - Paris 8 75008 - 5338 | Paris Attitude",
    "loyer": 1290,
    "surface": 26,
@@ -1743,7 +1743,7 @@
   "https://www.parisattitude.com/rent-apartment/ledru-rollin,apartment,studio,14271.aspx": {
    "source": "Paris Attitude (catalogue)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished studio - 31m² - Ledru-Rollin - Paris 12 75012 - 14271 | Paris Attitude",
    "loyer": 1300,
    "surface": 31,
@@ -1757,7 +1757,7 @@
   "https://www.parisattitude.com/rent-apartment/charonne,apartment,1-bedroom,14199.aspx": {
    "source": "Paris Attitude (catalogue)",
    "vuLe": "2026-12-08",
-   "envoye": false,
+   "envoye": true,
    "titre": "Furnished apartment - 25m² - 1 bedroom - Charonne - Paris 11 75011 - 14199 | Paris Attitude",
    "loyer": 1251,
    "surface": 25,
@@ -2202,13 +2202,84 @@
    "drapeaux": [],
    "statut": "indisponible",
    "raison": "mention « currently rented »"
+  },
+  "https://www.gtf.fr/fr/bien-immobilier-paris-paris-xviieme-pte-champerret-2-pieces-de-4120m2-3564": {
+   "source": "GTF",
+   "vuLe": "2026-12-08",
+   "envoye": true,
+   "titre": "Paris XVIIème, Pte Champerret, 2 Pièces de 41,20m² : PARIS 75017 41.20 m² | GTF Location",
+   "loyer": 1300,
+   "surface": 41,
+   "arr": 17,
+   "meuble": true,
+   "dispo": "LIBRE IMMEDIATEMENT",
+   "photo": "https://www.gtf.fr/sites/vaneau_gtf/files/images/property/3564/0e2f349ce9556b03a8a3f5f8f3aba34b.jpeg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.gtf.fr/fr/bien-immobilier-paris-louer-paris-xieme-2p-3070m2-3613": {
+   "source": "GTF",
+   "vuLe": "2026-12-08",
+   "envoye": true,
+   "titre": "A LOUER PARIS XIème, 2P 30,70m2 : PARIS 75011 30.70 m² | GTF Location",
+   "loyer": 1065,
+   "surface": 31,
+   "arr": 11,
+   "meuble": true,
+   "dispo": "Libre immédiatement",
+   "photo": "https://www.gtf.fr/sites/vaneau_gtf/files/images/property/3613/18723773dad843cee7d74531e5b9b020.jpeg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.gtf.fr/fr/bien-immobilier-paris-paris-xxeme-metro-louis-blanc-studio-de-2625-m2-3611": {
+   "source": "GTF",
+   "vuLe": "2026-12-08",
+   "envoye": false,
+   "titre": "Paris XXème, Métro Louis Blanc, Studio de 26,25 m² : PARIS 75010 26.25 m² | GTF Location",
+   "loyer": 945,
+   "surface": 26,
+   "arr": 10,
+   "meuble": true,
+   "dispo": "Libre immédiatement",
+   "photo": "https://www.gtf.fr/sites/vaneau_gtf/files/images/property/3611/f60e3272f938f6233255c4627e171db4.jpeg",
+   "drapeaux": [],
+   "statut": "ecartee",
+   "raison": "arrondissement"
+  },
+  "https://www.gtf.fr/fr/bien-immobilier-paris-louer-75019-2-pieces-pyrennees-3615": {
+   "source": "GTF",
+   "vuLe": "2026-12-08",
+   "envoye": false,
+   "titre": "A LOUER 75019 2 Pièces PYRENNEES : paris 75019 35.14 m² | GTF Location",
+   "loyer": 931,
+   "surface": 35,
+   "arr": 19,
+   "meuble": true,
+   "dispo": "Libre immédiatement",
+   "photo": "https://www.gtf.fr/sites/vaneau_gtf/files/images/property/3615/57664ff885f762d29acbc556079e76ea.jpeg",
+   "drapeaux": [],
+   "statut": "ecartee",
+   "raison": "arrondissement"
+  },
+  "https://www.gtf.fr/fr/bien-immobilier-montrouge-montrouge-92120-chatillon-montrouge-studio-de-2718-m2-3610": {
+   "source": "GTF",
+   "vuLe": "2026-12-08",
+   "envoye": false,
+   "titre": "Montrouge (92120) Chatillon Montrouge, Studio de 27,18 m² : MONTROUGE 92120 27.18 m² | GTF Location",
+   "loyer": 881,
+   "surface": 27,
+   "arr": null,
+   "meuble": true,
+   "dispo": "Libre immédiatement",
+   "photo": "https://www.gtf.fr/sites/vaneau_gtf/files/images/property/3610/b8cf08ab1d58d7d7266c792fac7d1cbb.jpg",
+   "drapeaux": [],
+   "statut": "ecartee",
+   "raison": "hors Paris"
   }
  },
  "sources": {
   "Cabinet Gerloge": {},
-  "GTF": {
-   "enEchecDepuis": "2026-12-08T21:16:26.804Z"
-  },
+  "GTF": {},
   "Paris Gestion Immobilier": {},
   "Agesloc": {},
   "Léon Immobilier": {},
@@ -2238,7 +2309,8 @@
   "Samcoger": {},
   "Cabinet Courtois": {},
   "CPAB": {
-   "modeLe": "2026-12-08"
+   "modeLe": "2026-12-08",
+   "enEchecDepuis": "2026-12-08T21:27:55.229Z"
   },
   "Cogeim": {
    "modeLe": "2026-12-08"
@@ -2282,7 +2354,9 @@
   "Paris Housing": {
    "dernierPassage": "2026-12-08T21:16:26.804Z"
   },
-  "Foncia": {},
+  "Foncia": {
+   "enEchecDepuis": "2026-12-08T21:27:55.229Z"
+  },
   "Laforêt": {},
   "Orpi": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z"
