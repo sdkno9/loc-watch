@@ -2317,6 +2317,20 @@
    "photo": "https://file.bienici.com/photo/apimo-85259650_media.apimo.pro_cache_6c8897a2bc3b2fe078de5a842b8255a8_20ffa1b73a_1920-original.jpg",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.century21.fr/trouver_logement/detail/17205105437/": {
+   "source": "Century 21",
+   "vuLe": "2026-12-09",
+   "envoye": true,
+   "titre": "Appartement F1 à louer - 1 pièce - 33,59 m2 - Paris - 75016 - ILE-DE-FRANCE",
+   "loyer": 1290,
+   "surface": 33.59,
+   "arr": 16,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://www.century21.fr/imagesBien/s3/202/470/c21_202_470_11412_8_DBB84A45-0AAF-4ED6-9F33-66AB5983FA58.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
@@ -2347,9 +2361,7 @@
    "mode": "navigateur"
   },
   "Plusse": {},
-  "Marnie Immobilier": {
-   "enEchecDepuis": "2026-12-09T05:34:12.757Z"
-  },
+  "Marnie Immobilier": {},
   "Deseyne": {},
   "Samcoger": {},
   "Cabinet Courtois": {},
@@ -2396,10 +2408,10 @@
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-09T05:34:12.757Z"
+   "dernierPassage": "2026-12-09T17:05:50.017Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-09T05:34:12.757Z"
+   "dernierPassage": "2026-12-09T17:05:50.017Z"
   },
   "Foncia": {
    "enEchecDepuis": "2026-12-08T21:27:55.229Z",
