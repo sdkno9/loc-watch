@@ -2331,13 +2331,43 @@
    "photo": "https://www.century21.fr/imagesBien/s3/202/470/c21_202_470_11412_8_DBB84A45-0AAF-4ED6-9F33-66AB5983FA58.jpg",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.laforet.com/agence-immobiliere/paris17batignolles/louer/paris-17/appartement-2-pieces-53059727": {
+   "source": "Laforêt",
+   "vuLe": "2026-12-09",
+   "envoye": true,
+   "titre": "Location appartement PARIS - 2 pièce(s) - 30 m² - 1 272 €/mois",
+   "loyer": 1272,
+   "surface": 30,
+   "arr": 17,
+   "meuble": true,
+   "dispo": "Disponible de suite",
+   "photo": "https://laforetbusiness.laforet-intranet.com/office6/laforet_paris17villiers/catalog/images/pr_p/5/3/0/5/9/7/2/7/53059727a.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.parisattitude.com/rent-apartment/motte-piquet-grenelle,apartment,studio,14696.aspx": {
+   "source": "Paris Attitude (studios 30 m²)",
+   "vuLe": "2026-12-09",
+   "envoye": true,
+   "titre": "Furnished studio - 28m² - Motte-Piquet Grenelle - Paris 15 75015 - 14696 | Paris Attitude",
+   "loyer": 1250,
+   "surface": 28,
+   "arr": 15,
+   "meuble": true,
+   "dispo": "Available from 09 Jan 2027",
+   "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/14696/photo/_PP_/06_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=31b10a1d456ff9dff235db94fcf36548d7dc6e53&xyz&width=540&dpr=1.5&force_format=webp&q=70",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
   "Cabinet Gerloge": {},
   "GTF": {},
   "Paris Gestion Immobilier": {},
-  "Agesloc": {},
+  "Agesloc": {
+   "enEchecDepuis": "2026-12-09T19:23:57.848Z"
+  },
   "Léon Immobilier": {},
   "Parisloc": {},
   "Groupe Thisse": {},
@@ -2364,7 +2394,9 @@
   "Marnie Immobilier": {},
   "Deseyne": {},
   "Samcoger": {},
-  "Cabinet Courtois": {},
+  "Cabinet Courtois": {
+   "enEchecDepuis": "2026-12-09T19:23:57.848Z"
+  },
   "CPAB": {
    "modeLe": "2026-12-08"
   },
