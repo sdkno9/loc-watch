@@ -2711,14 +2711,25 @@
    "photo": "https://www.century21.fr/imagesBien/s3/202/2401/c21_202_2401_15443_8_C616480B-CD75-47FA-AE58-7A16F4D077C0.jpg",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.gtf.fr/fr/bien-immobilier-paris-louer-studio-307m2-paris-xveme-3622": {
+   "source": "GTF",
+   "vuLe": "2026-12-13",
+   "envoye": true,
+   "titre": "A LOUER STUDIO 30.7m² PARIS XVeme : PARIS 75015 30.70 m² | GTF Location",
+   "loyer": 1095,
+   "surface": 31,
+   "arr": 15,
+   "meuble": true,
+   "dispo": "Libre de suite",
+   "photo": "https://www.gtf.fr/sites/vaneau_gtf/files/images/property/3622/7339730fc48f9249396aa5c1ab012d71.png",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
   "Cabinet Gerloge": {},
-  "GTF": {
-   "enEchecDepuis": "2026-12-12T09:25:36.403Z",
-   "alerte": true
-  },
+  "GTF": {},
   "Paris Gestion Immobilier": {},
   "Agesloc": {},
   "Léon Immobilier": {},
@@ -2791,12 +2802,14 @@
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-13T01:31:22.428Z"
+   "dernierPassage": "2026-12-13T14:58:43.450Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-13T01:31:22.428Z"
+   "dernierPassage": "2026-12-13T14:58:43.450Z"
   },
-  "Foncia": {},
+  "Foncia": {
+   "enEchecDepuis": "2026-12-13T14:58:43.450Z"
+  },
   "Laforêt": {},
   "Orpi": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
