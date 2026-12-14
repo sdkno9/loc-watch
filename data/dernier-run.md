@@ -1,11 +1,11 @@
 # Dernier passage
 
-- Date : dimanche 13 décembre 2026 à 15:58 (heure de Paris)
-- Durée : 148 s — 185 requêtes, 9 pages ouvertes au navigateur
+- Date : lundi 14 décembre 2026 à 06:36 (heure de Paris)
+- Durée : 243 s — 354 requêtes, 13 pages ouvertes au navigateur
 - Sources lues : 53 (dont 37 avec des annonces, 8 avec un problème)
-- Annonces repérées : 6066 — dans les critères : 159 — déjà connues : 158
+- Annonces repérées : 6064 — dans les critères : 160 — déjà connues : 159
 - Nouvelles annonces signalées ce passage : 1
-- Annonces suivies en mémoire : 119
+- Annonces suivies en mémoire : 120
 - E-mail : envoyé : « Veille location : 1 nouvelle annonce »
 
 ## Par source
@@ -14,7 +14,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|
 | Agesloc | http | 1 | 2 | 2 | 2 | 0 | 0 | 0 |  |  |
 | Avant-Garde | http | 1 | 3 | 0 | 0 | 0 | 0 | 0 | type de bien 1, loyer 2 |  |
-| Bien'ici | navigateur | 1 | 2 | 0 | 0 | 0 | 0 | 0 | arrondissement 1, surface 1 |  |
+| Bien'ici | navigateur | 1 | 1 | 0 | 0 | 0 | 0 | 0 | arrondissement 1 |  |
 | Cabinet Courtois | http | 1 | 3 | 1 | 1 | 0 | 0 | 0 | type de bien 1, loyer 1 |  |
 | Cabinet Gerloge | http | 1 | 28 | 5 | 5 | 0 | 0 | 0 | surface 6, loyer 6, type de bien 11 |  |
 | Cabinet KMI | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
@@ -29,20 +29,20 @@
 | CPAB | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
 | Deseyne | http | 1 | 6 | 0 | 0 | 0 | 0 | 0 | loyer 6 |  |
 | Doly | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
-| ERA Immobilier | http | 1 | 10 | 1 | 1 | 0 | 0 | 0 | loyer 7, surface 2 |  |
+| ERA Immobilier | http | 1 | 10 | 2 | 1 | 1 | 0 | 0 | loyer 7, surface 1 |  |
 | Foncia | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
 | Foncière 17 | navigateur | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
 | Groupe Thisse | http | 1 | 4 | 1 | 1 | 0 | 0 | 0 | surface 2, loyer 1 |  |
-| GTF | http | 1 | 22 | 4 | 3 | 1 | 0 | 0 | vente 1, loyer 13, type de bien 1, surface 3 |  |
+| GTF | http | 1 | 22 | 4 | 4 | 0 | 0 | 0 | vente 1, loyer 13, type de bien 1, surface 3 |  |
 | Guy Hoquet | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
-| Henri Martin Immobilier | navigateur | 1 | 2 | 0 | 0 | 0 | 0 | 0 | loyer 2 |  |
+| Henri Martin Immobilier | navigateur | 1 | 1 | 0 | 0 | 0 | 0 | 0 | loyer 1 |  |
 | Immotec | http | 1 | 6 | 1 | 1 | 0 | 0 | 0 | loyer 4, type de bien 1 |  |
 | Imodirect | navigateur | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
 | IVA Immo | http | 1 | 1 | 0 | 0 | 0 | 0 | 0 | vente 1 |  |
 | Laforêt | http | 1 | 40 | 4 | 4 | 0 | 0 | 0 | loyer 25, arrondissement 8, surface 3 |  |
 | Léon Immobilier | http | 1 | 5 | 1 | 1 | 0 | 0 | 0 | loyer 2, type de bien 2 |  |
 | Les Agences de Nohé | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
-| LeSiteImmo | http | 1 | 8 | 0 | 0 | 0 | 0 | 0 | surface 2, loyer 5, vente 1 |  |
+| LeSiteImmo | http | 1 | 8 | 0 | 0 | 0 | 0 | 0 | loyer 5, surface 2, vente 1 |  |
 | Lodgis | http | 32 | 1583 | 37 | 37 | 0 | 0 | 0 | surface 401, libre trop tard 178, loyer 962, type de bien 5 |  |
 | Manda | navigateur | 1 | 20 | 2 | 2 | 0 | 0 | 0 | type de bien 3, loyer 12, surface 2, arrondissement 1 |  |
 | Marnie Immobilier | http | 1 | 1 | 0 | 0 | 0 | 0 | 0 | loyer 1 |  |
@@ -68,7 +68,7 @@
 
 ## Signalées ce passage
 
-- GTF : Paris 15e · 31 m² · 1 095 € — https://www.gtf.fr/fr/bien-immobilier-paris-louer-studio-307m2-paris-xveme-3622
+- ERA Immobilier : Paris 8e · 26 m² · 776 € — https://www.eraimmobilier.com/annonces/624693
 
 ## Exemple de carte lue par source (pour vérifier la lecture)
 
@@ -81,26 +81,26 @@
 - Cabinet Roche : Paris (75010) PARIS 10ème Quartier Mairie. A louer appartement familial 3... 66 m² - 1 940 € CC* 4 Pièce(s) 3  → https://www.cabinet-roche.fr/location/75-paris/1-paris/10-paris-1er-arrondissement/2-appartement/t4/1049-paris-10eme-quartier-mairie-a-louer-appartement-familial-3-chambres/
 - Cattalan Johnson : 18 000 €/mois Location Maison Meublée PARIS 75015 465 m2 10 Pièce(s) Réf : 7630 18 000 €/mois Ajouter à ma sél → https://www.cattalanjohnson.com/fr/details-bien/location-maison-meublee-paris-75015/7630/
 - CDC Habitat : Appartement 3 pièces - 3ème étage - 60m² Ascenseur PARIS (75019) 1 660,26 € → https://www.cdc-habitat.fr/annonces-immobilieres/location/ile-de-france/paris/paris/57091
-- Century 21 : PARIS 75004 36,64 m 2 , 2 pièces Ref : 570 Appartement F1 Bis à louer 1 550 € par mois charges comprises PARIS → https://www.century21.fr/trouver_logement/detail/17208767897/
+- Century 21 : PARIS 75013 88,58 m 2 , 3 pièces Ref : 15680 Appartement T3 à louer 3 224 € par mois charges comprises Visiter → https://www.century21.fr/trouver_logement/detail/17204406002/
 - Cosy Home : Appartement à louer 1 015 €/mois 31 m² / réf. : 1956 75012 Paris 12ème Disponible le 27/7/26 Ajouter VOIR LE D → https://www.cosyhome.net/detail/appartement/a-louer/paris-12eme-/1015/1956.html
 - Deseyne : T1 Paris 61.67 m² 1 935 €/mois Détails → https://www.deseyne.com/immobilier/appartement-t1-paris-location-fr_LA2886.htm
-- ERA Immobilier : EXCLUSIVITÉ sous compromis sous offre DÉJA VU 17 Appartement 1 p. 1 ch. 26 m² paris 17e arrondissement (75017) → https://www.eraimmobilier.com/annonces/623039
+- ERA Immobilier : EXCLUSIVITÉ sous compromis sous offre DÉJA VU 14 Appartement 2 p. 1 ch. 26 m² paris 8e arrondissement (75008)  → https://www.eraimmobilier.com/annonces/624693
 - Groupe Thisse : Appartement Paris 1 pièce(s) 34.55 m2 Loyer 1 124 € /mois 75015 PARIS 75015 - rue Vaugelas - Dans une copropri → https://www.thisse.com/annonces/fiches/3-32-34_61866101/appartement-paris-1-piece-s-34-55-m2.html
 - GTF : PARIS - Maison / Villa 23 000 € 262 m² → https://www.gtf.fr/fr/bien-immobilier-paris-louer-pars-viie-appartement-dans-hotel-particulier-avec-jardin-privatif-3367
-- Henri Martin Immobilier : Paris 16e 4 999 € / mois 125 m² · 5 pièces → https://henrimartinimmobilier.com/bien.html?id=m9
+- Henri Martin Immobilier : Paris 16e 18 000 € / mois 248 m² → https://henrimartinimmobilier.com/bien.html?id=m6
 - Immotec : Paris 15ème – Village Suisse – Studio – 32 m² – meublé 1 pièces • chambres • 32 m² • Etage 4/6 1 490 € CC Tout → https://agence-immotec.com/louer-un-bien2/paris-15eme-studio-meuble-32m2-village-suisse/
 - IVA Immo : Vente 900 000 € PROPRIÉTÉ DE CARACTÈRE AVEC VUE MER PANORAMIQUE Maison — NONZA - Corse 100 m² 4 pièces 3 ch. → https://ivaimmo.com/biens/13
 - Laforêt : Appartement 1 738 €/mois PARIS (75019) 47 m² • 2 pièces • 1 chambre Ascenseur • 1 cave • 1 salle de bain • Meu → https://www.laforet.com/agence-immobiliere/paris10saintmartin/louer/paris-19/appartement-2-pieces-53065851
 - Léon Immobilier : Appartement Paris 18 e — Jules Joffrin 1 490 € CC/mois 40,03 m² 2 pièces Etage 5 → https://leonimmobilier.fr/bien/appartement-paris-2-pieces-40-03-m2-3/
-- LeSiteImmo : iad france Partenaire Appartement à louer Location Appartement 1 pièce 1 280 € CC /mois 61 € / m² 1 pièce • 21 → https://www.lesiteimmo.com/louer/appartement-1piece/paris-3-75003/34355558
+- LeSiteImmo : Locservice Appartement à louer Appartement de 35m2 à louer sur Paris 18 1 600 € CC /mois 46 € / m² 2 pièces •  → https://www.lesiteimmo.com/louer/appartement-2pieces/paris-18-75018/34357371
 - Lodgis : Studio meublé n°10115215 10 m² Louvre 695 € /mois Disponible à partir du 31-05-2027 Paris 1° → https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA15215-rue-de-l-oratoire-appartement-paris-1.mod.html
 - Manda : À la une Précédent Suivant Chambre • 12m² • Meublé Chambre Lumineuse en Coliving – Maison Orteaux, Paris 75020 → https://www.manda.fr/flats/location-rue-des-orteaux-75020-paris-chambre-lumineuse-en-coliving-maison-orteaux-paris-meublee-12
 - Marnie Immobilier : NEUILLY-SUR-SEINE – Avenue du Roule – 2 pièces meublé NEUILLY-SUR-SEINE – Avenue du Roule – 2 pièces meublé Ma → https://www.marnieimmobilier.com/annonces/fiches/3-32-34_61831070/neuilly-sur-seine-avenue-du-roule-2-pieces-meuble.html
 - My Apartment in Paris : 4,500 € /month 3 rooms - 1 bathroom Available now Details 133 m 2 3rd floor - Stairs → https://www.my-apartment-in-paris.com/apt/v151224/
 - Oqoro : Disponible Appartement T1 bis - location meublée 20m² 0 Paris 17eme arrondissement 885 € /mois cc → https://www.oqoro.com/location/paris-17/t1-bis-6-rue-meissonier-5dfa85aa
 - Oralia : 105 € par mois / CC Parking · 5m² Paris (75012) → https://oralia.fr/location/nos-biens-a-louer/ile-de-france/paris-75/paris-75012/parking-paris-75012-fay02080442-903
-- Paris Attitude (catalogue) : Studio 20m² Grands Boulevards / Bonne Nouvelle, Paris 9 Lift 1 300 € /Month Available from 21 Dec 2026 Ref. 25 → https://www.parisattitude.com/rent-apartment/grands-boulevards-bonne-nouvelle,apartment,studio,25444.aspx
-- Paris Attitude (studios 30 m²) : Studio 28m² Jules Joffrin - Mairie du 18ème, Paris 18 1 350 € /Month Available from 18 Dec 2026 Ref. 25710 → https://www.parisattitude.com/rent-apartment/jules-joffrin---mairie-du-18eme,apartment,studio,25710.aspx
+- Paris Attitude (catalogue) : Studio 20m² Grands Boulevards / Bonne Nouvelle, Paris 9 Lift 1 300 € /Month Available from 22 Dec 2026 Ref. 25 → https://www.parisattitude.com/rent-apartment/grands-boulevards-bonne-nouvelle,apartment,studio,25444.aspx
+- Paris Attitude (studios 30 m²) : Studio 28m² Jules Joffrin - Mairie du 18ème, Paris 18 1 350 € /Month Available from 19 Dec 2026 Ref. 25710 → https://www.parisattitude.com/rent-apartment/jules-joffrin---mairie-du-18eme,apartment,studio,25710.aspx
 - Paris Gestion Immobilier : Immobilier Pro · paris Immobilier Pro location Paris 7e – Rue de Verneuil – Local professionnel de 51,48 m² en → https://www.paris-gestion-immobilier.com/property/immobilier-pro-location-paris-7e-rue-de-verneuil-local-professionnel-de-5148-m%c2%b2-en-rez-de-chaussee-paris/
 - Paris Housing : Rent ​ Furnished studio in Paris 6th ​ 1 room / 26.85m² living area without lift €1,200 / mois → https://www.paris-housing.com/rent/studios/220430
 - Parisloc : Studio • 32,93 m ² • 995 € / mois CC ALFORTVILLE (94140) Voir le bien → https://www.parisloc.com/pl_liste.pl?ACTION=DETAIL&NUM=10192
