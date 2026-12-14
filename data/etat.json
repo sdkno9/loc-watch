@@ -2739,6 +2739,119 @@
    "photo": "https://v2.immo-facile.com/office8/era_villiers/catalog/images/pr_p/6/1/8/7/0/1/1/9/61870119a.jpg?version=1797143711?update=20261213073511",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.cabinet-roche.fr/location/1-paris/studio/1044-paris-15eme-convention-a-louer-joli-studio-avec-balcon": {
+   "source": "Cabinet Roche",
+   "vuLe": "2026-12-14",
+   "envoye": true,
+   "titre": "PARIS 15ème .Convention . A louer joli studio avec Balcon",
+   "loyer": 1210,
+   "surface": 32.53,
+   "arr": 15,
+   "meuble": null,
+   "dispo": null,
+   "photo": "https://cabinetroche.staticlbi.com/1200xauto/images/biens/1/a85812caff80fe05656753b31377accf/photo_e7952e09d998bd09306c32dd131a70bd.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://plusse.co/location/20-rue-cave-paris-75018-t2-meuble-1230-cc/": {
+   "source": "Plusse",
+   "vuLe": "2026-12-14",
+   "envoye": false,
+   "titre": "Location 20 Rue Cavé-Paris-75018 - T2 Meublé - 1230 €CC - Plusse",
+   "loyer": 1230,
+   "surface": 34,
+   "arr": 18,
+   "meuble": true,
+   "dispo": "Disponible à partir du 21 décembre 2026",
+   "photo": "https://plusse.co/wp-content/uploads/1-1033.jpg",
+   "drapeaux": [],
+   "statut": "ecartee",
+   "raison": "arrondissement"
+  },
+  "https://www.lesiteimmo.com/louer/appartement-1piece/paris-2-75002/34359691": {
+   "source": "LeSiteImmo",
+   "vuLe": "2026-12-14",
+   "envoye": true,
+   "titre": "Location appartement 1 p. 25 m² à Paris 2 (1 290 €) — Réf. L-11-2505-8148",
+   "loyer": 1290,
+   "surface": 25,
+   "arr": 2,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://media.studio-net.fr/biens/34359691/x6b204cba0f054",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.laforet.com/agence-immobiliere/paris15felixfaure/louer/paris-15/appartement-1-piece-52698660": {
+   "source": "Laforêt",
+   "vuLe": "2026-12-14",
+   "envoye": true,
+   "titre": "Location appartement PARIS - 1 pièce(s) - 29 m² - 1 300 €/mois",
+   "loyer": 1300,
+   "surface": 29,
+   "arr": 15,
+   "meuble": true,
+   "dispo": "Disponible de suite",
+   "photo": "https://laforetbusiness.laforet-intranet.com/office9/laforet_20190201/catalog/images/pr_p/5/2/6/9/8/6/6/0/52698660a.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.laforet.com/agence-immobiliere/paris15saintcharles/louer/paris-15/appartement-1-piece-53066663": {
+   "source": "Laforêt",
+   "vuLe": "2026-12-14",
+   "envoye": true,
+   "titre": "Location appartement PARIS - 1 pièce(s) - 27 m² - 1 200 €/mois",
+   "loyer": 1200,
+   "surface": 27,
+   "arr": 15,
+   "meuble": true,
+   "dispo": "Disponible immédiatement",
+   "photo": "https://laforetbusiness.laforet-intranet.com/office6/laforet_127016/catalog/images/pr_p/5/3/0/6/6/6/6/3/53066663a.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.laforet.com/agence-immobiliere/paris17batignolles/louer/paris-17/appartement-2-pieces-53066035": {
+   "source": "Laforêt",
+   "vuLe": "2026-12-14",
+   "envoye": true,
+   "titre": "Location appartement PARIS - 2 pièce(s) - 34 m² - 1 056 €/mois",
+   "loyer": 1056,
+   "surface": 34,
+   "arr": 17,
+   "meuble": false,
+   "dispo": "Disponible de suite",
+   "photo": "https://laforetbusiness.laforet-intranet.com/office6/laforet_paris17villiers/catalog/images/pr_p/5/3/0/6/6/0/3/5/53066035a.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.century21.fr/trouver_logement/detail/17214515107/": {
+   "source": "Century 21",
+   "vuLe": "2026-12-14",
+   "envoye": true,
+   "titre": "Appartement F2 à louer - 2 pièces - 27,14 m2 - Paris - 75012 - ILE-DE-FRANCE",
+   "loyer": 895,
+   "surface": 27.14,
+   "arr": 12,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://www.century21.fr/imagesBien/s3/202/3634/c21_202_3634_15685_8_8FBE08CB-15DD-4E4F-B298-EC4DB2E8F2DC.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.bienici.com/annonce/location/paris-16e/appartement/1piece/ladresse-1-adresse-14727899": {
+   "source": "Bien'ici",
+   "vuLe": "2026-12-14",
+   "envoye": true,
+   "titre": "Location appartement 1 pièce 26 m², Paris 16e - 1 285 €",
+   "loyer": 1285,
+   "surface": 26,
+   "arr": 16,
+   "meuble": true,
+   "dispo": "disponible immédiatement",
+   "photo": "https://file.bienici.com/photo/ladresse-1-adresse-14727899_media.immo-facile.com_office5_ladresseparis7_020625_catalog_images_pr_web_1_4_7_2_7_8_9_9_14727899a.jpg_DATEMAJ_10_12_2026-12_51_00",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
@@ -2771,7 +2884,9 @@
   "Plusse": {},
   "Marnie Immobilier": {},
   "Deseyne": {},
-  "Samcoger": {},
+  "Samcoger": {
+   "enEchecDepuis": "2026-12-14T22:39:56.255Z"
+  },
   "Cabinet Courtois": {},
   "CPAB": {
    "modeLe": "2026-12-08"
@@ -2816,10 +2931,10 @@
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-14T05:36:31.214Z"
+   "dernierPassage": "2026-12-14T22:39:56.255Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-14T05:36:31.214Z"
+   "dernierPassage": "2026-12-14T22:39:56.255Z"
   },
   "Foncia": {
    "enEchecDepuis": "2026-12-13T14:58:43.450Z",
