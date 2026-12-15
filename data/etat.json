@@ -2861,13 +2861,25 @@
    "photo": "https://file.bienici.com/photo/ladresse-1-adresse-14727899_media.immo-facile.com_office5_ladresseparis7_020625_catalog_images_pr_web_1_4_7_2_7_8_9_9_14727899a.jpg_DATEMAJ_10_12_2026-12_51_00",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.bienici.com/annonce/location/paris-3e/appartement/1piece/ag753199-566478095": {
+   "source": "Bien'ici",
+   "vuLe": "2026-12-15",
+   "envoye": true,
+   "titre": "Location studio meublé 25 m², Paris 3e - 1 300 €",
+   "loyer": 1300,
+   "surface": 25,
+   "arr": 3,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://file.bienici.com/photo/ag753199-566478095_photos.ubiflow.net_753199_566478095_photos_1.jpg_INSOON_EB_5512801818_20261211143934",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
   "Cabinet Gerloge": {},
-  "GTF": {
-   "enEchecDepuis": "2026-12-14T23:23:23.255Z"
-  },
+  "GTF": {},
   "Paris Gestion Immobilier": {},
   "Agesloc": {},
   "Léon Immobilier": {},
@@ -2940,12 +2952,14 @@
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-14T22:39:56.255Z"
+   "dernierPassage": "2026-12-15T17:00:01.070Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-14T22:39:56.255Z"
+   "dernierPassage": "2026-12-15T17:00:01.070Z"
   },
-  "Foncia": {},
+  "Foncia": {
+   "enEchecDepuis": "2026-12-15T17:00:01.070Z"
+  },
   "Laforêt": {},
   "Orpi": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
