@@ -2906,6 +2906,76 @@
    "photo": "https://laforetbusiness.laforet-intranet.com/office9/lfparis15_060923/catalog/images/pr_p/5/3/0/6/9/0/9/6/53069096a.jpg",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.gtf.fr/fr/bien-immobilier-paris-pairs-xiiieme-st-marcelcampo-formio-2-pieces-de-3315-m2-3627": {
+   "source": "GTF",
+   "vuLe": "2026-12-16",
+   "envoye": true,
+   "titre": "Pairs XIIIème, St Marcel/Campo Formio, 2 Pièces de 33,15 m² : PARIS 75013 33.15 m² | GTF Location",
+   "loyer": 1072,
+   "surface": 33,
+   "arr": 13,
+   "meuble": true,
+   "dispo": "LIBRE DE SUITE",
+   "photo": "https://www.gtf.fr/sites/vaneau_gtf/files/images/property/3627/43bf951abc99618d3014c5e3021d3ece.jpeg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.century21.fr/trouver_logement/detail/17220726064/": {
+   "source": "Century 21",
+   "vuLe": "2026-12-16",
+   "envoye": true,
+   "titre": "Appartement F1 à louer - 1 pièce - 26,50 m2 - Paris - 75012 - ILE-DE-FRANCE",
+   "loyer": 1023,
+   "surface": 26.5,
+   "arr": 12,
+   "meuble": true,
+   "dispo": "Libre le : 22 novembre 2022",
+   "photo": "https://www.century21.fr/imagesBien/s3/202/3634/c21_202_3634_15689_8_6280FDD7-081E-4D43-A598-AB2454528551.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.century21.fr/trouver_logement/detail/17215785404/": {
+   "source": "Century 21",
+   "vuLe": "2026-12-16",
+   "envoye": true,
+   "titre": "Appartement F1 à louer - 1 pièce - 26,78 m2 - Paris - 75003 - ILE-DE-FRANCE",
+   "loyer": 1180.12,
+   "surface": 26.78,
+   "arr": 3,
+   "meuble": false,
+   "dispo": null,
+   "photo": "https://www.century21.fr/imagesBien/s3/202/3332/c21_202_3332_1983_8_7949CEB8-621F-4494-97BE-09BA4D9FCF2D.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.bienici.com/annonce/location/paris-15e/appartement/1piece/century-21-202_452_23556": {
+   "source": "Bien'ici",
+   "vuLe": "2026-12-16",
+   "envoye": true,
+   "titre": "Location studio meublé 29 m², Paris 15e - 1 240 €",
+   "loyer": 1240,
+   "surface": 29,
+   "arr": 15,
+   "meuble": true,
+   "dispo": "Libre immédiatement",
+   "photo": "https://file.bienici.com/photo/century-21-202_452_23556_images.century21.fr_202_452_c21_202_452_23556_1_A477F34E-9582-4950-AB4B-921E2B35D674.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA21727-rue-de-la-roquette-appartement-paris-11.mod.html": {
+   "source": "Lodgis",
+   "vuLe": "2026-12-16",
+   "envoye": true,
+   "titre": "Location studio avec garage Paris 11° (RUE DE LA ROQUETTE) | Meublé 24 m² Bastille | Lodgis",
+   "loyer": 950,
+   "surface": 24,
+   "arr": 11,
+   "meuble": true,
+   "dispo": "Disponible à partir du 25-01-2027",
+   "photo": "https://www.lodgis.com/photos/lpa/ap/21727/G/G11.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
@@ -2938,7 +3008,9 @@
   "Plusse": {},
   "Marnie Immobilier": {},
   "Deseyne": {},
-  "Samcoger": {},
+  "Samcoger": {
+   "enEchecDepuis": "2026-12-16T18:52:20.826Z"
+  },
   "Cabinet Courtois": {},
   "CPAB": {
    "modeLe": "2026-12-16"
@@ -2983,10 +3055,10 @@
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-16T07:59:13.288Z"
+   "dernierPassage": "2026-12-16T18:52:20.826Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-16T07:59:13.288Z"
+   "dernierPassage": "2026-12-16T18:52:20.826Z"
   },
   "Foncia": {
    "enEchecDepuis": "2026-12-15T17:00:01.070Z",
