@@ -3069,18 +3069,56 @@
    "photo": "https://file.bienici.com/photo/gedeon-27330491_media.studio-net.fr_biens_27330491_6b192af713b5e",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.parisloc.com/pl_liste.pl?ACTION=DETAIL&NUM=8148": {
+   "source": "Parisloc",
+   "vuLe": "2026-12-17",
+   "envoye": true,
+   "titre": "Annonce Immobilière",
+   "loyer": 1290,
+   "surface": 25.47,
+   "arr": 2,
+   "meuble": true,
+   "dispo": "Libre le 16/12/2026",
+   "photo": "https://www.parisloc.com/cgi-bin/photo/photo_cached.php?file_date=1797266876&src=../../photos/11/8148/11-8148-photo_fiche.jpg&w=2000&h=2000&q=85",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://plusse.co/location/10-rue-de-rambervillers-paris-75012-t2-meuble-1098-cc/": {
+   "source": "Plusse",
+   "vuLe": "2026-12-17",
+   "envoye": true,
+   "titre": "Location 10 Rue De Rambervillers - Paris - 75012 - T2 Meublé - 1098 €CC - Plusse",
+   "loyer": 1098,
+   "surface": 27,
+   "arr": 12,
+   "meuble": true,
+   "dispo": "Disponible le 28 décembre 2026",
+   "photo": "https://plusse.co/wp-content/uploads/1-1060.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.laforet.com/agence-immobiliere/paris15vaugirard/louer/paris-15/appartement-1-piece-53073897": {
+   "source": "Laforêt",
+   "vuLe": "2026-12-17",
+   "envoye": true,
+   "titre": "Location appartement PARIS - 1 pièce(s) - 29 m² - 1 225 €/mois",
+   "loyer": 1225,
+   "surface": 29,
+   "arr": 15,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://laforetbusiness.laforet-intranet.com/office9/lfparis15_060923/catalog/images/pr_p/5/3/0/7/3/8/9/7/53073897a.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
   "Cabinet Gerloge": {},
   "GTF": {},
   "Paris Gestion Immobilier": {},
-  "Agesloc": {
-   "enEchecDepuis": "2026-12-17T07:07:22.978Z"
-  },
-  "Léon Immobilier": {
-   "enEchecDepuis": "2026-12-17T07:07:22.978Z"
-  },
+  "Agesloc": {},
+  "Léon Immobilier": {},
   "Parisloc": {},
   "Groupe Thisse": {},
   "Cabinet Roche": {},
@@ -3105,9 +3143,7 @@
   "Plusse": {},
   "Marnie Immobilier": {},
   "Deseyne": {},
-  "Samcoger": {
-   "enEchecDepuis": "2026-12-17T07:07:22.978Z"
-  },
+  "Samcoger": {},
   "Cabinet Courtois": {},
   "CPAB": {
    "modeLe": "2026-12-16"
@@ -3115,7 +3151,9 @@
   "Cogeim": {
    "modeLe": "2026-12-16"
   },
-  "Sogestim": {},
+  "Sogestim": {
+   "modeLe": "2026-12-17"
+  },
   "Paris Seine Immobilier": {
    "modeLe": "2026-12-16"
   },
@@ -3152,10 +3190,10 @@
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-17T07:07:22.978Z"
+   "dernierPassage": "2026-12-17T14:17:04.320Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-17T07:07:22.978Z"
+   "dernierPassage": "2026-12-17T14:17:04.320Z"
   },
   "Foncia": {
    "enEchecDepuis": "2026-12-15T17:00:01.070Z",
@@ -3168,7 +3206,8 @@
   },
   "Century 21": {},
   "Guy Hoquet": {
-   "modeLe": "2026-12-16"
+   "modeLe": "2026-12-16",
+   "enEchecDepuis": "2026-12-17T14:17:04.320Z"
   },
   "Citya": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
