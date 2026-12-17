@@ -3041,14 +3041,46 @@
    "photo": "https://www.lodgis.com/photos/lpa/ap/14904/G/G11.jpg",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.lesiteimmo.com/louer/appartement-1piece/paris-14-75014/34371014": {
+   "source": "LeSiteImmo",
+   "vuLe": "2026-12-17",
+   "envoye": true,
+   "titre": "Location appartement 1 p. 30 m² à Paris 14 (1 200 €) — Réf. LS-148223",
+   "loyer": 1200,
+   "surface": 30,
+   "arr": 14,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://media.studio-net.fr/biens/34371014/x6b2352c8efe36",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.bienici.com/annonce/location/paris-2e/appartement/1piece/gedeon-27330491": {
+   "source": "Bien'ici",
+   "vuLe": "2026-12-17",
+   "envoye": true,
+   "titre": "Location appartement meublé 1 pièce 25 m², Paris 2e - 1 170 €",
+   "loyer": 1170,
+   "surface": 25,
+   "arr": 2,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://file.bienici.com/photo/gedeon-27330491_media.studio-net.fr_biens_27330491_6b192af713b5e",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
   "Cabinet Gerloge": {},
   "GTF": {},
   "Paris Gestion Immobilier": {},
-  "Agesloc": {},
-  "Léon Immobilier": {},
+  "Agesloc": {
+   "enEchecDepuis": "2026-12-17T07:07:22.978Z"
+  },
+  "Léon Immobilier": {
+   "enEchecDepuis": "2026-12-17T07:07:22.978Z"
+  },
   "Parisloc": {},
   "Groupe Thisse": {},
   "Cabinet Roche": {},
@@ -3073,7 +3105,9 @@
   "Plusse": {},
   "Marnie Immobilier": {},
   "Deseyne": {},
-  "Samcoger": {},
+  "Samcoger": {
+   "enEchecDepuis": "2026-12-17T07:07:22.978Z"
+  },
   "Cabinet Courtois": {},
   "CPAB": {
    "modeLe": "2026-12-16"
@@ -3118,10 +3152,10 @@
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-17T00:53:40.124Z"
+   "dernierPassage": "2026-12-17T07:07:22.978Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-17T00:53:40.124Z"
+   "dernierPassage": "2026-12-17T07:07:22.978Z"
   },
   "Foncia": {
    "enEchecDepuis": "2026-12-15T17:00:01.070Z",
