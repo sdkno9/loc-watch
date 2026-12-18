@@ -3165,16 +3165,34 @@
    "photo": "https://www.lodgis.com/photos/lpa/ap/7201/G/G11.jpg",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.bienici.com/annonce/location/paris-12e/appartement/1piece/immo-facile-61717567": {
+   "source": "Bien'ici",
+   "vuLe": "2026-12-18",
+   "envoye": true,
+   "titre": "Location appartement 1 pièce 28 m², Paris 12e - 1 155 €",
+   "loyer": 1155,
+   "surface": 28,
+   "arr": 12,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://file.bienici.com/photo/immo-facile-61717567_media.immo-facile.com_office12_ajpimm_2003041440_catalog_images_pr_web_6_1_7_1_7_5_6_7_61717567a.jpg_DATEMAJ_30_11_2026-17_16_54",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
   "Cabinet Gerloge": {},
   "GTF": {},
   "Paris Gestion Immobilier": {},
-  "Agesloc": {},
+  "Agesloc": {
+   "enEchecDepuis": "2026-12-18T02:07:30.373Z"
+  },
   "Léon Immobilier": {},
   "Parisloc": {},
-  "Groupe Thisse": {},
+  "Groupe Thisse": {
+   "enEchecDepuis": "2026-12-18T02:07:30.373Z"
+  },
   "Cabinet Roche": {},
   "Patrimoine Immo": {},
   "Doly": {
@@ -3195,9 +3213,13 @@
    "mode": "navigateur"
   },
   "Plusse": {},
-  "Marnie Immobilier": {},
+  "Marnie Immobilier": {
+   "enEchecDepuis": "2026-12-18T02:07:30.373Z"
+  },
   "Deseyne": {},
-  "Samcoger": {},
+  "Samcoger": {
+   "enEchecDepuis": "2026-12-18T02:07:30.373Z"
+  },
   "Cabinet Courtois": {},
   "CPAB": {
    "modeLe": "2026-12-16"
@@ -3206,10 +3228,12 @@
    "modeLe": "2026-12-16"
   },
   "Sogestim": {
-   "modeLe": "2026-12-17"
+   "modeLe": "2026-12-17",
+   "enEchecDepuis": "2026-12-18T02:07:30.373Z"
   },
   "Paris Seine Immobilier": {
-   "modeLe": "2026-12-16"
+   "modeLe": "2026-12-16",
+   "enEchecDepuis": "2026-12-18T02:07:30.373Z"
   },
   "Cabinet KMI": {
    "modeLe": "2026-12-16"
