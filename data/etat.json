@@ -3193,13 +3193,68 @@
    "photo": "https://file.bienici.com/photo/gedeon-34343625_media.studio-net.fr_biens_34343625_6b1ae50fcb041",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://patrimoine-immo.com/annonce-immobiliere/48215600-location-appartement-26m2-paris-8/": {
+   "source": "Patrimoine Immo",
+   "vuLe": "2026-12-18",
+   "envoye": true,
+   "titre": "Meublé 26 m² · Paris 8e · 1 100 € (48215600) | Patrimoine Immo",
+   "loyer": 1100,
+   "surface": 26,
+   "arr": 8,
+   "meuble": true,
+   "dispo": "Disponible à partir du 03/12/2026",
+   "photo": "https://photo.patrimoine-immo.com/i/2026/12/215e837f225e.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.laforet.com/agence-immobiliere/paris13-arago/louer/paris-13/appartement-3-pieces-53074267": {
+   "source": "Laforêt",
+   "vuLe": "2026-12-18",
+   "envoye": true,
+   "titre": "Location appartement PARIS - 3 pièce(s) - 39 m² - 1 296 €/mois",
+   "loyer": 1296,
+   "surface": 39,
+   "arr": 13,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://laforetbusiness.laforet-intranet.com/office9/laforet_paris5monge/catalog/images/pr_p/5/3/0/7/4/2/6/7/53074267a.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.bienici.com/annonce/location/paris-17e/appartement/1piece/apimo-87719581": {
+   "source": "Bien'ici",
+   "vuLe": "2026-12-18",
+   "envoye": true,
+   "titre": "Location appartement meublé 1 pièce 27 m², Paris 17e - 1 275 €",
+   "loyer": 1275,
+   "surface": 27,
+   "arr": 17,
+   "meuble": true,
+   "dispo": "DISPONIBLE IMMEDIATEMENT",
+   "photo": "https://file.bienici.com/photo/apimo-87719581_media.apimo.pro_cache_56c31262f416f510fa451c56856d3bfb_ba9788ae5e_640-original.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.parisattitude.com/rent-apartment/kremlin-bicetre,apartment,1-bedroom,22375.aspx": {
+   "source": "Paris Attitude (catalogue)",
+   "vuLe": "2026-12-18",
+   "envoye": false,
+   "titre": "Furnished apartment - 33m² - 1 bedroom - Le Kremlin-Bicêtre 94270 - 22375 | Paris Attitude",
+   "loyer": 1250,
+   "surface": 33,
+   "arr": null,
+   "meuble": true,
+   "dispo": "Available from 10 Jan 2027",
+   "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/22375/photo/_PP_/image00006.jpeg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=7a9fc010aa2618103728c3d1cddd1fcefb42a97b&xyz&width=540&dpr=1.5&force_format=webp&q=70",
+   "drapeaux": [],
+   "statut": "ecartee",
+   "raison": "hors Paris"
   }
  },
  "sources": {
   "Cabinet Gerloge": {},
-  "GTF": {
-   "enEchecDepuis": "2026-12-18T08:07:45.845Z"
-  },
+  "GTF": {},
   "Paris Gestion Immobilier": {},
   "Agesloc": {},
   "Léon Immobilier": {},
@@ -3219,9 +3274,7 @@
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
    "alerte": true
   },
-  "Immotec": {
-   "enEchecDepuis": "2026-12-18T08:07:45.845Z"
-  },
+  "Immotec": {},
   "Cabinet Michou": {
    "modeLe": "2026-12-08",
    "mode": "navigateur"
@@ -3271,19 +3324,22 @@
    "mode": "navigateur"
   },
   "CDC Habitat": {
-   "enEchecDepuis": "2026-12-18T08:07:45.845Z"
+   "enEchecDepuis": "2026-12-18T08:07:45.845Z",
+   "alerte": true
   },
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-18T08:07:45.845Z"
+   "dernierPassage": "2026-12-18T14:57:56.905Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-18T08:07:45.845Z"
+   "dernierPassage": "2026-12-18T14:57:56.905Z"
   },
-  "Foncia": {},
+  "Foncia": {
+   "enEchecDepuis": "2026-12-18T14:57:56.905Z"
+  },
   "Laforêt": {},
   "Orpi": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
