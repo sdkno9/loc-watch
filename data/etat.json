@@ -3179,20 +3179,32 @@
    "photo": "https://file.bienici.com/photo/immo-facile-61717567_media.immo-facile.com_office12_ajpimm_2003041440_catalog_images_pr_web_6_1_7_1_7_5_6_7_61717567a.jpg_DATEMAJ_30_11_2026-17_16_54",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.bienici.com/annonce/location/paris-5e/appartement/1piece/gedeon-34343625": {
+   "source": "Bien'ici",
+   "vuLe": "2026-12-18",
+   "envoye": true,
+   "titre": "Location appartement 1 pièce 26 m², Paris 5e - 1 099 €",
+   "loyer": 1099,
+   "surface": 26,
+   "arr": 5,
+   "meuble": false,
+   "dispo": "Disponible le 19 décembre 2026",
+   "photo": "https://file.bienici.com/photo/gedeon-34343625_media.studio-net.fr_biens_34343625_6b1ae50fcb041",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
   "Cabinet Gerloge": {},
-  "GTF": {},
-  "Paris Gestion Immobilier": {},
-  "Agesloc": {
-   "enEchecDepuis": "2026-12-18T02:07:30.373Z"
+  "GTF": {
+   "enEchecDepuis": "2026-12-18T08:07:45.845Z"
   },
+  "Paris Gestion Immobilier": {},
+  "Agesloc": {},
   "Léon Immobilier": {},
   "Parisloc": {},
-  "Groupe Thisse": {
-   "enEchecDepuis": "2026-12-18T02:07:30.373Z"
-  },
+  "Groupe Thisse": {},
   "Cabinet Roche": {},
   "Patrimoine Immo": {},
   "Doly": {
@@ -3207,19 +3219,17 @@
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
    "alerte": true
   },
-  "Immotec": {},
+  "Immotec": {
+   "enEchecDepuis": "2026-12-18T08:07:45.845Z"
+  },
   "Cabinet Michou": {
    "modeLe": "2026-12-08",
    "mode": "navigateur"
   },
   "Plusse": {},
-  "Marnie Immobilier": {
-   "enEchecDepuis": "2026-12-18T02:07:30.373Z"
-  },
+  "Marnie Immobilier": {},
   "Deseyne": {},
-  "Samcoger": {
-   "enEchecDepuis": "2026-12-18T02:07:30.373Z"
-  },
+  "Samcoger": {},
   "Cabinet Courtois": {},
   "CPAB": {
    "modeLe": "2026-12-16"
@@ -3228,12 +3238,10 @@
    "modeLe": "2026-12-16"
   },
   "Sogestim": {
-   "modeLe": "2026-12-17",
-   "enEchecDepuis": "2026-12-18T02:07:30.373Z"
+   "modeLe": "2026-12-17"
   },
   "Paris Seine Immobilier": {
-   "modeLe": "2026-12-16",
-   "enEchecDepuis": "2026-12-18T02:07:30.373Z"
+   "modeLe": "2026-12-16"
   },
   "Cabinet KMI": {
    "modeLe": "2026-12-16"
@@ -3262,20 +3270,20 @@
    "modeLe": "2026-12-08",
    "mode": "navigateur"
   },
-  "CDC Habitat": {},
+  "CDC Habitat": {
+   "enEchecDepuis": "2026-12-18T08:07:45.845Z"
+  },
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-17T23:01:08.245Z"
+   "dernierPassage": "2026-12-18T08:07:45.845Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-17T23:01:08.245Z"
+   "dernierPassage": "2026-12-18T08:07:45.845Z"
   },
-  "Foncia": {
-   "enEchecDepuis": "2026-12-17T23:01:08.245Z"
-  },
+  "Foncia": {},
   "Laforêt": {},
   "Orpi": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
