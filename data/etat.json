@@ -3269,11 +3269,11 @@
  },
  "sources": {
   "Cabinet Gerloge": {},
-  "GTF": {},
-  "Paris Gestion Immobilier": {},
-  "Agesloc": {
-   "enEchecDepuis": "2026-12-18T19:40:48.014Z"
+  "GTF": {
+   "enEchecDepuis": "2026-12-19T02:38:05.156Z"
   },
+  "Paris Gestion Immobilier": {},
+  "Agesloc": {},
   "Léon Immobilier": {},
   "Parisloc": {},
   "Groupe Thisse": {},
@@ -3291,7 +3291,9 @@
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
    "alerte": true
   },
-  "Immotec": {},
+  "Immotec": {
+   "enEchecDepuis": "2026-12-19T02:38:05.156Z"
+  },
   "Cabinet Michou": {
    "modeLe": "2026-12-08",
    "mode": "navigateur"
@@ -3311,8 +3313,7 @@
    "modeLe": "2026-12-17"
   },
   "Paris Seine Immobilier": {
-   "modeLe": "2026-12-16",
-   "enEchecDepuis": "2026-12-18T23:35:13.047Z"
+   "modeLe": "2026-12-16"
   },
   "Cabinet KMI": {
    "modeLe": "2026-12-16"
@@ -3341,7 +3342,9 @@
    "modeLe": "2026-12-08",
    "mode": "navigateur"
   },
-  "CDC Habitat": {},
+  "CDC Habitat": {
+   "enEchecDepuis": "2026-12-19T02:38:05.156Z"
+  },
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
@@ -3352,10 +3355,7 @@
   "Paris Housing": {
    "dernierPassage": "2026-12-18T23:35:13.047Z"
   },
-  "Foncia": {
-   "enEchecDepuis": "2026-12-18T14:57:56.905Z",
-   "alerte": true
-  },
+  "Foncia": {},
   "Laforêt": {},
   "Orpi": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
