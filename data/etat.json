@@ -3269,12 +3269,11 @@
  },
  "sources": {
   "Cabinet Gerloge": {},
-  "GTF": {
-   "enEchecDepuis": "2026-12-19T02:38:05.156Z",
-   "alerte": true
-  },
+  "GTF": {},
   "Paris Gestion Immobilier": {},
-  "Agesloc": {},
+  "Agesloc": {
+   "enEchecDepuis": "2026-12-19T14:57:01.086Z"
+  },
   "Léon Immobilier": {},
   "Parisloc": {},
   "Groupe Thisse": {},
@@ -3341,19 +3340,16 @@
    "modeLe": "2026-12-08",
    "mode": "navigateur"
   },
-  "CDC Habitat": {
-   "enEchecDepuis": "2026-12-19T02:38:05.156Z",
-   "alerte": true
-  },
+  "CDC Habitat": {},
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-19T09:03:34.670Z"
+   "dernierPassage": "2026-12-19T14:57:01.086Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-19T09:03:34.670Z"
+   "dernierPassage": "2026-12-19T14:57:01.086Z"
   },
   "Foncia": {
    "enEchecDepuis": "2026-12-19T09:03:34.670Z"
@@ -3365,7 +3361,8 @@
   },
   "Century 21": {},
   "Guy Hoquet": {
-   "modeLe": "2026-12-16"
+   "modeLe": "2026-12-16",
+   "enEchecDepuis": "2026-12-19T14:57:01.086Z"
   },
   "Citya": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
