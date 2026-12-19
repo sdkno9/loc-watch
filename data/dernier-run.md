@@ -1,12 +1,12 @@
 # Dernier passage
 
-- Date : samedi 19 décembre 2026 à 20:04 (heure de Paris)
-- Durée : 81 s — 77 requêtes, 9 pages ouvertes au navigateur
-- Sources lues : 51 (dont 34 avec des annonces, 8 avec un problème)
-- Annonces repérées : 2083 — dans les critères : 77 — déjà connues : 77
+- Date : samedi 19 décembre 2026 à 23:02 (heure de Paris)
+- Durée : 154 s — 185 requêtes, 9 pages ouvertes au navigateur
+- Sources lues : 53 (dont 36 avec des annonces, 8 avec un problème)
+- Annonces repérées : 6095 — dans les critères : 150 — déjà connues : 150
 - Nouvelles annonces signalées ce passage : 0
 - Annonces suivies en mémoire : 136
-- E-mail : envoyé : « Veille location : sites illisibles »
+- E-mail : rien à envoyer
 
 ## Par source
 
@@ -14,7 +14,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|
 | Agesloc | http | 1 | 3 | 2 | 2 | 0 | 0 | 0 | loyer 1 |  |
 | Avant-Garde | http | 1 | 7 | 0 | 0 | 0 | 0 | 0 | loyer 7 |  |
-| Bien'ici | navigateur | 1 | 2 | 2 | 2 | 0 | 0 | 0 |  |  |
+| Bien'ici | navigateur | 1 | 3 | 3 | 3 | 0 | 0 | 0 |  |  |
 | Cabinet Courtois | http | 1 | 1 | 0 | 0 | 0 | 0 | 0 | type de bien 1 |  |
 | Cabinet Gerloge | http | 1 | 25 | 4 | 4 | 0 | 0 | 0 | surface 6, loyer 4, type de bien 11 |  |
 | Cabinet KMI | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
@@ -52,10 +52,10 @@
 | Orpi | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | lecture interdite par robots.txt |
 | OYD Gestion | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | page trop lourde |
 | Palisseaux Immobilier | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
-| Paris Attitude (catalogue) | pas ce passage | | | | | | | | | |
+| Paris Attitude (catalogue) | http | 95 | 3730 | 48 | 48 | 0 | 0 | 0 | surface 465, loyer 2965, arrondissement 85, type de bien 36, libre trop tard 128, vente 3 |  |
 | Paris Attitude (studios 30 m²) | http | 5 | 200 | 8 | 8 | 0 | 0 | 0 | loyer 154, arrondissement 14, libre trop tard 23, type de bien 1 |  |
 | Paris Gestion Immobilier | navigateur | 1 | 12 | 1 | 1 | 0 | 0 | 0 | loyer 5, surface 3, hors Paris 2, type de bien 1 |  |
-| Paris Housing | pas ce passage | | | | | | | | | |
+| Paris Housing | http | 13 | 281 | 24 | 24 | 0 | 0 | 0 | loyer 223, surface 31, arrondissement 3 |  |
 | Paris Seine Immobilier | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
 | Parisloc | http | 1 | 8 | 1 | 1 | 0 | 0 | 0 | hors Paris 3, loyer 4 |  |
 | Patrimoine Immo | http | 1 | 6 | 1 | 1 | 0 | 0 | 0 | surface 1, loyer 4 |  |
@@ -95,8 +95,10 @@
 - My Apartment in Paris : 4,500 € /month 3 rooms - 1 bathroom Available now Details 133 m 2 3rd floor - Stairs → https://www.my-apartment-in-paris.com/apt/v151224/
 - Oqoro : Disponible Appartement T3 - location meublée 71m² 2 Paris 17eme arrondissement 3 000 € /mois cc → https://www.oqoro.com/location/paris-17/t3-8-rue-meissonier-635c4c0d
 - Oralia : 105 € par mois / CC Parking · 5m² Paris (75012) → https://oralia.fr/location/nos-biens-a-louer/ile-de-france/paris-75/paris-75012/parking-paris-75012-fay02080442-903
+- Paris Attitude (catalogue) : Studio 20m² Grands Boulevards / Bonne Nouvelle, Paris 9 Lift 1 300 € /Month Available from 27 Dec 2026 Ref. 25 → https://www.parisattitude.com/rent-apartment/grands-boulevards-bonne-nouvelle,apartment,studio,25444.aspx
 - Paris Attitude (studios 30 m²) : Studio alcove 30m² Le Marais, Paris 4 1 850 € /Month Available from 25 Dec 2026 Ref. 26766 → https://www.parisattitude.com/rent-apartment/le-marais,apartment,studio-alcove,26766.aspx
 - Paris Gestion Immobilier : Immobilier Pro · paris Immobilier Pro location Paris 7e – Rue de Verneuil – Local professionnel de 51,48 m² en → https://www.paris-gestion-immobilier.com/property/immobilier-pro-location-paris-7e-rue-de-verneuil-local-professionnel-de-5148-m%c2%b2-en-rez-de-chaussee-paris/
+- Paris Housing : Rent ​ Furnished studio in Paris 7th ​ 1 room / 28.38m² living area without lift €1,500 / mois → https://www.paris-housing.com/rent/studios/140288
 - Parisloc : Studio • 32,93 m ² • 995 € / mois CC ALFORTVILLE (94140) Voir le bien → https://www.parisloc.com/pl_liste.pl?ACTION=DETAIL&NUM=10192
 - Patrimoine Immo : Location meublée 760 € / mois Paris 2e 15 m² · 1 pièce Disponible à partir du 15/01/2027 → https://patrimoine-immo.com/annonce-immobiliere/90000008-location-appartement-15m2-paris-2/
 - Perenium : STUDIO A LOUER PARIS 16EME ARRONDISSEMENT 35.1 m 2 1 619 € charges comprises par mois → https://www.perenium.eu/fiche-studio-a-louer-paris-16eme-arrondissement-ref-3010877.php
