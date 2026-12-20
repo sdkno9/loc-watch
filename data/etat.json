@@ -3274,11 +3274,46 @@
    "drapeaux": [],
    "statut": "ecartee",
    "raison": "hors Paris"
+  },
+  "https://www.parisattitude.com/rent-apartment/boulogne-billancourt,apartment,1-bedroom,11045.aspx": {
+   "source": "Paris Attitude (catalogue)",
+   "vuLe": "2026-12-20",
+   "envoye": false,
+   "titre": "1 bedroom 26m² Boulogne-Billancourt 1 177 € /Month Available from 02 juil. 2027 Ref. 11045",
+   "loyer": 1177,
+   "surface": 26,
+   "arr": null,
+   "statut": "indisponible",
+   "raison": "fiche retirée du site"
+  },
+  "https://www.parisattitude.com/rent-apartment/poissonniere,apartment,1-bedroom,11181.aspx": {
+   "source": "Paris Attitude (catalogue)",
+   "vuLe": "2026-12-20",
+   "envoye": false,
+   "titre": "1 bedroom 25m² Poissonnière, Paris 9 1 290 € /Month Available from 02 juil. 2027 Ref. 11181",
+   "loyer": 1290,
+   "surface": 25,
+   "arr": 9,
+   "statut": "indisponible",
+   "raison": "fiche retirée du site"
+  },
+  "https://www.parisattitude.com/rent-apartment/montparnasse,apartment,1-bedroom,11651.aspx": {
+   "source": "Paris Attitude (catalogue)",
+   "vuLe": "2026-12-20",
+   "envoye": false,
+   "titre": "1 bedroom 25m² Montparnasse, Paris 14 1 290 € /Month Available from 02 juil. 2027 Ref. 11651",
+   "loyer": 1290,
+   "surface": 25,
+   "arr": 14,
+   "statut": "indisponible",
+   "raison": "fiche retirée du site"
   }
  },
  "sources": {
   "Cabinet Gerloge": {},
-  "GTF": {},
+  "GTF": {
+   "enEchecDepuis": "2026-12-20T21:28:55.512Z"
+  },
   "Paris Gestion Immobilier": {},
   "Agesloc": {},
   "Léon Immobilier": {},
@@ -3298,7 +3333,9 @@
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
    "alerte": true
   },
-  "Immotec": {},
+  "Immotec": {
+   "enEchecDepuis": "2026-12-20T21:28:55.512Z"
+  },
   "Cabinet Michou": {
    "modeLe": "2026-12-08",
    "mode": "navigateur"
@@ -3347,20 +3384,20 @@
    "modeLe": "2026-12-08",
    "mode": "navigateur"
   },
-  "CDC Habitat": {},
+  "CDC Habitat": {
+   "enEchecDepuis": "2026-12-20T21:28:55.512Z"
+  },
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-20T12:48:37.859Z"
+   "dernierPassage": "2026-12-20T21:28:55.512Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-20T12:48:37.859Z"
+   "dernierPassage": "2026-12-20T21:28:55.512Z"
   },
-  "Foncia": {
-   "enEchecDepuis": "2026-12-20T12:48:37.859Z"
-  },
+  "Foncia": {},
   "Laforêt": {},
   "Orpi": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
@@ -3368,7 +3405,8 @@
   },
   "Century 21": {},
   "Guy Hoquet": {
-   "modeLe": "2026-12-16"
+   "modeLe": "2026-12-16",
+   "enEchecDepuis": "2026-12-20T21:28:55.512Z"
   },
   "Citya": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
