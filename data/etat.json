@@ -3434,15 +3434,97 @@
    "photo": "https://www.lodgis.com/photos/lpa/ap/4437/G/G11.jpg",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.laforet.com/agence-immobiliere/paris13-jeannedarc/louer/paris/appartement-2-pieces-53066310": {
+   "source": "Laforêt",
+   "vuLe": "2026-12-21",
+   "envoye": true,
+   "titre": "Location appartement près de PARIS - 2 pièce(s) - 34 m² - 1 250 €/mois",
+   "loyer": 1250,
+   "surface": 34,
+   "arr": 13,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://laforetbusiness.laforet-intranet.com/office9/laforet_paris13jeannedarc_gwe/catalog/images/pr_p/5/3/0/6/6/3/1/0/53066310a.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.century21.fr/trouver_logement/detail/17231604158/": {
+   "source": "Century 21",
+   "vuLe": "2026-12-21",
+   "envoye": true,
+   "titre": "Appartement à louer - 2 pièces - 27,50 m2 - Paris - 75014 - ILE-DE-FRANCE",
+   "loyer": 1210,
+   "surface": 27.5,
+   "arr": 14,
+   "meuble": true,
+   "dispo": "Libre de suite",
+   "photo": "https://www.century21.fr/imagesBien/s3/202/3165/c21_202_3165_3000_8_61F83568-57FC-4EF8-BF27-8FCE6033E209.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.century21.fr/trouver_logement/detail/17200525953/": {
+   "source": "Century 21",
+   "vuLe": "2026-12-21",
+   "envoye": true,
+   "titre": "Appartement F1 à louer - 1 pièce - 28,90 m2 - Paris - 75015 - ILE-DE-FRANCE",
+   "loyer": 1107,
+   "surface": 28.9,
+   "arr": 15,
+   "meuble": true,
+   "dispo": "DISPONIBLE LE 18 DECEMBRE 2026",
+   "photo": "https://www.century21.fr/imagesBien/s3/202/69/c21_202_69_34020_8_83C67E60-077F-4DBF-8B49-6386D189655A.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.laforet.com/agence-immobiliere/paris15vaugirard/louer/paris-15/appartement-1-piece-53076878": {
+   "source": "Laforêt",
+   "vuLe": "2026-12-21",
+   "envoye": true,
+   "titre": "Location appartement PARIS - 1 pièce(s) - 29 m² - 1 225 €/mois",
+   "loyer": 1225,
+   "surface": 29,
+   "arr": 15,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://laforetbusiness.laforet-intranet.com/office9/lfparis15_060923/catalog/images/pr_p/5/3/0/7/6/8/7/8/53076878a.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.century21.fr/trouver_logement/detail/17201569842/": {
+   "source": "Century 21",
+   "vuLe": "2026-12-21",
+   "envoye": true,
+   "titre": "Appartement F2 à louer - 2 pièces - 35,71 m2 - Paris - 75012 - ILE-DE-FRANCE",
+   "loyer": 1100,
+   "surface": 35.71,
+   "arr": 12,
+   "meuble": true,
+   "dispo": "Disponible immédiatement",
+   "photo": "https://www.century21.fr/imagesBien/s3/202/682/c21_202_682_31644_8_E3EFF69D-93E5-4F30-B55A-593E8D7694BC.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.bienici.com/annonce/location/paris-15e/appartement/1piece/laforet-immo-facile-53073897": {
+   "source": "Bien'ici",
+   "vuLe": "2026-12-21",
+   "envoye": true,
+   "titre": "Location appartement meublé 1 pièce 29 m², Paris 15e - 1 225 €",
+   "loyer": 1225,
+   "surface": 29,
+   "arr": 15,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://file.bienici.com/photo/laforet-immo-facile-53073897_media.immo-facile.com_office9_lfparis15_060923_catalog_images_pr_p_5_3_0_7_3_8_9_7_53073897a.jpg_DATEMAJ_17_12_2026-12_48_15",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
   "Cabinet Gerloge": {},
   "GTF": {},
   "Paris Gestion Immobilier": {},
-  "Agesloc": {
-   "enEchecDepuis": "2026-12-21T07:08:04.621Z"
-  },
+  "Agesloc": {},
   "Léon Immobilier": {},
   "Parisloc": {},
   "Groupe Thisse": {},
@@ -3477,7 +3559,8 @@
    "modeLe": "2026-12-16"
   },
   "Sogestim": {
-   "modeLe": "2026-12-17"
+   "modeLe": "2026-12-17",
+   "enEchecDepuis": "2026-12-21T17:09:14.904Z"
   },
   "Paris Seine Immobilier": {
    "modeLe": "2026-12-16"
@@ -3513,15 +3596,12 @@
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
-  "Paris Attitude (studios 30 m²)": {
-   "enEchecDepuis": "2026-12-21T07:08:04.621Z"
-  },
+  "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-21T07:08:04.621Z",
-   "enEchecDepuis": "2026-12-21T07:08:04.621Z"
+   "dernierPassage": "2026-12-21T17:09:14.904Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-21T07:08:04.621Z"
+   "dernierPassage": "2026-12-21T17:09:14.904Z"
   },
   "Foncia": {
    "enEchecDepuis": "2026-12-21T00:40:42.886Z",
