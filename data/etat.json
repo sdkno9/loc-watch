@@ -321,7 +321,10 @@
    "dispo": "Disponible le 4/1/27",
    "photo": "https://www.cosyhome.net/images/canape.jpg",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-22",
+   "indispoEnvoye": true
   },
   "https://www.cosyhome.net/detail/appartement/a-louer/paris-17eme-/1220/1219.html": {
    "source": "Cosy Home",
@@ -366,7 +369,10 @@
    "dispo": "Available from 02 Mar 2027",
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/22706/photo/_PP_/PP%20salon%202.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=4474c8d59d20a2bd80ee53bde36fedbb6cdbcf2a&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-22",
+   "indispoEnvoye": true
   },
   "https://www.cosyhome.net/detail/appartement/a-louer/paris-15eme-/1250/3823.html": {
    "source": "Cosy Home",
@@ -748,7 +754,10 @@
    "dispo": "Available from 01 Feb 2027",
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/12803/photo/_PP_/03_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=9703599f1e7be42c47a2b9bb09e3419ff1545f93&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-22",
+   "indispoEnvoye": true
   },
   "https://www.paris-housing.com/rent/studios/140214": {
    "source": "Paris Housing",
@@ -3256,7 +3265,10 @@
    "dispo": null,
    "photo": "https://file.bienici.com/photo/immo-facile-61717567_media.immo-facile.com_office12_ajpimm_2003041440_catalog_images_pr_web_6_1_7_1_7_5_6_7_61717567a.jpg_DATEMAJ_30_11_2026-17_16_54",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "mention « n’est plus disponible »",
+   "indispoLe": "2026-12-22",
+   "indispoEnvoye": true
   },
   "https://www.bienici.com/annonce/location/paris-5e/appartement/1piece/gedeon-34343625": {
    "source": "Bien'ici",
@@ -3518,6 +3530,71 @@
    "photo": "https://file.bienici.com/photo/laforet-immo-facile-53073897_media.immo-facile.com_office9_lfparis15_060923_catalog_images_pr_p_5_3_0_7_3_8_9_7_53073897a.jpg_DATEMAJ_17_12_2026-12_48_15",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.cosyhome.net/detail/appartement/a-louer/paris-1er-/1300/1734.html": {
+   "source": "Cosy Home",
+   "vuLe": "2026-12-22",
+   "envoye": false,
+   "titre": "Appartement en location | Paris 1er 1 300 €/mois Disponible le 10/2/27",
+   "loyer": 1300,
+   "surface": 32,
+   "arr": 1,
+   "meuble": false,
+   "dispo": "Disponible le 10/2/27",
+   "photo": "https://www.cosyhome.net/images/canape.jpg",
+   "drapeaux": [],
+   "statut": "indisponible",
+   "raison": "mention « N'EST PLUS PROPOSE »"
+  },
+  "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA12420-boulevard-voltaire-appartement-paris-11.mod.html": {
+   "source": "Lodgis",
+   "vuLe": "2026-12-22",
+   "envoye": true,
+   "titre": "Location appartement 1 chambre Paris 11° (Boulevard Voltaire) | Meublé 24 m² Bastille | Lodgis",
+   "loyer": 1095,
+   "surface": 24,
+   "arr": 11,
+   "meuble": true,
+   "dispo": "Disponible à partir du 01-04-2027",
+   "photo": "https://www.lodgis.com/photos/lpa/ap/12420/G/G11.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA22140-rue-des-immeubles-industriels-appartement-paris-11.mod.html": {
+   "source": "Lodgis",
+   "vuLe": "2026-12-22",
+   "envoye": true,
+   "titre": "Location studio avec ascenseur Paris 11° (Rue Des Immeubles Industriels) | Meublé 27 m² Nation | Lodgis",
+   "loyer": 1250,
+   "surface": 27,
+   "arr": 11,
+   "meuble": true,
+   "dispo": "Disponible à partir du 01-04-2027",
+   "photo": "https://www.lodgis.com/photos/lpa/ap/22140/G/G11.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.parisattitude.com/rent-apartment/ecole-militaire-unesco,apartment,studio,22942.aspx": {
+   "source": "Paris Attitude (catalogue)",
+   "vuLe": "2026-12-22",
+   "envoye": false,
+   "titre": "Studio 25m² 5 (1) Ecole Militaire / Unesco / Duroc, Paris 7 1 250 € /Month Available from 01 Apr 2027 Ref. 22942",
+   "loyer": 1250,
+   "surface": 25,
+   "arr": 7,
+   "statut": "indisponible",
+   "raison": "fiche retirée du site"
+  },
+  "https://www.parisattitude.com/rent-apartment/batignolles,apartment,1-bedroom,16800.aspx": {
+   "source": "Paris Attitude (catalogue)",
+   "vuLe": "2026-12-22",
+   "envoye": false,
+   "titre": "1 bedroom 28m² Batignolles, Paris 17 1 249 € /Month Apartment not available Ref. 16800",
+   "loyer": 1249,
+   "surface": 28,
+   "arr": 17,
+   "statut": "indisponible",
+   "raison": "fiche retirée du site"
   }
  },
  "sources": {
@@ -3559,8 +3636,7 @@
    "modeLe": "2026-12-16"
   },
   "Sogestim": {
-   "modeLe": "2026-12-17",
-   "enEchecDepuis": "2026-12-21T17:09:14.904Z"
+   "modeLe": "2026-12-17"
   },
   "Paris Seine Immobilier": {
    "modeLe": "2026-12-16"
@@ -3598,10 +3674,10 @@
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-21T17:09:14.904Z"
+   "dernierPassage": "2026-12-21T23:47:36.451Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-21T17:09:14.904Z"
+   "dernierPassage": "2026-12-21T23:47:36.451Z"
   },
   "Foncia": {
    "enEchecDepuis": "2026-12-21T00:40:42.886Z",
@@ -3630,7 +3706,7 @@
  },
  "robots": {
   "cabinetgerloge.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/*_site=",
@@ -3642,7 +3718,7 @@
    }
   },
   "www.paris-gestion-immobilier.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/wp-admin/"
@@ -3653,14 +3729,14 @@
    }
   },
   "leonimmobilier.fr": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [],
     "allow": []
    }
   },
   "www.parisloc.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/_installation_modules/",
@@ -3737,7 +3813,7 @@
    }
   },
   "www.agesloc.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/catalog/admin",
@@ -3783,7 +3859,7 @@
    }
   },
   "www.thisse.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/catalog/admin",
@@ -3829,7 +3905,7 @@
    }
   },
   "www.cabinet-roche.fr": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/stats",
@@ -3851,7 +3927,7 @@
    }
   },
   "doly.me": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/wp-admin/",
@@ -3863,7 +3939,7 @@
    }
   },
   "www.oqoro.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/recherche?*",
@@ -3878,7 +3954,7 @@
    }
   },
   "patrimoine-immo.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [],
     "allow": [
@@ -3887,7 +3963,7 @@
    }
   },
   "www.palisseaux-immobilier.fr": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/lib/",
@@ -3907,7 +3983,7 @@
    }
   },
   "www.gtf.fr": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/core/",
@@ -3960,7 +4036,7 @@
    }
   },
   "www.perenium.eu": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/scripts/",
@@ -3977,11 +4053,11 @@
    }
   },
   "oydgestion.fr": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": null
   },
   "agence-immotec.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/*?nocache=",
@@ -3992,7 +4068,7 @@
    }
   },
   "cabinet-michou.vercel.app": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/admin/",
@@ -4004,7 +4080,7 @@
    }
   },
   "plusse.co": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/wp-admin/"
@@ -4015,7 +4091,7 @@
    }
   },
   "www.deseyne.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/negociateur/*",
@@ -4044,7 +4120,7 @@
    }
   },
   "www.marnieimmobilier.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/catalog/admin",
@@ -4090,7 +4166,7 @@
    }
   },
   "www.samcoger.fr": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/catalog/admin",
@@ -4136,7 +4212,7 @@
    }
   },
   "www.cabinetcourtois.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/admin/",
@@ -4147,7 +4223,7 @@
    }
   },
   "www.cpab-paris.fr": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/*.pdf"
@@ -4156,7 +4232,7 @@
    }
   },
   "www.cogeim.fr": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/scripts/",
@@ -4173,7 +4249,7 @@
    }
   },
   "www.sogestim.fr": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/catalog/admin",
@@ -4219,7 +4295,7 @@
    }
   },
   "www.paris-seine-immobilier.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/catalog/admin",
@@ -4265,7 +4341,7 @@
    }
   },
   "ivaimmo.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/gestion-iva2024/",
@@ -4277,7 +4353,7 @@
    }
   },
   "www.cabinet-kmi.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/wp-admin/"
@@ -4288,7 +4364,7 @@
    }
   },
   "lesagencesdenohe.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [],
     "allow": [
@@ -4297,14 +4373,14 @@
    }
   },
   "avant-garde.immo": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [],
     "allow": []
    }
   },
   "www.cattalanjohnson.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/back-office/",
@@ -4320,14 +4396,14 @@
    }
   },
   "www.my-apartment-in-paris.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [],
     "allow": []
    }
   },
   "www.fonciere17.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/*.pdf"
@@ -4336,7 +4412,7 @@
    }
   },
   "www.sth-immo.fr": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/*.pdf"
@@ -4345,7 +4421,7 @@
    }
   },
   "henrimartinimmobilier.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [],
     "allow": [
@@ -4354,7 +4430,7 @@
    }
   },
   "annonces.imodirect.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/account/",
@@ -4371,7 +4447,7 @@
    }
   },
   "www.manda.fr": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/agences/manda-ex-campion-immobilier",
@@ -4391,7 +4467,7 @@
    }
   },
   "www.cdc-habitat.fr": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/Accueil/showContactLogement/",
@@ -4422,7 +4498,7 @@
    }
   },
   "www.lesiteimmo.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/index.php",
@@ -4439,7 +4515,7 @@
    }
   },
   "www.lodgis.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/*?add=",
@@ -4459,7 +4535,7 @@
    }
   },
   "www.parisattitude.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/blog/search.aspx",
@@ -4538,11 +4614,11 @@
    }
   },
   "www.cosyhome.net": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": null
   },
   "www.paris-housing.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/includes/",
@@ -4620,11 +4696,11 @@
    }
   },
   "fr.foncia.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": null
   },
   "www.laforet.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/bien/*/pdf",
@@ -4648,7 +4724,7 @@
    }
   },
   "www.orpi.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/login*",
@@ -4666,11 +4742,6 @@
      "/nouvelle-recherche*",
      "/le-reseau-orpi/actualites-*",
      "/entreprendre/agences-immobilieres-a-vendre*",
-     "/annonces-immobilieres-*/1-piece/",
-     "/annonces-immobilieres-*/*-pieces/",
-     "/location-immobiliere-*/1-piece/",
-     "/location-immobiliere-*/*-pieces/",
-     "/location-immobiliere-*/meuble/",
      "/*?*_gl=",
      "/*?*agence_id=",
      "/*?*agentId=",
@@ -4719,17 +4790,11 @@
      "/collect?",
      "/collect$"
     ],
-    "allow": [
-     "/annonces-immobilieres-*/fi/1-piece/",
-     "/annonces-immobilieres-*/fi/*-pieces/",
-     "/location-immobiliere-*/fi/1-piece/",
-     "/location-immobiliere-*/fi/*-pieces/",
-     "/location-immobiliere-*/fi/meuble/"
-    ]
+    "allow": []
    }
   },
   "www.century21.fr": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/a/*/annonces/",
@@ -4791,7 +4856,7 @@
    }
   },
   "www.guy-hoquet.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/espace-client/",
@@ -4816,11 +4881,11 @@
    }
   },
   "www.citya.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": null
   },
   "www.eraimmobilier.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/mentions-legales",
@@ -4841,7 +4906,7 @@
    }
   },
   "oralia.fr": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/is_admin/",
@@ -4854,11 +4919,11 @@
    }
   },
   "www.stephaneplazaimmobilier.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": null
   },
   "www.bienici.com": {
-   "le": "2026-12-21",
+   "le": "2026-12-22",
    "regles": {
     "disallow": [
      "/*/contact$",
@@ -4880,6 +4945,6 @@
    }
   }
  },
- "dernierControle": "2026-12-21",
+ "dernierControle": "2026-12-22",
  "initialise": true
 }
