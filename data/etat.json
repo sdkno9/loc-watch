@@ -3440,7 +3440,9 @@
   "Cabinet Gerloge": {},
   "GTF": {},
   "Paris Gestion Immobilier": {},
-  "Agesloc": {},
+  "Agesloc": {
+   "enEchecDepuis": "2026-12-21T07:08:04.621Z"
+  },
   "Léon Immobilier": {},
   "Parisloc": {},
   "Groupe Thisse": {},
@@ -3511,15 +3513,19 @@
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
-  "Paris Attitude (studios 30 m²)": {},
+  "Paris Attitude (studios 30 m²)": {
+   "enEchecDepuis": "2026-12-21T07:08:04.621Z"
+  },
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-20T21:28:55.512Z"
+   "dernierPassage": "2026-12-21T07:08:04.621Z",
+   "enEchecDepuis": "2026-12-21T07:08:04.621Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-20T21:28:55.512Z"
+   "dernierPassage": "2026-12-21T07:08:04.621Z"
   },
   "Foncia": {
-   "enEchecDepuis": "2026-12-21T00:40:42.886Z"
+   "enEchecDepuis": "2026-12-21T00:40:42.886Z",
+   "alerte": true
   },
   "Laforêt": {},
   "Orpi": {
