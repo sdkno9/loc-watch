@@ -422,7 +422,10 @@
    "dispo": "Available from 04 Feb 2027",
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/21424/photo/_PP_/IMG_8823.JPG?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=6b27a18d072c182a97ca8cdc2c2836e0c6db42e5&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-21",
+   "indispoEnvoye": true
   },
   "https://www.parisattitude.com/rent-apartment/convention,apartment,studio,17208.aspx": {
    "source": "Paris Attitude (studios 30 m²)",
@@ -436,7 +439,10 @@
    "dispo": "Available from 17 Feb 2027",
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/17208/photo/_PP_/06_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=fe490acf5e2189b1f5bd8ef7eb106ec6d0ff0baf&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-21",
+   "indispoEnvoye": true
   },
   "https://www.manda.fr/flats/location-rue-de-la-montagne-sainte-genevieve-75005-paris-t1-meuble-50-rue-de-la-montagne-sainte-genevieve-75005-paris-france-meublee-25": {
    "source": "Manda",
@@ -498,7 +504,10 @@
    "dispo": "Available from 14 Feb 2027",
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/3650/photo/_PP_/06_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=7d012c87fd7776e3adf645b593f2a3ae77b15745&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-21",
+   "indispoEnvoye": true
   },
   "https://www.laforet.com/agence-immobiliere/paris-09-martyrs-gestion/louer/paris-15/appartement-1-piece-53060363": {
    "source": "Laforêt",
@@ -526,7 +535,10 @@
    "dispo": "Available from 20 Feb 2027",
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/13426/photo/_PP_/00_rep.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=74a42cb3550e05c9d92c41832528efcb32c7a466&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-21",
+   "indispoEnvoye": true
   },
   "https://www.century21.fr/trouver_logement/detail/17175751081/": {
    "source": "Century 21",
@@ -568,7 +580,10 @@
    "dispo": "Available from 21 Feb 2027",
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/15195/photo/_PP_/06_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=4bacfbead79a68b7153aca8ea8cf57617d8f9c67&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-21",
+   "indispoEnvoye": true
   },
   "https://www.laforet.com/agence-immobiliere/paris11parmentier/louer/paris-12/appartement-1-piece-53048225": {
    "source": "Laforêt",
@@ -611,7 +626,10 @@
    "dispo": "Available from 21 Jan 2027",
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/9310/photo/_PP_/00_rep.jpeg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=98d66c922fb1b12072b98e6fb59541555981b6fd&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-21",
+   "indispoEnvoye": true
   },
   "https://www.paris-housing.com/rent/studios/170141": {
    "source": "Paris Housing",
@@ -683,7 +701,10 @@
    "dispo": "Available from 15 Feb 2027",
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/12074/photo/_PP_/07_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=9e83010420a31d65ba80cf30e88eda3c7311efcb&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-21",
+   "indispoEnvoye": true
   },
   "https://www.paris-housing.com/rent/studios/220407": {
    "source": "Paris Housing",
@@ -1550,7 +1571,10 @@
    "dispo": "Available from 06 Mar 2027",
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/17063/photo/_PP_/00_rep.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=0009653757fa0ace50900ef51f0cacfd2d075382&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-21",
+   "indispoEnvoye": true
   },
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA9878-rue-vouille-appartement-paris-15.mod.html": {
    "source": "Lodgis",
@@ -1578,7 +1602,10 @@
    "dispo": "Available from 06 Mar 2027",
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/14340/photo/_PP_/00_rep.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=c7e36f359d51b4a0f6640c8c4ee73079dede1c95&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-21",
+   "indispoEnvoye": true
   },
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA6494-rue-de-l-amiral-roussin-appartement-paris-15.mod.html": {
    "source": "Lodgis",
@@ -1606,7 +1633,10 @@
    "dispo": "Available from 01 Feb 2027",
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/22755/photo/_PP_/37f5028f642aa69c806881ac07d3e76df4c8c6b4.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=6424a12d37257804fa16866982c42468e1d4f49b&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-21",
+   "indispoEnvoye": true
   },
   "https://www.parisattitude.com/rent-apartment/place-d-italie,apartment,studio,14358.aspx": {
    "source": "Paris Attitude (catalogue)",
@@ -1620,7 +1650,10 @@
    "dispo": "Available from 04 Jan 2027",
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/14358/photo/_PP_/03_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=15180aaac1997e02c9d34f9df91f81d48c0768bf&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-21",
+   "indispoEnvoye": true
   },
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA16800-rue-de-la-convention-appartement-paris-15.mod.html": {
    "source": "Lodgis",
@@ -1665,7 +1698,10 @@
    "dispo": "Available from 04 Feb 2027",
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/15001/photo/_PP_/06_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=365b77befb767fc66cbcc70f1a754a039950fc40&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-21",
+   "indispoEnvoye": true
   },
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA24372-rue-lauriston-appartement-paris-16.mod.html": {
    "source": "Lodgis",
@@ -1693,7 +1729,10 @@
    "dispo": "Available from 02 Mar 2027",
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/13423/photo/_PP_/06_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=781bbf6c1170fa4b6d2d0b29de1980caab1243a2&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-21",
+   "indispoEnvoye": true
   },
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA25026-bis-rue-de-musset-appartement-paris-16.mod.html": {
    "source": "Lodgis",
@@ -1721,7 +1760,10 @@
    "dispo": "Available from 04 Jan 2027",
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/11364/photo/_PP_/00_rep.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=5a18ccb51e8c10423edcdaf5890967c7269e97ed&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-21",
+   "indispoEnvoye": true
   },
   "https://www.parisattitude.com/rent-apartment/batignolles,apartment,studio-alcove,13997.aspx": {
    "source": "Paris Attitude (catalogue)",
@@ -1735,7 +1777,10 @@
    "dispo": "Available from 05 Feb 2027",
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/13997/photo/_PP_/03_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=e14e57fc188977a95232edfbf0c3f1ea0d7ea972&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-21",
+   "indispoEnvoye": true
   },
   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA6724-rue-jean-leclaire-appartement-paris-17.mod.html": {
    "source": "Lodgis",
@@ -1763,7 +1808,10 @@
    "dispo": "Available from 28 Feb 2027",
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/22556/photo/_PP_/IMG_4051.JPG?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=179ef70a5a514c95cb1a8c86d292a72f7ba4371a&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-21",
+   "indispoEnvoye": true
   },
   "https://www.parisattitude.com/rent-apartment/arc-de-triomphe,apartment,studio,5338.aspx": {
    "source": "Paris Attitude (catalogue)",
@@ -1777,7 +1825,10 @@
    "dispo": "Available from 01 Jan 2027",
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/5338/photo/_PP_/00_rep.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=dc6330815f08abd749cd77ecaeb2ae1c06ad07be&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-21",
+   "indispoEnvoye": true
   },
   "https://www.parisattitude.com/rent-apartment/ledru-rollin,apartment,studio,14271.aspx": {
    "source": "Paris Attitude (catalogue)",
@@ -1791,7 +1842,10 @@
    "dispo": null,
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/14271/photo/_PP_/03_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=69a777a96617c32c5ba5957e496a336d65c78411&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-21",
+   "indispoEnvoye": true
   },
   "https://www.parisattitude.com/rent-apartment/charonne,apartment,1-bedroom,14199.aspx": {
    "source": "Paris Attitude (catalogue)",
@@ -2397,7 +2451,10 @@
    "dispo": "Available from 09 Jan 2027",
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/14696/photo/_PP_/06_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=31b10a1d456ff9dff235db94fcf36548d7dc6e53&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
-   "statut": "signalee"
+   "statut": "indisponible",
+   "raison": "fiche retirée du site",
+   "indispoLe": "2026-12-21",
+   "indispoEnvoye": true
   },
   "https://www.cosyhome.net/detail/appartement/a-louer/paris-15eme-/1200/3823.html": {
    "source": "Cosy Home",
@@ -3307,13 +3364,81 @@
    "arr": 14,
    "statut": "indisponible",
    "raison": "fiche retirée du site"
+  },
+  "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA19597-boulevard-beaumarchais-appartement-paris-4.mod.html": {
+   "source": "Lodgis",
+   "vuLe": "2026-12-21",
+   "envoye": true,
+   "titre": "Location studio Paris 4° (Boulevard Beaumarchais) | Meublé 25 m² Place des Vosges | Lodgis",
+   "loyer": 1250,
+   "surface": 25,
+   "arr": 4,
+   "meuble": true,
+   "dispo": "Disponible à partir du 31-03-2027",
+   "photo": "https://www.lodgis.com/photos/lpa/ap/19597/G/G11.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA19686-rue-du-meril-appartement-paris-13.mod.html": {
+   "source": "Lodgis",
+   "vuLe": "2026-12-21",
+   "envoye": true,
+   "titre": "Location appartement 1 chambre avec concierge Paris 13° (Rue Du Méril) | Meublé 35 m² Gobelins | Lodgis",
+   "loyer": 1290,
+   "surface": 35,
+   "arr": 13,
+   "meuble": true,
+   "dispo": "Disponible à partir du 31-03-2027",
+   "photo": "https://www.lodgis.com/photos/lpa/ap/19686/G/G11.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA19459-rue-didot-appartement-paris-14.mod.html": {
+   "source": "Lodgis",
+   "vuLe": "2026-12-21",
+   "envoye": true,
+   "titre": "Location appartement 1 chambre Paris 14° (Rue Didot) | Meublé 30 m² Montparnasse | Lodgis",
+   "loyer": 1200,
+   "surface": 30,
+   "arr": 14,
+   "meuble": true,
+   "dispo": "Disponible à partir du 31-03-2027",
+   "photo": "https://www.lodgis.com/photos/lpa/ap/19459/G/G11.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA8784-rue-des-morillons-appartement-paris-15.mod.html": {
+   "source": "Lodgis",
+   "vuLe": "2026-12-21",
+   "envoye": true,
+   "titre": "Location studio avec ascenseur et local à vélos Paris 15° (Rue Des Morillons) | Meublé 25 m² Porte de Versailles | Lodgis",
+   "loyer": 1250,
+   "surface": 25,
+   "arr": 15,
+   "meuble": true,
+   "dispo": "Disponible à partir du 31-03-2027",
+   "photo": "https://www.lodgis.com/photos/lpa/ap/8784/G/G11.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA4437-rue-legendre-appartement-paris-17.mod.html": {
+   "source": "Lodgis",
+   "vuLe": "2026-12-21",
+   "envoye": true,
+   "titre": "Location appartement 1 chambre Paris 17° (Rue Legendre) | Meublé 30 m² Batignolles | Lodgis",
+   "loyer": 1180,
+   "surface": 30,
+   "arr": 17,
+   "meuble": true,
+   "dispo": "Disponible à partir du 31-03-2027",
+   "photo": "https://www.lodgis.com/photos/lpa/ap/4437/G/G11.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
   "Cabinet Gerloge": {},
-  "GTF": {
-   "enEchecDepuis": "2026-12-20T21:28:55.512Z"
-  },
+  "GTF": {},
   "Paris Gestion Immobilier": {},
   "Agesloc": {},
   "Léon Immobilier": {},
@@ -3333,9 +3458,7 @@
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
    "alerte": true
   },
-  "Immotec": {
-   "enEchecDepuis": "2026-12-20T21:28:55.512Z"
-  },
+  "Immotec": {},
   "Cabinet Michou": {
    "modeLe": "2026-12-08",
    "mode": "navigateur"
@@ -3384,9 +3507,7 @@
    "modeLe": "2026-12-08",
    "mode": "navigateur"
   },
-  "CDC Habitat": {
-   "enEchecDepuis": "2026-12-20T21:28:55.512Z"
-  },
+  "CDC Habitat": {},
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
@@ -3397,7 +3518,9 @@
   "Paris Housing": {
    "dernierPassage": "2026-12-20T21:28:55.512Z"
   },
-  "Foncia": {},
+  "Foncia": {
+   "enEchecDepuis": "2026-12-21T00:40:42.886Z"
+  },
   "Laforêt": {},
   "Orpi": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
@@ -3405,8 +3528,7 @@
   },
   "Century 21": {},
   "Guy Hoquet": {
-   "modeLe": "2026-12-16",
-   "enEchecDepuis": "2026-12-20T21:28:55.512Z"
+   "modeLe": "2026-12-16"
   },
   "Citya": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
@@ -3422,7 +3544,7 @@
  },
  "robots": {
   "cabinetgerloge.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/*_site=",
@@ -3434,7 +3556,7 @@
    }
   },
   "www.paris-gestion-immobilier.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/wp-admin/"
@@ -3445,14 +3567,14 @@
    }
   },
   "leonimmobilier.fr": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [],
     "allow": []
    }
   },
   "www.parisloc.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/_installation_modules/",
@@ -3529,7 +3651,7 @@
    }
   },
   "www.agesloc.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/catalog/admin",
@@ -3575,7 +3697,7 @@
    }
   },
   "www.thisse.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/catalog/admin",
@@ -3621,7 +3743,7 @@
    }
   },
   "www.cabinet-roche.fr": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/stats",
@@ -3643,7 +3765,7 @@
    }
   },
   "doly.me": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/wp-admin/",
@@ -3655,7 +3777,7 @@
    }
   },
   "www.oqoro.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/recherche?*",
@@ -3670,7 +3792,7 @@
    }
   },
   "patrimoine-immo.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [],
     "allow": [
@@ -3679,7 +3801,7 @@
    }
   },
   "www.palisseaux-immobilier.fr": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/lib/",
@@ -3699,7 +3821,7 @@
    }
   },
   "www.gtf.fr": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/core/",
@@ -3752,7 +3874,7 @@
    }
   },
   "www.perenium.eu": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/scripts/",
@@ -3769,11 +3891,11 @@
    }
   },
   "oydgestion.fr": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": null
   },
   "agence-immotec.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/*?nocache=",
@@ -3784,7 +3906,7 @@
    }
   },
   "cabinet-michou.vercel.app": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/admin/",
@@ -3796,7 +3918,7 @@
    }
   },
   "plusse.co": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/wp-admin/"
@@ -3807,7 +3929,7 @@
    }
   },
   "www.deseyne.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/negociateur/*",
@@ -3836,7 +3958,7 @@
    }
   },
   "www.marnieimmobilier.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/catalog/admin",
@@ -3882,7 +4004,7 @@
    }
   },
   "www.samcoger.fr": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/catalog/admin",
@@ -3928,7 +4050,7 @@
    }
   },
   "www.cabinetcourtois.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/admin/",
@@ -3939,7 +4061,7 @@
    }
   },
   "www.cpab-paris.fr": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/*.pdf"
@@ -3948,7 +4070,7 @@
    }
   },
   "www.cogeim.fr": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/scripts/",
@@ -3965,7 +4087,7 @@
    }
   },
   "www.sogestim.fr": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/catalog/admin",
@@ -4011,7 +4133,7 @@
    }
   },
   "www.paris-seine-immobilier.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/catalog/admin",
@@ -4057,7 +4179,7 @@
    }
   },
   "ivaimmo.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/gestion-iva2024/",
@@ -4069,7 +4191,7 @@
    }
   },
   "www.cabinet-kmi.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/wp-admin/"
@@ -4080,7 +4202,7 @@
    }
   },
   "lesagencesdenohe.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [],
     "allow": [
@@ -4089,14 +4211,14 @@
    }
   },
   "avant-garde.immo": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [],
     "allow": []
    }
   },
   "www.cattalanjohnson.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/back-office/",
@@ -4112,14 +4234,14 @@
    }
   },
   "www.my-apartment-in-paris.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [],
     "allow": []
    }
   },
   "www.fonciere17.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/*.pdf"
@@ -4128,7 +4250,7 @@
    }
   },
   "www.sth-immo.fr": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/*.pdf"
@@ -4137,7 +4259,7 @@
    }
   },
   "henrimartinimmobilier.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [],
     "allow": [
@@ -4146,7 +4268,7 @@
    }
   },
   "annonces.imodirect.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/account/",
@@ -4163,7 +4285,7 @@
    }
   },
   "www.manda.fr": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/agences/manda-ex-campion-immobilier",
@@ -4183,7 +4305,7 @@
    }
   },
   "www.cdc-habitat.fr": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/Accueil/showContactLogement/",
@@ -4214,7 +4336,7 @@
    }
   },
   "www.lesiteimmo.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/index.php",
@@ -4231,7 +4353,7 @@
    }
   },
   "www.lodgis.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/*?add=",
@@ -4251,7 +4373,7 @@
    }
   },
   "www.parisattitude.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/blog/search.aspx",
@@ -4330,11 +4452,11 @@
    }
   },
   "www.cosyhome.net": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": null
   },
   "www.paris-housing.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/includes/",
@@ -4412,41 +4534,35 @@
    }
   },
   "fr.foncia.com": {
-   "le": "2026-12-20",
-   "regles": {
-    "disallow": [
-     "/*--",
-     "/*/avancee/",
-     "/*?",
-     "/achat/la-reunion",
-     "/agence-immobiliere*-971",
-     "/agence-immobiliere*-972",
-     "/agence-immobiliere*-973",
-     "/agence-immobiliere*-974",
-     "/agence-immobiliere*-975",
-     "/agence-immobiliere*-976",
-     "/agence-immobiliere*-977",
-     "/agence-immobiliere*-978",
-     "/agence-immobiliere*-984",
-     "/agence-immobiliere*-986",
-     "/agence-immobiliere*-987",
-     "/agence-immobiliere*-988",
-     "/agence-immobiliere*-989",
-     "/email_alert_popin/"
-    ],
-    "allow": [
-     "/*?fythbg",
-     "/*?datemaj",
-     "/achat/la-reunion-974"
-    ]
-   }
-  },
-  "www.laforet.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": null
   },
+  "www.laforet.com": {
+   "le": "2026-12-21",
+   "regles": {
+    "disallow": [
+     "/bien/*/pdf",
+     "/*?slug",
+     "/acheter/rechercher?*",
+     "/louer/rechercher?*",
+     "/agence-immobiliere/*/mentions-legales",
+     "/agence-immobiliere/*/recrutement",
+     "/agence-immobiliere/*/candidature-spontanee",
+     "/agence-immobiliere/*/garantie-apres-vente",
+     "/agence-immobiliere/*/estimer-un-bien",
+     "/agence-immobiliere/*/vendre",
+     "/recrutement/rechercher?*",
+     "/*utm_source=",
+     "/*&combine",
+     "/*combine&",
+     "/*&id=",
+     "/*types=Array"
+    ],
+    "allow": []
+   }
+  },
   "www.orpi.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/login*",
@@ -4527,7 +4643,7 @@
    }
   },
   "www.century21.fr": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/a/*/annonces/",
@@ -4589,15 +4705,36 @@
    }
   },
   "www.guy-hoquet.com": {
-   "le": "2026-12-20",
-   "regles": null
+   "le": "2026-12-21",
+   "regles": {
+    "disallow": [
+     "/espace-client/",
+     "/mes-alertes",
+     "/alertes/",
+     "/api/",
+     "/recherche",
+     "/achat-vente$",
+     "/achat-vente?",
+     "/location$",
+     "/location?",
+     "/je-m-informe/recherche",
+     "/agence/*/recherche/",
+     "/*?*tri=",
+     "/*?*vue=",
+     "/*?*q=",
+     "/ui/"
+    ],
+    "allow": [
+     "/"
+    ]
+   }
   },
   "www.citya.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": null
   },
   "www.eraimmobilier.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/mentions-legales",
@@ -4618,7 +4755,7 @@
    }
   },
   "oralia.fr": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/is_admin/",
@@ -4631,11 +4768,11 @@
    }
   },
   "www.stephaneplazaimmobilier.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": null
   },
   "www.bienici.com": {
-   "le": "2026-12-20",
+   "le": "2026-12-21",
    "regles": {
     "disallow": [
      "/*/contact$",
@@ -4657,6 +4794,6 @@
    }
   }
  },
- "dernierControle": "2026-12-20",
+ "dernierControle": "2026-12-21",
  "initialise": true
 }
