@@ -3595,11 +3595,27 @@
    "arr": 17,
    "statut": "indisponible",
    "raison": "fiche retirée du site"
+  },
+  "https://www.lesiteimmo.com/louer/appartement-1piece/paris-8-75008/34388512": {
+   "source": "LeSiteImmo",
+   "vuLe": "2026-12-22",
+   "envoye": true,
+   "titre": "Location appartement 1 p. 27 m² à Paris 8 — Réf. 2182912 · iad france",
+   "loyer": 1246,
+   "surface": 27,
+   "arr": 8,
+   "meuble": false,
+   "dispo": "disponible de suite",
+   "photo": "https://media.studio-net.fr/biens/34388512/x6b2992e380fc1",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
   "Cabinet Gerloge": {},
-  "GTF": {},
+  "GTF": {
+   "enEchecDepuis": "2026-12-22T06:34:09.571Z"
+  },
   "Paris Gestion Immobilier": {},
   "Agesloc": {},
   "Léon Immobilier": {},
@@ -3619,7 +3635,9 @@
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
    "alerte": true
   },
-  "Immotec": {},
+  "Immotec": {
+   "enEchecDepuis": "2026-12-22T06:34:09.571Z"
+  },
   "Cabinet Michou": {
    "modeLe": "2026-12-08",
    "mode": "navigateur"
@@ -3668,21 +3686,20 @@
    "modeLe": "2026-12-08",
    "mode": "navigateur"
   },
-  "CDC Habitat": {},
+  "CDC Habitat": {
+   "enEchecDepuis": "2026-12-22T06:34:09.571Z"
+  },
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-21T23:47:36.451Z"
+   "dernierPassage": "2026-12-22T06:34:09.571Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-21T23:47:36.451Z"
+   "dernierPassage": "2026-12-22T06:34:09.571Z"
   },
-  "Foncia": {
-   "enEchecDepuis": "2026-12-21T00:40:42.886Z",
-   "alerte": true
-  },
+  "Foncia": {},
   "Laforêt": {},
   "Orpi": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
