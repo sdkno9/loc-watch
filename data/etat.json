@@ -3609,12 +3609,55 @@
    "photo": "https://media.studio-net.fr/biens/34388512/x6b2992e380fc1",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.century21.fr/trouver_logement/detail/17233775820/": {
+   "source": "Century 21",
+   "vuLe": "2026-12-22",
+   "envoye": true,
+   "titre": "Appartement F1 à louer - 1 pièce - 29,01 m2 - Paris - 75014 - ILE-DE-FRANCE",
+   "loyer": 1287.19,
+   "surface": 29.01,
+   "arr": 14,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://www.century21.fr/imagesBien/s3/202/1102/c21_202_1102_14763_8_EE56A658-D8C2-455B-8FF8-9B5B8A08F848.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.bienici.com/annonce/location/paris-14e/appartement/2pieces/gedeon-34347393": {
+   "source": "Bien'ici",
+   "vuLe": "2026-12-22",
+   "envoye": true,
+   "titre": "Location appartement 2 pièces 28 m², Paris 14e - 1 155 €",
+   "loyer": 1155,
+   "surface": 28,
+   "arr": 14,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://file.bienici.com/photo/gedeon-34347393_media.studio-net.fr_biens_34347393_6b1bb7daa9895",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.parisattitude.com/rent-apartment/batignolles,apartment,1-bedroom,14906.aspx": {
+   "source": "Paris Attitude (catalogue)",
+   "vuLe": "2026-12-22",
+   "envoye": true,
+   "titre": "Furnished apartment - 32m² - 1 bedroom - Batignolles - Paris 17 75017 - 14906 | Paris Attitude",
+   "loyer": 1300,
+   "surface": 32,
+   "arr": 17,
+   "meuble": true,
+   "dispo": "Available from 06 Feb 2027",
+   "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/14906/photo/_PP_/05_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=67bf34b23753614b37a9fe721077b0a2340b8c65&xyz&width=540&dpr=1.5&force_format=webp&q=70",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
   "Cabinet Gerloge": {},
   "GTF": {
-   "enEchecDepuis": "2026-12-22T06:34:09.571Z"
+   "enEchecDepuis": "2026-12-22T06:34:09.571Z",
+   "alerte": true
   },
   "Paris Gestion Immobilier": {},
   "Agesloc": {},
@@ -3636,7 +3679,8 @@
    "alerte": true
   },
   "Immotec": {
-   "enEchecDepuis": "2026-12-22T06:34:09.571Z"
+   "enEchecDepuis": "2026-12-22T06:34:09.571Z",
+   "alerte": true
   },
   "Cabinet Michou": {
    "modeLe": "2026-12-08",
@@ -3687,27 +3731,31 @@
    "mode": "navigateur"
   },
   "CDC Habitat": {
-   "enEchecDepuis": "2026-12-22T06:34:09.571Z"
+   "enEchecDepuis": "2026-12-22T06:34:09.571Z",
+   "alerte": true
   },
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-22T06:34:09.571Z"
+   "dernierPassage": "2026-12-22T14:34:10.817Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-22T06:34:09.571Z"
+   "dernierPassage": "2026-12-22T14:34:10.817Z"
   },
   "Foncia": {},
-  "Laforêt": {},
+  "Laforêt": {
+   "enEchecDepuis": "2026-12-22T14:34:10.817Z"
+  },
   "Orpi": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
    "alerte": true
   },
   "Century 21": {},
   "Guy Hoquet": {
-   "modeLe": "2026-12-16"
+   "modeLe": "2026-12-16",
+   "enEchecDepuis": "2026-12-22T14:34:10.817Z"
   },
   "Citya": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
