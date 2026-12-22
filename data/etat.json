@@ -3651,14 +3651,81 @@
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/14906/photo/_PP_/05_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=67bf34b23753614b37a9fe721077b0a2340b8c65&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.parisloc.com/pl_liste.pl?ACTION=DETAIL&NUM=10205": {
+   "source": "Parisloc",
+   "vuLe": "2026-12-22",
+   "envoye": true,
+   "titre": "Annonce Immobilière",
+   "loyer": 1204.3,
+   "surface": 30.2,
+   "arr": 15,
+   "meuble": true,
+   "dispo": "disponible à partir du 4 janvier 2027",
+   "photo": "https://www.parisloc.com/cgi-bin/photo/photo_cached.php?file_date=1797950579&src=../../photos/95/10205/95-10205-photo_fiche.jpg&w=2000&h=2000&q=85",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.samcoger.fr/annonces/fiches/3-32-35_61895024/appartement-chatenay-malabry-2-piece-s-35-23-m2.html": {
+   "source": "Samcoger",
+   "vuLe": "2026-12-22",
+   "envoye": true,
+   "titre": "Recherche avancée - SAMCOGER Paris",
+   "loyer": 950,
+   "surface": 35.23,
+   "arr": 2,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://www.samcoger.fr/annonces/fiches/office22/samcoger/catalog/images/pr_p/6/1/8/9/4/1/7/9/61894179a.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.cosyhome.net/detail/appartement/a-louer/paris-7eme-/1150/3216.html": {
+   "source": "Cosy Home",
+   "vuLe": "2026-12-22",
+   "envoye": true,
+   "titre": "Appartement en location | Paris 7ème 1 150 €/mois Disponible le 29/1/27",
+   "loyer": 1150,
+   "surface": 25,
+   "arr": 7,
+   "meuble": false,
+   "dispo": "Disponible le 29/1/27",
+   "photo": "https://www.cosyhome.net/images/canape.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.laforet.com/agence-immobiliere/paris16passymuette/louer/paris-16/appartement-1-piece-53077208": {
+   "source": "Laforêt",
+   "vuLe": "2026-12-22",
+   "envoye": true,
+   "titre": "Location appartement PARIS - 1 pièce(s) - 33 m² - 1 290 €/mois",
+   "loyer": 1290,
+   "surface": 33,
+   "arr": 16,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://laforetbusiness.laforet-intranet.com/office9/laforet_paris16victorhugo/catalog/images/pr_p/5/3/0/7/7/2/0/8/53077208a.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.parisattitude.com/rent-apartment/nation,apartment,studio,26809.aspx": {
+   "source": "Paris Attitude (catalogue)",
+   "vuLe": "2026-12-22",
+   "envoye": true,
+   "titre": "Furnished studio - 25m² - Nation - Paris 11 75011 - 26809 | Paris Attitude",
+   "loyer": 1190,
+   "surface": 25,
+   "arr": 11,
+   "meuble": true,
+   "dispo": "Available from 27 Dec 2026",
+   "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/26809/photo/_PP_/image00050.jpeg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=89e1b54ccc4ed4916680f800a140138c4b375a33&xyz&width=540&dpr=1.5&force_format=webp&q=70",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
   "Cabinet Gerloge": {},
-  "GTF": {
-   "enEchecDepuis": "2026-12-22T06:34:09.571Z",
-   "alerte": true
-  },
+  "GTF": {},
   "Paris Gestion Immobilier": {},
   "Agesloc": {},
   "Léon Immobilier": {},
@@ -3678,10 +3745,7 @@
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
    "alerte": true
   },
-  "Immotec": {
-   "enEchecDepuis": "2026-12-22T06:34:09.571Z",
-   "alerte": true
-  },
+  "Immotec": {},
   "Cabinet Michou": {
    "modeLe": "2026-12-08",
    "mode": "navigateur"
@@ -3730,32 +3794,28 @@
    "modeLe": "2026-12-08",
    "mode": "navigateur"
   },
-  "CDC Habitat": {
-   "enEchecDepuis": "2026-12-22T06:34:09.571Z",
-   "alerte": true
-  },
+  "CDC Habitat": {},
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-22T14:34:10.817Z"
+   "dernierPassage": "2026-12-22T20:30:45.089Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-22T14:34:10.817Z"
+   "dernierPassage": "2026-12-22T20:30:45.089Z"
   },
-  "Foncia": {},
-  "Laforêt": {
-   "enEchecDepuis": "2026-12-22T14:34:10.817Z"
+  "Foncia": {
+   "enEchecDepuis": "2026-12-22T20:30:45.089Z"
   },
+  "Laforêt": {},
   "Orpi": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
    "alerte": true
   },
   "Century 21": {},
   "Guy Hoquet": {
-   "modeLe": "2026-12-16",
-   "enEchecDepuis": "2026-12-22T14:34:10.817Z"
+   "modeLe": "2026-12-16"
   },
   "Citya": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
