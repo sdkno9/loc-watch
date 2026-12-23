@@ -3738,21 +3738,73 @@
    "photo": "https://media.studio-net.fr/biens/34393486/x6b2ad84238d8e",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.lesiteimmo.com/louer/appartement-2pieces/paris-15-75015/34395050": {
+   "source": "LeSiteImmo",
+   "vuLe": "2026-12-23",
+   "envoye": true,
+   "titre": "Location appartement 2 p. 30 m² à Paris 15 (1 300 €) — Réf. LS-440912",
+   "loyer": 1300,
+   "surface": 30,
+   "arr": 15,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://media.studio-net.fr/biens/34395050/x6b2b3b96357b8",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.lesiteimmo.com/louer/appartement-1piece/paris-9-75009/34395039": {
+   "source": "LeSiteImmo",
+   "vuLe": "2026-12-23",
+   "envoye": true,
+   "titre": "Location appartement 1 p. 25 m² à Paris 9 (1 240 €) — Réf. LS-230138",
+   "loyer": 1240,
+   "surface": 25,
+   "arr": 9,
+   "meuble": true,
+   "dispo": "disponible immédiatement",
+   "photo": "https://media.studio-net.fr/biens/34395039/x6b2b3b7579c07",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.parisattitude.com/rent-apartment/batignolles,apartment,1-bedroom,8624.aspx": {
+   "source": "Paris Attitude (catalogue)",
+   "vuLe": "2026-12-23",
+   "envoye": true,
+   "titre": "Furnished apartment - 30m² - 1 bedroom - Batignolles - Paris 17 75017 - 8624 | Paris Attitude",
+   "loyer": 1290,
+   "surface": 30,
+   "arr": 17,
+   "meuble": true,
+   "dispo": "Available from 02 Apr 2027",
+   "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/8624/photo/_PP_/04_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=2db9f4fa28f177f05ce911883506a121107cd010&xyz&width=540&dpr=1.5&force_format=webp&q=70",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.parisattitude.com/rent-apartment/poissonniere,apartment,studio,9326.aspx": {
+   "source": "Paris Attitude (catalogue)",
+   "vuLe": "2026-12-23",
+   "envoye": true,
+   "titre": "Furnished studio - 24m² - Poissonnière - Paris 9 75009 - 9326 | Paris Attitude",
+   "loyer": 1070,
+   "surface": 24,
+   "arr": 9,
+   "meuble": true,
+   "dispo": "Available from 02 Apr 2027",
+   "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/9326/photo/_PP_/03_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=3a23d76576d17bf97289ad33490aaf5d47cfcf01&xyz&width=540&dpr=1.5&force_format=webp&q=70",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
   "Cabinet Gerloge": {},
   "GTF": {},
   "Paris Gestion Immobilier": {},
-  "Agesloc": {
-   "enEchecDepuis": "2026-12-23T00:42:16.086Z"
-  },
+  "Agesloc": {},
   "Léon Immobilier": {},
   "Parisloc": {},
   "Groupe Thisse": {},
-  "Cabinet Roche": {
-   "enEchecDepuis": "2026-12-23T00:42:16.086Z"
-  },
+  "Cabinet Roche": {},
   "Patrimoine Immo": {},
   "Doly": {
    "modeLe": "2026-12-16"
@@ -3806,9 +3858,7 @@
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
    "alerte": true
   },
-  "Henri Martin Immobilier": {
-   "enEchecDepuis": "2026-12-23T00:42:16.086Z"
-  },
+  "Henri Martin Immobilier": {},
   "Imodirect": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
    "alerte": true
@@ -3823,13 +3873,14 @@
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-22T20:30:45.089Z"
+   "dernierPassage": "2026-12-23T07:06:32.886Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-22T20:30:45.089Z"
+   "dernierPassage": "2026-12-23T07:06:32.886Z"
   },
   "Foncia": {
-   "enEchecDepuis": "2026-12-22T20:30:45.089Z"
+   "enEchecDepuis": "2026-12-22T20:30:45.089Z",
+   "alerte": true
   },
   "Laforêt": {},
   "Orpi": {
@@ -3838,8 +3889,7 @@
   },
   "Century 21": {},
   "Guy Hoquet": {
-   "modeLe": "2026-12-16",
-   "enEchecDepuis": "2026-12-23T00:42:16.086Z"
+   "modeLe": "2026-12-16"
   },
   "Citya": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
