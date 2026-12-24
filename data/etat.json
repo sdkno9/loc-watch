@@ -3839,7 +3839,8 @@
  "sources": {
   "Cabinet Gerloge": {},
   "GTF": {
-   "enEchecDepuis": "2026-12-24T00:46:51.592Z"
+   "enEchecDepuis": "2026-12-24T00:46:51.592Z",
+   "alerte": true
   },
   "Paris Gestion Immobilier": {},
   "Agesloc": {},
@@ -3861,7 +3862,8 @@
    "alerte": true
   },
   "Immotec": {
-   "enEchecDepuis": "2026-12-24T00:46:51.592Z"
+   "enEchecDepuis": "2026-12-24T00:46:51.592Z",
+   "alerte": true
   },
   "Cabinet Michou": {
    "modeLe": "2026-12-08",
@@ -3912,17 +3914,18 @@
    "mode": "navigateur"
   },
   "CDC Habitat": {
-   "enEchecDepuis": "2026-12-24T00:46:51.592Z"
+   "enEchecDepuis": "2026-12-24T00:46:51.592Z",
+   "alerte": true
   },
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-24T00:46:51.592Z"
+   "dernierPassage": "2026-12-24T07:19:49.151Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-24T00:46:51.592Z"
+   "dernierPassage": "2026-12-24T07:19:49.151Z"
   },
   "Foncia": {},
   "Laforêt": {},
@@ -3932,7 +3935,8 @@
   },
   "Century 21": {},
   "Guy Hoquet": {
-   "modeLe": "2026-12-24"
+   "modeLe": "2026-12-24",
+   "enEchecDepuis": "2026-12-24T07:19:49.151Z"
   },
   "Citya": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
