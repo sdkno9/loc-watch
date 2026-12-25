@@ -3858,7 +3858,9 @@
  },
  "sources": {
   "Cabinet Gerloge": {},
-  "GTF": {},
+  "GTF": {
+   "enEchecDepuis": "2026-12-25T20:50:09.570Z"
+  },
   "Paris Gestion Immobilier": {},
   "Agesloc": {},
   "Léon Immobilier": {},
@@ -3927,7 +3929,9 @@
    "modeLe": "2026-12-08",
    "mode": "navigateur"
   },
-  "CDC Habitat": {},
+  "CDC Habitat": {
+   "enEchecDepuis": "2026-12-25T20:50:09.570Z"
+  },
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
@@ -3938,19 +3942,17 @@
   "Paris Housing": {
    "dernierPassage": "2026-12-25T15:10:24.125Z"
   },
-  "Foncia": {
-   "enEchecDepuis": "2026-12-24T15:03:52.079Z",
-   "alerte": true
+  "Foncia": {},
+  "Laforêt": {
+   "enEchecDepuis": "2026-12-25T20:50:09.570Z"
   },
-  "Laforêt": {},
   "Orpi": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
    "alerte": true
   },
   "Century 21": {},
   "Guy Hoquet": {
-   "modeLe": "2026-12-24",
-   "enEchecDepuis": "2026-12-25T15:10:24.125Z"
+   "modeLe": "2026-12-24"
   },
   "Citya": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
