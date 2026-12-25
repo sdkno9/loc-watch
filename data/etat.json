@@ -3933,10 +3933,10 @@
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-25T07:36:12.911Z"
+   "dernierPassage": "2026-12-25T15:10:24.125Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-25T07:36:12.911Z"
+   "dernierPassage": "2026-12-25T15:10:24.125Z"
   },
   "Foncia": {
    "enEchecDepuis": "2026-12-24T15:03:52.079Z",
@@ -3949,7 +3949,8 @@
   },
   "Century 21": {},
   "Guy Hoquet": {
-   "modeLe": "2026-12-24"
+   "modeLe": "2026-12-24",
+   "enEchecDepuis": "2026-12-25T15:10:24.125Z"
   },
   "Citya": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
