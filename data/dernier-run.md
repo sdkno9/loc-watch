@@ -1,27 +1,27 @@
 # Dernier passage
 
-- Date : vendredi 25 décembre 2026 à 01:42 (heure de Paris)
-- Durée : 302 s — 363 requêtes, 16 pages ouvertes au navigateur
-- Sources lues : 53 (dont 35 avec des annonces, 10 avec un problème)
-- Annonces repérées : 6089 — dans les critères : 151 — déjà connues : 151
-- Nouvelles annonces signalées ce passage : 0
-- Annonces suivies en mémoire : 132
-- E-mail : envoyé : « Veille location : 2 annonces ne sont plus disponibles »
+- Date : vendredi 25 décembre 2026 à 08:36 (heure de Paris)
+- Durée : 152 s — 185 requêtes, 10 pages ouvertes au navigateur
+- Sources lues : 53 (dont 37 avec des annonces, 8 avec un problème)
+- Annonces repérées : 6107 — dans les critères : 152 — déjà connues : 151
+- Nouvelles annonces signalées ce passage : 1
+- Annonces suivies en mémoire : 133
+- E-mail : envoyé : « Veille location : 1 nouvelle annonce »
 
 ## Par source
 
 | Source | Lecture | Pages | Repérées | Dans les critères | Connues | Signalées | Déjà louées | Écartées | Hors critères | Problème |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Agesloc | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | TimeoutError The operation was aborted due to timeout |
+| Agesloc | http | 1 | 3 | 2 | 2 | 0 | 0 | 0 | loyer 1 |  |
 | Avant-Garde | http | 1 | 7 | 0 | 0 | 0 | 0 | 0 | loyer 7 |  |
-| Bien'ici | navigateur | 1 | 4 | 2 | 2 | 0 | 0 | 0 | surface 2 |  |
+| Bien'ici | navigateur | 1 | 3 | 1 | 0 | 1 | 0 | 0 | surface 2 |  |
 | Cabinet Courtois | http | 1 | 1 | 0 | 0 | 0 | 0 | 0 | type de bien 1 |  |
 | Cabinet Gerloge | http | 1 | 25 | 4 | 4 | 0 | 0 | 0 | arrondissement 1, surface 6, loyer 3, type de bien 11 |  |
 | Cabinet KMI | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
 | Cabinet Michou | navigateur | 1 | 1 | 0 | 0 | 0 | 0 | 0 | surface 1 |  |
 | Cabinet Roche | http | 1 | 3 | 0 | 0 | 0 | 0 | 0 | loyer 2, type de bien 1 |  |
 | Cattalan Johnson | http | 1 | 10 | 0 | 0 | 0 | 0 | 0 | loyer 10 |  |
-| CDC Habitat | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | TypeError fetch failed |
+| CDC Habitat | http | 1 | 16 | 0 | 0 | 0 | 0 | 0 | hors Paris 7, surface 6, loyer 3 |  |
 | Century 21 | http | 1 | 20 | 4 | 4 | 0 | 0 | 0 | arrondissement 2, surface 5, loyer 9 |  |
 | Citya | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
 | Cogeim | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
@@ -53,7 +53,7 @@
 | OYD Gestion | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | page trop lourde |
 | Palisseaux Immobilier | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
 | Paris Attitude (catalogue) | http | 95 | 3729 | 51 | 51 | 0 | 0 | 0 | surface 467, loyer 2958, arrondissement 86, type de bien 36, libre trop tard 128, vente 3 |  |
-| Paris Attitude (studios 30 m²) | http | 5 | 200 | 7 | 7 | 0 | 0 | 0 | loyer 152, arrondissement 15, libre trop tard 25, type de bien 1 |  |
+| Paris Attitude (studios 30 m²) | http | 5 | 200 | 7 | 7 | 0 | 0 | 0 | loyer 153, arrondissement 15, libre trop tard 24, type de bien 1 |  |
 | Paris Gestion Immobilier | navigateur | 1 | 12 | 0 | 0 | 0 | 0 | 0 | surface 4, loyer 5, hors Paris 2, type de bien 1 |  |
 | Paris Housing | http | 13 | 282 | 24 | 24 | 0 | 0 | 0 | loyer 224, surface 31, arrondissement 3 |  |
 | Paris Seine Immobilier | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
@@ -66,20 +66,21 @@
 | Stéphane Plaza Immobilier | navigateur | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
 | STH Immo | navigateur | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
 
-## Devenues indisponibles (contrôle du jour)
+## Signalées ce passage
 
-- https://www.cosyhome.net/detail/appartement/a-louer/paris-15eme-/1250/3823.html
-- https://www.cosyhome.net/detail/appartement/a-louer/paris-15eme-/1200/3823.html
+- Bien'ici : Paris 16e · 34 m² · 1 083 € — https://www.bienici.com/annonce/location/paris-16e/appartement/1piece/dauchez-38479
 
 ## Exemple de carte lue par source (pour vérifier la lecture)
 
+- Agesloc : Appartement Paris 2 pièce(s) 47,77 m2 Paris Loyer 1 990 € /mois charges comprises 2 pi è ce(s) 47 m² R é f : 6 → https://www.agesloc.com/annonces/fiches/3-32-35_61863222/appartement-paris-2-piece-s-47-77-m2.html
 - Avant-Garde : Location meublée (réf. 2357) 4 000 € CC/mois 3 pièces meublé - Rue Saint Sulpice 75006 Paris Appartement de 3  → https://avant-garde.immo/biens/2357
-- Bien'ici : GROUPE VMH 5 Appartement 1 pièce 22 m² 75010 Paris 10e (Canal Saint-Martin - Jemmapes) 860 € par mois charges  → https://www.bienici.com/annonce/location/paris-10e/appartement/1piece/hektor-groupevmh-185712
+- Bien'ici : DAUCHEZ Administrateurs De Biens 3 Appartement 1 pièce 34 m² 75016 Paris 16e (Auteuil-Nord - Jasmin - Mirabeau → https://www.bienici.com/annonce/location/paris-16e/appartement/1piece/dauchez-38479
 - Cabinet Courtois : Exclusivité Location Bureaux 1 pi è ce - 35m ² - Grenelle PARIS 1 409 € → https://www.cabinetcourtois.com/locations/bureaux-1-piece-35m-grenelle-2540
 - Cabinet Gerloge : 1 / 7 T2 - APPARTEMENT REFAIT A NEUF 75019 Paris 41.00 m² · 2 pièces 1196 € + 100 € charges → https://cabinetgerloge.com/annonces/location/paris/appartement-2-pieces-244
 - Cabinet Michou : location Non soumis Non soumis Place de parking - Grenelle Paris (75007) parking/box Nous vous proposons une p → https://cabinet-michou.vercel.app/annonces/1174
 - Cabinet Roche : Paris (75013) Studio 1 pièce(s) 13.32 m² 1 622 € CC* Voir le bien → https://www.cabinet-roche.fr/location/1-paris/studio/1056-charmant-studio-avec-mezzanine-au-coeur-de-la-butte-aux-cailles-paris-13eme
 - Cattalan Johnson : 18 000 €/mois Location Maison Meublée PARIS 75015 465 m2 10 Pièce(s) Réf : 7630 18 000 €/mois Ajouter à ma sél → https://www.cattalanjohnson.com/fr/details-bien/location-maison-meublee-paris-75015/7630/
+- CDC Habitat : Appartement 1 pièce - 4ème étage - 35m² Ascenseur, Eau chaude comprise, Parking RUEIL MALMAISON (92500) 939,27 → https://www.cdc-habitat.fr/annonces-immobilieres/location/ile-de-france/hauts-de-seine/rueil-malmaison/678238
 - Century 21 : PARIS 75020 25 m 2 , 2 pièces Ref : 674 Appartement F2 à louer 1 190 € par mois charges comprises Paris 20ème  → https://www.century21.fr/trouver_logement/detail/17147627380/
 - Cosy Home : Appartement à louer 1 015 €/mois 31 m² / réf. : 1956 75012 Paris 12ème Disponible le 27/7/26 Ajouter VOIR LE D → https://www.cosyhome.net/detail/appartement/a-louer/paris-12eme-/1015/1956.html
 - Deseyne : T1 Paris 61.67 m² 1 935 €/mois Détails → https://www.deseyne.com/immobilier/appartement-t1-paris-location-fr_LA2886.htm
@@ -111,9 +112,7 @@
 
 ## Sources sans aucune annonce repérée
 
-- Agesloc (http, réponses : aucune) — TimeoutError The operation was aborted due to timeout
 - Cabinet KMI (http, réponses : 200×1)
-- CDC Habitat (http, réponses : aucune) — TypeError fetch failed
 - Citya (http, réponses : 403×1) — HTTP 403
 - Cogeim (http, réponses : 200×1)
 - CPAB (http, réponses : 200×1)

@@ -3840,15 +3840,27 @@
    "photo": "https://file.bienici.com/photo/gedeon-34329005_media.studio-net.fr_biens_34329005_6b17c6616dde3",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.bienici.com/annonce/location/paris-16e/appartement/1piece/dauchez-38479": {
+   "source": "Bien'ici",
+   "vuLe": "2026-12-25",
+   "envoye": true,
+   "titre": "Location appartement 1 pièce 34 m², Paris 16e - 1 083 €",
+   "loyer": 1083,
+   "surface": 34,
+   "arr": 16,
+   "meuble": null,
+   "dispo": null,
+   "photo": "https://file.bienici.com/photo/dauchez_38479-2-20261211113148.png",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
   "Cabinet Gerloge": {},
   "GTF": {},
   "Paris Gestion Immobilier": {},
-  "Agesloc": {
-   "enEchecDepuis": "2026-12-25T00:42:08.073Z"
-  },
+  "Agesloc": {},
   "Léon Immobilier": {},
   "Parisloc": {},
   "Groupe Thisse": {},
@@ -3915,18 +3927,16 @@
    "modeLe": "2026-12-08",
    "mode": "navigateur"
   },
-  "CDC Habitat": {
-   "enEchecDepuis": "2026-12-25T00:42:08.073Z"
-  },
+  "CDC Habitat": {},
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-25T00:42:08.073Z"
+   "dernierPassage": "2026-12-25T07:36:12.911Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-25T00:42:08.073Z"
+   "dernierPassage": "2026-12-25T07:36:12.911Z"
   },
   "Foncia": {
    "enEchecDepuis": "2026-12-24T15:03:52.079Z",
