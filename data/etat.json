@@ -3868,6 +3868,20 @@
    "photo": "https://file.bienici.com/photo/laforet-immo-facile-53077208_media.immo-facile.com_office9_laforet_paris16victorhugo_catalog_images_pr_p_5_3_0_7_7_2_0_8_53077208a.jpg_DATEMAJ_22_12_2026-11_50_35",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.bienici.com/annonce/location/paris-12e/appartement/1piece/gedeon-34355634": {
+   "source": "Bien'ici",
+   "vuLe": "2026-12-26",
+   "envoye": true,
+   "titre": "Location appartement 1 pièce 27 m², Paris 12e - 1 099 €",
+   "loyer": 1099,
+   "surface": 27,
+   "arr": 12,
+   "meuble": true,
+   "dispo": "Disponible le 4 janvier 2027",
+   "photo": "https://file.bienici.com/photo/gedeon-34355634_media.studio-net.fr_biens_34355634_6b1ebdcf7d178",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
@@ -3912,8 +3926,7 @@
    "modeLe": "2026-12-17"
   },
   "Paris Seine Immobilier": {
-   "modeLe": "2026-12-24",
-   "enEchecDepuis": "2026-12-26T14:25:25.465Z"
+   "modeLe": "2026-12-24"
   },
   "Cabinet KMI": {
    "modeLe": "2026-12-24"
@@ -3957,7 +3970,9 @@
    "enEchecDepuis": "2026-12-26T01:03:41.858Z",
    "alerte": true
   },
-  "Laforêt": {},
+  "Laforêt": {
+   "enEchecDepuis": "2026-12-26T19:04:42.298Z"
+  },
   "Orpi": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
    "alerte": true

@@ -1,12 +1,12 @@
 # Dernier passage
 
-- Date : samedi 26 décembre 2026 à 15:25 (heure de Paris)
-- Durée : 146 s — 185 requêtes, 9 pages ouvertes au navigateur
-- Sources lues : 53 (dont 36 avec des annonces, 9 avec un problème)
-- Annonces repérées : 6106 — dans les critères : 150 — déjà connues : 150
-- Nouvelles annonces signalées ce passage : 0
-- Annonces suivies en mémoire : 134
-- E-mail : rien à envoyer
+- Date : samedi 26 décembre 2026 à 20:04 (heure de Paris)
+- Durée : 96 s — 77 requêtes, 10 pages ouvertes au navigateur
+- Sources lues : 51 (dont 33 avec des annonces, 9 avec un problème)
+- Annonces repérées : 2057 — dans les critères : 70 — déjà connues : 69
+- Nouvelles annonces signalées ce passage : 1
+- Annonces suivies en mémoire : 135
+- E-mail : envoyé : « Veille location : 1 nouvelle annonce »
 
 ## Par source
 
@@ -14,7 +14,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|
 | Agesloc | http | 1 | 3 | 2 | 2 | 0 | 0 | 0 | loyer 1 |  |
 | Avant-Garde | http | 1 | 7 | 0 | 0 | 0 | 0 | 0 | loyer 7 |  |
-| Bien'ici | navigateur | 1 | 4 | 2 | 2 | 0 | 0 | 0 | surface 2 |  |
+| Bien'ici | navigateur | 1 | 4 | 1 | 0 | 1 | 0 | 0 | surface 3 |  |
 | Cabinet Courtois | http | 1 | 1 | 0 | 0 | 0 | 0 | 0 | type de bien 1 |  |
 | Cabinet Gerloge | http | 1 | 25 | 4 | 4 | 0 | 0 | 0 | arrondissement 1, surface 6, loyer 3, type de bien 11 |  |
 | Cabinet KMI | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
@@ -39,11 +39,11 @@
 | Immotec | http | 1 | 6 | 1 | 1 | 0 | 0 | 0 | loyer 4, type de bien 1 |  |
 | Imodirect | navigateur | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
 | IVA Immo | http | 1 | 1 | 0 | 0 | 0 | 0 | 0 | vente 1 |  |
-| Laforêt | http | 1 | 40 | 5 | 5 | 0 | 0 | 0 | loyer 24, surface 6, arrondissement 5 |  |
+| Laforêt | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | TimeoutError The operation was aborted due to timeout |
 | Léon Immobilier | http | 1 | 3 | 0 | 0 | 0 | 0 | 0 | loyer 1, type de bien 2 |  |
 | Les Agences de Nohé | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
 | LeSiteImmo | http | 1 | 8 | 0 | 0 | 0 | 0 | 0 | surface 1, loyer 7 |  |
-| Lodgis | http | 32 | 1586 | 36 | 36 | 0 | 0 | 0 | surface 406, libre trop tard 178, loyer 961, type de bien 5 |  |
+| Lodgis | http | 32 | 1587 | 36 | 36 | 0 | 0 | 0 | surface 406, libre trop tard 178, loyer 962, type de bien 5 |  |
 | Manda | navigateur | 1 | 20 | 0 | 0 | 0 | 0 | 0 | loyer 13, type de bien 4, vente 1, surface 1, arrondissement 1 |  |
 | Marnie Immobilier | http | 1 | 1 | 0 | 0 | 0 | 0 | 0 | loyer 1 |  |
 | My Apartment in Paris | http | 1 | 12 | 0 | 0 | 0 | 0 | 0 | loyer 12 |  |
@@ -52,11 +52,11 @@
 | Orpi | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | lecture interdite par robots.txt |
 | OYD Gestion | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | page trop lourde |
 | Palisseaux Immobilier | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
-| Paris Attitude (catalogue) | http | 95 | 3728 | 50 | 50 | 0 | 0 | 0 | surface 467, loyer 2958, arrondissement 86, type de bien 36, libre trop tard 128, vente 3 |  |
+| Paris Attitude (catalogue) | pas ce passage | | | | | | | | | |
 | Paris Attitude (studios 30 m²) | http | 5 | 200 | 7 | 7 | 0 | 0 | 0 | loyer 152, arrondissement 15, libre trop tard 25, type de bien 1 |  |
 | Paris Gestion Immobilier | navigateur | 1 | 12 | 0 | 0 | 0 | 0 | 0 | surface 4, loyer 5, hors Paris 2, type de bien 1 |  |
-| Paris Housing | http | 13 | 282 | 24 | 24 | 0 | 0 | 0 | loyer 224, surface 31, arrondissement 3 |  |
-| Paris Seine Immobilier | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | TimeoutError The operation was aborted due to timeout |
+| Paris Housing | pas ce passage | | | | | | | | | |
+| Paris Seine Immobilier | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
 | Parisloc | http | 1 | 7 | 1 | 1 | 0 | 0 | 0 | hors Paris 2, loyer 4 |  |
 | Patrimoine Immo | http | 1 | 6 | 1 | 1 | 0 | 0 | 0 | loyer 4, surface 1 |  |
 | Perenium | http | 1 | 8 | 0 | 0 | 0 | 0 | 0 | loyer 8 |  |
@@ -66,11 +66,15 @@
 | Stéphane Plaza Immobilier | navigateur | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
 | STH Immo | navigateur | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
 
+## Signalées ce passage
+
+- Bien'ici : Paris 12e · 27 m² · 1 099 € — https://www.bienici.com/annonce/location/paris-12e/appartement/1piece/gedeon-34355634
+
 ## Exemple de carte lue par source (pour vérifier la lecture)
 
 - Agesloc : Appartement Paris 2 pièce(s) 47,77 m2 Paris Loyer 1 990 € /mois charges comprises 2 pi è ce(s) 47 m² R é f : 6 → https://www.agesloc.com/annonces/fiches/3-32-35_61863222/appartement-paris-2-piece-s-47-77-m2.html
 - Avant-Garde : Location meublée (réf. 2357) 4 000 € CC/mois 3 pièces meublé - Rue Saint Sulpice 75006 Paris Appartement de 3  → https://avant-garde.immo/biens/2357
-- Bien'ici : DAUCHEZ Administrateurs De Biens 3 Appartement 1 pièce 34 m² 75016 Paris 16e (Auteuil-Nord - Jasmin - Mirabeau → https://www.bienici.com/annonce/location/paris-16e/appartement/1piece/dauchez-38479
+- Bien'ici : LAFORET JULES JOFFRIN 7 Appartement 1 pièce 23 m² 75011 Paris 11e (Belleville - Saint-Maur) 980 € par mois cha → https://www.bienici.com/annonce/location/paris-11e/appartement/1piece/laforet-immo-facile-53077012
 - Cabinet Courtois : Exclusivité Location Bureaux 1 pi è ce - 35m ² - Grenelle PARIS 1 409 € → https://www.cabinetcourtois.com/locations/bureaux-1-piece-35m-grenelle-2540
 - Cabinet Gerloge : 1 / 7 T2 - APPARTEMENT REFAIT A NEUF 75019 Paris 41.00 m² · 2 pièces 1196 € + 100 € charges → https://cabinetgerloge.com/annonces/location/paris/appartement-2-pieces-244
 - Cabinet Michou : location Non soumis Non soumis Place de parking - Grenelle Paris (75007) parking/box Nous vous proposons une p → https://cabinet-michou.vercel.app/annonces/1174
@@ -85,7 +89,6 @@
 - GTF : PARIS - Maison / Villa 23 000 € 262 m² → https://www.gtf.fr/fr/bien-immobilier-paris-louer-pars-viie-appartement-dans-hotel-particulier-avec-jardin-privatif-3367
 - Immotec : Paris 15ème – Village Suisse – Studio – 32 m² – meublé 1 pièces • chambres • 32 m² • Etage 4/6 1 490 € CC Tout → https://agence-immotec.com/louer-un-bien2/paris-15eme-studio-meuble-32m2-village-suisse/
 - IVA Immo : Vente 900 000 € PROPRIÉTÉ DE CARACTÈRE AVEC VUE MER PANORAMIQUE Maison — NONZA - Corse 100 m² 4 pièces 3 ch. → https://ivaimmo.com/biens/13
-- Laforêt : Appartement 1 332 €/mois PARIS (75011) 28 m² • 1 pièce Ascenseur • 1 cave • Balcon • Meublé (nouvel onglet) → https://www.laforet.com/agence-immobiliere/paris12nation/louer/paris-11/appartement-1-piece-53079577
 - Léon Immobilier : Appartement Paris 18 e — Jules Joffrin 1 450 € CC/mois 39,83 m² 2 pièces Etage 1 → https://leonimmobilier.fr/bien/appartement-2-pieces-40-00-m2/
 - LeSiteImmo : Locservice Appartement à louer Studio de 20m2 à louer sur Paris 15 1 100 € CC /mois 55 € / m² 1 pièce • 1 cham → https://www.lesiteimmo.com/louer/appartement-1piece/paris-15-75015/34403520
 - Lodgis : Studio meublé n°10115215 10 m² Louvre 695 € /mois Disponible à partir du 31-05-2027 Paris 1° → https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA15215-rue-de-l-oratoire-appartement-paris-1.mod.html
@@ -94,10 +97,8 @@
 - My Apartment in Paris : 4,500 € /month 3 rooms - 1 bathroom Available now Details 133 m 2 3rd floor - Stairs → https://www.my-apartment-in-paris.com/apt/v151224/
 - Oqoro : Disponible Appartement T2 - location nue 42m² 1 Paris 10eme arrondissement 1 470 € /mois cc → https://www.oqoro.com/location/paris-10/t2-39-rue-de-la-grange-aux-belles-e8caeffa
 - Oralia : 105 € par mois / CC Parking · 5m² Paris (75012) → https://oralia.fr/location/nos-biens-a-louer/ile-de-france/paris-75/paris-75012/parking-paris-75012-fay02080442-903
-- Paris Attitude (catalogue) : 1 bedroom 18m² Notre-Dame de Lorette, Paris 9 1 200 € /Month Available from 03 Jan 2027 Ref. 26905 → https://www.parisattitude.com/rent-apartment/notre-dame-de-lorette,apartment,1-bedroom,26905.aspx
 - Paris Attitude (studios 30 m²) : Studio alcove 30m² Le Marais, Paris 4 1 650 € /Month Available from 01 Jan 2027 Ref. 26766 → https://www.parisattitude.com/rent-apartment/le-marais,apartment,studio-alcove,26766.aspx
 - Paris Gestion Immobilier : Appartement · Cergy Appartement location chambre 14 place du Montoir CERGY 95000 - Cergy Cergy 12,18 m² 1 pièc → https://www.paris-gestion-immobilier.com/property/appartement-location-chambre-14-place-du-montoir-cergy-95000-cergy/
-- Paris Housing : Rent ​ Furnished studio in Paris 7th ​ 1 room / 28.38m² living area without lift €1,500 / mois → https://www.paris-housing.com/rent/studios/140288
 - Parisloc : Studio • 32,93 m ² • 995 € / mois CC ALFORTVILLE (94140) Voir le bien → https://www.parisloc.com/pl_liste.pl?ACTION=DETAIL&NUM=10192
 - Patrimoine Immo : Location meublée 1 380 € / mois Paris 14e 33.81 m² · 1 pièce Disponible à partir du 30/11/2026 → https://patrimoine-immo.com/annonce-immobiliere/48219915-location-appartement-34m2-paris-14/
 - Perenium : STUDIO A LOUER PARIS 16EME ARRONDISSEMENT 35.1 m 2 1 619 € charges comprises par mois → https://www.perenium.eu/fiche-studio-a-louer-paris-16eme-arrondissement-ref-3010877.php
@@ -117,10 +118,11 @@
 - Guy Hoquet (http, réponses : 200×1)
 - Henri Martin Immobilier (navigateur, réponses : 200×1)
 - Imodirect (navigateur, réponses : 403×1) — HTTP 403
+- Laforêt (http, réponses : aucune) — TimeoutError The operation was aborted due to timeout
 - Les Agences de Nohé (http, réponses : 200×1)
 - Orpi (http, réponses : aucune) — lecture interdite par robots.txt
 - OYD Gestion (http, réponses : 200×1) — page trop lourde
 - Palisseaux Immobilier (http, réponses : 200×1)
-- Paris Seine Immobilier (http, réponses : aucune) — TimeoutError The operation was aborted due to timeout
+- Paris Seine Immobilier (http, réponses : 200×1)
 - Stéphane Plaza Immobilier (navigateur, réponses : 403×1) — HTTP 403
 - STH Immo (navigateur, réponses : 403×1) — HTTP 403
