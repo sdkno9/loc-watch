@@ -1,12 +1,12 @@
 # Dernier passage
 
-- Date : samedi 26 décembre 2026 à 08:11 (heure de Paris)
-- Durée : 152 s — 185 requêtes, 10 pages ouvertes au navigateur
-- Sources lues : 53 (dont 35 avec des annonces, 9 avec un problème)
-- Annonces repérées : 6089 — dans les critères : 149 — déjà connues : 148
-- Nouvelles annonces signalées ce passage : 1
+- Date : samedi 26 décembre 2026 à 15:25 (heure de Paris)
+- Durée : 146 s — 185 requêtes, 9 pages ouvertes au navigateur
+- Sources lues : 53 (dont 36 avec des annonces, 9 avec un problème)
+- Annonces repérées : 6106 — dans les critères : 150 — déjà connues : 150
+- Nouvelles annonces signalées ce passage : 0
 - Annonces suivies en mémoire : 134
-- E-mail : envoyé : « Veille location : 1 nouvelle annonce »
+- E-mail : rien à envoyer
 
 ## Par source
 
@@ -14,15 +14,15 @@
 |---|---|---|---|---|---|---|---|---|---|---|
 | Agesloc | http | 1 | 3 | 2 | 2 | 0 | 0 | 0 | loyer 1 |  |
 | Avant-Garde | http | 1 | 7 | 0 | 0 | 0 | 0 | 0 | loyer 7 |  |
-| Bien'ici | navigateur | 1 | 3 | 1 | 0 | 1 | 0 | 0 | arrondissement 1, surface 1 |  |
+| Bien'ici | navigateur | 1 | 4 | 2 | 2 | 0 | 0 | 0 | surface 2 |  |
 | Cabinet Courtois | http | 1 | 1 | 0 | 0 | 0 | 0 | 0 | type de bien 1 |  |
 | Cabinet Gerloge | http | 1 | 25 | 4 | 4 | 0 | 0 | 0 | arrondissement 1, surface 6, loyer 3, type de bien 11 |  |
 | Cabinet KMI | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
 | Cabinet Michou | navigateur | 1 | 1 | 0 | 0 | 0 | 0 | 0 | surface 1 |  |
 | Cabinet Roche | http | 1 | 3 | 0 | 0 | 0 | 0 | 0 | loyer 2, type de bien 1 |  |
 | Cattalan Johnson | http | 1 | 10 | 0 | 0 | 0 | 0 | 0 | loyer 10 |  |
-| CDC Habitat | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | TypeError fetch failed |
-| Century 21 | http | 1 | 20 | 4 | 4 | 0 | 0 | 0 | arrondissement 2, surface 5, loyer 9 |  |
+| CDC Habitat | http | 1 | 16 | 0 | 0 | 0 | 0 | 0 | hors Paris 7, surface 6, loyer 3 |  |
+| Century 21 | http | 1 | 20 | 4 | 4 | 0 | 0 | 0 | loyer 9, arrondissement 2, surface 5 |  |
 | Citya | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
 | Cogeim | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
 | Cosy Home | http | 1 | 9 | 9 | 9 | 0 | 0 | 0 |  |  |
@@ -56,7 +56,7 @@
 | Paris Attitude (studios 30 m²) | http | 5 | 200 | 7 | 7 | 0 | 0 | 0 | loyer 152, arrondissement 15, libre trop tard 25, type de bien 1 |  |
 | Paris Gestion Immobilier | navigateur | 1 | 12 | 0 | 0 | 0 | 0 | 0 | surface 4, loyer 5, hors Paris 2, type de bien 1 |  |
 | Paris Housing | http | 13 | 282 | 24 | 24 | 0 | 0 | 0 | loyer 224, surface 31, arrondissement 3 |  |
-| Paris Seine Immobilier | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
+| Paris Seine Immobilier | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | TimeoutError The operation was aborted due to timeout |
 | Parisloc | http | 1 | 7 | 1 | 1 | 0 | 0 | 0 | hors Paris 2, loyer 4 |  |
 | Patrimoine Immo | http | 1 | 6 | 1 | 1 | 0 | 0 | 0 | loyer 4, surface 1 |  |
 | Perenium | http | 1 | 8 | 0 | 0 | 0 | 0 | 0 | loyer 8 |  |
@@ -66,21 +66,18 @@
 | Stéphane Plaza Immobilier | navigateur | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
 | STH Immo | navigateur | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
 
-## Signalées ce passage
-
-- Bien'ici : Paris 16e · 33 m² · 1 290 € — https://www.bienici.com/annonce/location/paris-16e/appartement/1piece/laforet-immo-facile-53077208
-
 ## Exemple de carte lue par source (pour vérifier la lecture)
 
 - Agesloc : Appartement Paris 2 pièce(s) 47,77 m2 Paris Loyer 1 990 € /mois charges comprises 2 pi è ce(s) 47 m² R é f : 6 → https://www.agesloc.com/annonces/fiches/3-32-35_61863222/appartement-paris-2-piece-s-47-77-m2.html
 - Avant-Garde : Location meublée (réf. 2357) 4 000 € CC/mois 3 pièces meublé - Rue Saint Sulpice 75006 Paris Appartement de 3  → https://avant-garde.immo/biens/2357
-- Bien'ici : 2Y Foncier Conseil 6 Vidéo Appartement 1 pièce 32 m² 75018 Paris 18e (La Chapelle - Marx Dormoy) 1 175 € par m → https://www.bienici.com/annonce/location/paris-18e/appartement/1piece/immo-facile-61734175
+- Bien'ici : DAUCHEZ Administrateurs De Biens 3 Appartement 1 pièce 34 m² 75016 Paris 16e (Auteuil-Nord - Jasmin - Mirabeau → https://www.bienici.com/annonce/location/paris-16e/appartement/1piece/dauchez-38479
 - Cabinet Courtois : Exclusivité Location Bureaux 1 pi è ce - 35m ² - Grenelle PARIS 1 409 € → https://www.cabinetcourtois.com/locations/bureaux-1-piece-35m-grenelle-2540
 - Cabinet Gerloge : 1 / 7 T2 - APPARTEMENT REFAIT A NEUF 75019 Paris 41.00 m² · 2 pièces 1196 € + 100 € charges → https://cabinetgerloge.com/annonces/location/paris/appartement-2-pieces-244
 - Cabinet Michou : location Non soumis Non soumis Place de parking - Grenelle Paris (75007) parking/box Nous vous proposons une p → https://cabinet-michou.vercel.app/annonces/1174
 - Cabinet Roche : Paris (75013) Studio 1 pièce(s) 13.32 m² 1 622 € CC* Voir le bien → https://www.cabinet-roche.fr/location/1-paris/studio/1056-charmant-studio-avec-mezzanine-au-coeur-de-la-butte-aux-cailles-paris-13eme
 - Cattalan Johnson : 18 000 €/mois Location Maison Meublée PARIS 75015 465 m2 10 Pièce(s) Réf : 7630 18 000 €/mois Ajouter à ma sél → https://www.cattalanjohnson.com/fr/details-bien/location-maison-meublee-paris-75015/7630/
-- Century 21 : PARIS 75020 25 m 2 , 2 pièces Ref : 674 Appartement F2 à louer 1 190 € par mois charges comprises Paris 20ème  → https://www.century21.fr/trouver_logement/detail/17147627380/
+- CDC Habitat : Appartement 1 pièce - 4ème étage - 35m² Ascenseur, Eau chaude comprise, Parking RUEIL MALMAISON (92500) 939,27 → https://www.cdc-habitat.fr/annonces-immobilieres/location/ile-de-france/hauts-de-seine/rueil-malmaison/678238
+- Century 21 : PARIS 75004 36,64 m 2 , 2 pièces Ref : 576 Appartement F1 Bis à louer 1 550 € par mois charges comprises PARIS → https://www.century21.fr/trouver_logement/detail/17240088328/
 - Cosy Home : Appartement à louer 1 015 €/mois 31 m² / réf. : 1956 75012 Paris 12ème Disponible le 27/7/26 Ajouter VOIR LE D → https://www.cosyhome.net/detail/appartement/a-louer/paris-12eme-/1015/1956.html
 - Deseyne : T1 Paris 61.67 m² 1 935 €/mois Détails → https://www.deseyne.com/immobilier/appartement-t1-paris-location-fr_LA2886.htm
 - ERA Immobilier : EXCLUSIVITÉ sous compromis sous offre DÉJA VU 17 Appartement 1 p. 1 ch. 26 m² paris 17e arrondissement (75017) → https://www.eraimmobilier.com/annonces/623039
@@ -111,7 +108,6 @@
 ## Sources sans aucune annonce repérée
 
 - Cabinet KMI (http, réponses : 200×1)
-- CDC Habitat (http, réponses : aucune) — TypeError fetch failed
 - Citya (http, réponses : 403×1) — HTTP 403
 - Cogeim (http, réponses : 200×1)
 - CPAB (http, réponses : 200×1)
@@ -125,6 +121,6 @@
 - Orpi (http, réponses : aucune) — lecture interdite par robots.txt
 - OYD Gestion (http, réponses : 200×1) — page trop lourde
 - Palisseaux Immobilier (http, réponses : 200×1)
-- Paris Seine Immobilier (http, réponses : 200×1)
+- Paris Seine Immobilier (http, réponses : aucune) — TimeoutError The operation was aborted due to timeout
 - Stéphane Plaza Immobilier (navigateur, réponses : 403×1) — HTTP 403
 - STH Immo (navigateur, réponses : 403×1) — HTTP 403

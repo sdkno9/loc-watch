@@ -3912,7 +3912,8 @@
    "modeLe": "2026-12-17"
   },
   "Paris Seine Immobilier": {
-   "modeLe": "2026-12-24"
+   "modeLe": "2026-12-24",
+   "enEchecDepuis": "2026-12-26T14:25:25.465Z"
   },
   "Cabinet KMI": {
    "modeLe": "2026-12-24"
@@ -3941,18 +3942,16 @@
    "modeLe": "2026-12-08",
    "mode": "navigateur"
   },
-  "CDC Habitat": {
-   "enEchecDepuis": "2026-12-26T07:11:45.602Z"
-  },
+  "CDC Habitat": {},
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-26T07:11:45.602Z"
+   "dernierPassage": "2026-12-26T14:25:25.465Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-26T07:11:45.602Z"
+   "dernierPassage": "2026-12-26T14:25:25.465Z"
   },
   "Foncia": {
    "enEchecDepuis": "2026-12-26T01:03:41.858Z",
