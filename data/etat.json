@@ -3854,6 +3854,20 @@
    "photo": "https://file.bienici.com/photo/dauchez_38479-2-20261211113148.png",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.bienici.com/annonce/location/paris-16e/appartement/1piece/laforet-immo-facile-53077208": {
+   "source": "Bien'ici",
+   "vuLe": "2026-12-26",
+   "envoye": true,
+   "titre": "Location appartement 1 pièce 33 m², Paris 16e - 1 290 €",
+   "loyer": 1290,
+   "surface": 33,
+   "arr": 16,
+   "meuble": false,
+   "dispo": null,
+   "photo": "https://file.bienici.com/photo/laforet-immo-facile-53077208_media.immo-facile.com_office9_laforet_paris16victorhugo_catalog_images_pr_p_5_3_0_7_7_2_0_8_53077208a.jpg_DATEMAJ_22_12_2026-11_50_35",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
@@ -3927,19 +3941,22 @@
    "modeLe": "2026-12-08",
    "mode": "navigateur"
   },
-  "CDC Habitat": {},
+  "CDC Habitat": {
+   "enEchecDepuis": "2026-12-26T07:11:45.602Z"
+  },
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-26T01:03:41.858Z"
+   "dernierPassage": "2026-12-26T07:11:45.602Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-26T01:03:41.858Z"
+   "dernierPassage": "2026-12-26T07:11:45.602Z"
   },
   "Foncia": {
-   "enEchecDepuis": "2026-12-26T01:03:41.858Z"
+   "enEchecDepuis": "2026-12-26T01:03:41.858Z",
+   "alerte": true
   },
   "Laforêt": {},
   "Orpi": {
