@@ -3889,10 +3889,7 @@
  },
  "sources": {
   "Cabinet Gerloge": {},
-  "GTF": {
-   "enEchecDepuis": "2026-12-27T02:28:21.032Z",
-   "alerte": true
-  },
+  "GTF": {},
   "Paris Gestion Immobilier": {},
   "Agesloc": {},
   "Léon Immobilier": {},
@@ -3929,7 +3926,8 @@
    "modeLe": "2026-12-24"
   },
   "Sogestim": {
-   "modeLe": "2026-12-17"
+   "modeLe": "2026-12-17",
+   "enEchecDepuis": "2026-12-27T16:33:55.597Z"
   },
   "Paris Seine Immobilier": {
    "modeLe": "2026-12-24"
@@ -3961,21 +3959,20 @@
    "modeLe": "2026-12-08",
    "mode": "navigateur"
   },
-  "CDC Habitat": {
-   "enEchecDepuis": "2026-12-27T02:28:21.032Z",
-   "alerte": true
-  },
+  "CDC Habitat": {},
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-27T09:22:10.354Z"
+   "dernierPassage": "2026-12-27T16:33:55.597Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-27T09:22:10.354Z"
+   "dernierPassage": "2026-12-27T16:33:55.597Z"
   },
-  "Foncia": {},
+  "Foncia": {
+   "enEchecDepuis": "2026-12-27T16:33:55.597Z"
+  },
   "Laforêt": {},
   "Orpi": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
