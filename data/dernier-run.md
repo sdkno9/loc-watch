@@ -1,9 +1,9 @@
 # Dernier passage
 
-- Date : dimanche 27 décembre 2026 à 17:33 (heure de Paris)
-- Durée : 151 s — 185 requêtes, 9 pages ouvertes au navigateur
-- Sources lues : 53 (dont 35 avec des annonces, 9 avec un problème)
-- Annonces repérées : 6105 — dans les critères : 149 — déjà connues : 149
+- Date : dimanche 27 décembre 2026 à 21:58 (heure de Paris)
+- Durée : 87 s — 77 requêtes, 9 pages ouvertes au navigateur
+- Sources lues : 51 (dont 34 avec des annonces, 8 avec un problème)
+- Annonces repérées : 2096 — dans les critères : 74 — déjà connues : 74
 - Nouvelles annonces signalées ce passage : 0
 - Annonces suivies en mémoire : 134
 - E-mail : rien à envoyer
@@ -14,7 +14,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|
 | Agesloc | http | 1 | 3 | 2 | 2 | 0 | 0 | 0 | loyer 1 |  |
 | Avant-Garde | http | 1 | 7 | 0 | 0 | 0 | 0 | 0 | loyer 7 |  |
-| Bien'ici | navigateur | 1 | 3 | 1 | 1 | 0 | 0 | 0 | surface 2 |  |
+| Bien'ici | navigateur | 1 | 3 | 0 | 0 | 0 | 0 | 0 | arrondissement 1, surface 2 |  |
 | Cabinet Courtois | http | 1 | 1 | 0 | 0 | 0 | 0 | 0 | type de bien 1 |  |
 | Cabinet Gerloge | http | 1 | 25 | 4 | 4 | 0 | 0 | 0 | arrondissement 1, surface 6, loyer 3, type de bien 11 |  |
 | Cabinet KMI | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
@@ -52,17 +52,17 @@
 | Orpi | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | lecture interdite par robots.txt |
 | OYD Gestion | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | page trop lourde |
 | Palisseaux Immobilier | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
-| Paris Attitude (catalogue) | http | 95 | 3728 | 50 | 50 | 0 | 0 | 0 | surface 467, loyer 2958, arrondissement 86, type de bien 36, libre trop tard 128, vente 3 |  |
+| Paris Attitude (catalogue) | pas ce passage | | | | | | | | | |
 | Paris Attitude (studios 30 m²) | http | 5 | 200 | 7 | 7 | 0 | 0 | 0 | loyer 153, arrondissement 15, libre trop tard 24, type de bien 1 |  |
 | Paris Gestion Immobilier | navigateur | 1 | 12 | 0 | 0 | 0 | 0 | 0 | surface 4, loyer 5, hors Paris 2, type de bien 1 |  |
-| Paris Housing | http | 13 | 282 | 24 | 24 | 0 | 0 | 0 | loyer 224, surface 31, arrondissement 3 |  |
+| Paris Housing | pas ce passage | | | | | | | | | |
 | Paris Seine Immobilier | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
 | Parisloc | http | 1 | 7 | 1 | 1 | 0 | 0 | 0 | hors Paris 2, loyer 4 |  |
 | Patrimoine Immo | http | 1 | 6 | 1 | 1 | 0 | 0 | 0 | loyer 4, surface 1 |  |
 | Perenium | http | 1 | 8 | 0 | 0 | 0 | 0 | 0 | loyer 8 |  |
 | Plusse | http | 1 | 10 | 1 | 1 | 0 | 0 | 0 | vente 3, loyer 4, surface 2 |  |
 | Samcoger | http | 1 | 25 | 1 | 1 | 0 | 0 | 0 | surface 3, loyer 7, type de bien 13, vente 1 |  |
-| Sogestim | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | TimeoutError The operation was aborted due to timeout |
+| Sogestim | http | 1 | 1 | 0 | 0 | 0 | 0 | 0 | surface 1 |  |
 | Stéphane Plaza Immobilier | navigateur | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
 | STH Immo | navigateur | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
 
@@ -70,7 +70,7 @@
 
 - Agesloc : Appartement Paris 2 pièce(s) 47,77 m2 Paris Loyer 1 990 € /mois charges comprises 2 pi è ce(s) 47 m² R é f : 6 → https://www.agesloc.com/annonces/fiches/3-32-35_61863222/appartement-paris-2-piece-s-47-77-m2.html
 - Avant-Garde : Location meublée (réf. 2357) 4 000 € CC/mois 3 pièces meublé - Rue Saint Sulpice 75006 Paris Appartement de 3  → https://avant-garde.immo/biens/2357
-- Bien'ici : Laforêt PARIS 16 PASSY MUETTE 6 Appartement 1 pièce 33 m² 75016 Paris 16e (Passy - Maison de la Radio - Muette → https://www.bienici.com/annonce/location/paris-16e/appartement/1piece/laforet-immo-facile-53077208
+- Bien'ici : Affinity Home 10 Appartement meublé 2 pièces 27 m² 75018 Paris 18e (Barbès - Château Rouge) 1 090 € par mois c → https://www.bienici.com/annonce/location/paris-18e/appartement/2pieces/apimo-87560099
 - Cabinet Courtois : Exclusivité Location Bureaux 1 pi è ce - 35m ² - Grenelle PARIS 1 409 € → https://www.cabinetcourtois.com/locations/bureaux-1-piece-35m-grenelle-2540
 - Cabinet Gerloge : 1 / 7 T2 - APPARTEMENT REFAIT A NEUF 75019 Paris 41.00 m² · 2 pièces 1196 € + 100 € charges → https://cabinetgerloge.com/annonces/location/paris/appartement-2-pieces-244
 - Cabinet Michou : location Non soumis Non soumis Place de parking - Grenelle Paris (75007) parking/box Nous vous proposons une p → https://cabinet-michou.vercel.app/annonces/1174
@@ -94,15 +94,14 @@
 - My Apartment in Paris : 4,500 € /month 3 rooms - 1 bathroom Available now Details 133 m 2 3rd floor - Stairs → https://www.my-apartment-in-paris.com/apt/v151224/
 - Oqoro : Disponible Appartement T2 - location nue 42m² 1 Paris 10eme arrondissement 1 470 € /mois cc → https://www.oqoro.com/location/paris-10/t2-39-rue-de-la-grange-aux-belles-e8caeffa
 - Oralia : 105 € par mois / CC Parking · 5m² Paris (75012) → https://oralia.fr/location/nos-biens-a-louer/ile-de-france/paris-75/paris-75012/parking-paris-75012-fay02080442-903
-- Paris Attitude (catalogue) : 1 bedroom 18m² Notre-Dame de Lorette, Paris 9 1 200 € /Month Available from 04 Jan 2027 Ref. 26905 → https://www.parisattitude.com/rent-apartment/notre-dame-de-lorette,apartment,1-bedroom,26905.aspx
 - Paris Attitude (studios 30 m²) : Studio alcove 30m² Le Marais, Paris 4 1 650 € /Month Available from 02 Jan 2027 Ref. 26766 → https://www.parisattitude.com/rent-apartment/le-marais,apartment,studio-alcove,26766.aspx
 - Paris Gestion Immobilier : Appartement · Cergy Appartement location chambre 14 place du Montoir CERGY 95000 - Cergy Cergy 12,18 m² 1 pièc → https://www.paris-gestion-immobilier.com/property/appartement-location-chambre-14-place-du-montoir-cergy-95000-cergy/
-- Paris Housing : Rent ​ Furnished studio in Paris 7th ​ 1 room / 28.38m² living area without lift €1,500 / mois → https://www.paris-housing.com/rent/studios/140288
 - Parisloc : Studio • 32,93 m ² • 995 € / mois CC ALFORTVILLE (94140) Voir le bien → https://www.parisloc.com/pl_liste.pl?ACTION=DETAIL&NUM=10192
 - Patrimoine Immo : Location meublée 1 380 € / mois Paris 14e 33.81 m² · 1 pièce Disponible à partir du 30/11/2026 → https://patrimoine-immo.com/annonce-immobiliere/48219915-location-appartement-34m2-paris-14/
 - Perenium : STUDIO A LOUER PARIS 16EME ARRONDISSEMENT 35.1 m 2 1 619 € charges comprises par mois → https://www.perenium.eu/fiche-studio-a-louer-paris-16eme-arrondissement-ref-3010877.php
 - Plusse : T1 26 m² Dispo : 22/12/2026 950€ / mois cc Voir Plus > → https://plusse.co/location/10-rue-perrot-malakoff-92240-t1-meuble-950-cc/
 - Samcoger : Appartement Fontenay Aux Roses 1 pièce(s) 12.55 m2 , Fontenay aux roses Loyer 605 € /mois charges comprises 1  → https://www.samcoger.fr/annonces/fiches/3-32-34_61900262/appartement-fontenay-aux-roses-1-piece-s-12-55-m2.html
+- Sogestim : NEUILLY-SUR-SEINE- STUDIO MEUBLE REFAIT A NEUF M° LES SABLONS -Rue Charles Laffitte- dans un immeuble pierre d → https://www.sogestim.fr/annonces/fiches/3-32-34_61903342/neuilly-sur-seine-studio-meuble-refait-a-neuf.html
 
 ## Sources sans aucune annonce repérée
 
@@ -121,6 +120,5 @@
 - OYD Gestion (http, réponses : 200×1) — page trop lourde
 - Palisseaux Immobilier (http, réponses : 200×1)
 - Paris Seine Immobilier (http, réponses : 200×1)
-- Sogestim (http, réponses : aucune) — TimeoutError The operation was aborted due to timeout
 - Stéphane Plaza Immobilier (navigateur, réponses : 403×1) — HTTP 403
 - STH Immo (navigateur, réponses : 403×1) — HTTP 403
