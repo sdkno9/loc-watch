@@ -3890,7 +3890,8 @@
  "sources": {
   "Cabinet Gerloge": {},
   "GTF": {
-   "enEchecDepuis": "2026-12-27T02:28:21.032Z"
+   "enEchecDepuis": "2026-12-27T02:28:21.032Z",
+   "alerte": true
   },
   "Paris Gestion Immobilier": {},
   "Agesloc": {},
@@ -3920,9 +3921,7 @@
   "Marnie Immobilier": {},
   "Deseyne": {},
   "Samcoger": {},
-  "Cabinet Courtois": {
-   "enEchecDepuis": "2026-12-27T02:28:21.032Z"
-  },
+  "Cabinet Courtois": {},
   "CPAB": {
    "modeLe": "2026-12-24"
   },
@@ -3963,17 +3962,18 @@
    "mode": "navigateur"
   },
   "CDC Habitat": {
-   "enEchecDepuis": "2026-12-27T02:28:21.032Z"
+   "enEchecDepuis": "2026-12-27T02:28:21.032Z",
+   "alerte": true
   },
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-26T22:44:51.184Z"
+   "dernierPassage": "2026-12-27T09:22:10.354Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-26T22:44:51.184Z"
+   "dernierPassage": "2026-12-27T09:22:10.354Z"
   },
   "Foncia": {},
   "Laforêt": {},
