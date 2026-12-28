@@ -3899,6 +3899,76 @@
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/4220/photo/_PP_/05_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=6448c91a5e344b8adc23902fe67ece3cd4cce85c&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.century21.fr/trouver_logement/detail/17242157216/": {
+   "source": "Century 21",
+   "vuLe": "2026-12-28",
+   "envoye": true,
+   "titre": "Appartement F2 à louer - 2 pièces - 38,87 m2 - Paris - 75011 - ILE-DE-FRANCE",
+   "loyer": 1250.88,
+   "surface": 38.87,
+   "arr": 11,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://www.century21.fr/imagesBien/s3/202/3332/c21_202_3332_1991_8_1D0A95A0-D228-4D3F-8A46-36AAC3036830.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.laforet.com/agence-immobiliere/paris12garedelyon/louer/paris/appartement-1-piece-53063290": {
+   "source": "Laforêt",
+   "vuLe": "2026-12-28",
+   "envoye": true,
+   "titre": "Location appartement près de PARIS - 1 pièce(s) - 24 m² - 1 045 €/mois",
+   "loyer": 1045,
+   "surface": 24,
+   "arr": 12,
+   "meuble": true,
+   "dispo": "Disponible de suite",
+   "photo": "https://laforetbusiness.laforet-intranet.com/office6/laforet_paris11voltaire/catalog/images/pr_p/5/3/0/6/3/2/9/0/53063290a.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.century21.fr/trouver_logement/detail/17241980983/": {
+   "source": "Century 21",
+   "vuLe": "2026-12-28",
+   "envoye": true,
+   "titre": "Appartement F1 à louer - 1 pièce - 28 m2 - Paris - 75016 - ILE-DE-FRANCE",
+   "loyer": 1050,
+   "surface": 28,
+   "arr": 16,
+   "meuble": null,
+   "dispo": null,
+   "photo": "https://www.century21.fr/imagesBien/s3/202/470/c21_202_470_11429_8_114E0A94-72B0-450D-8F66-815CBC7578EC.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.laforet.com/agence-immobiliere/paris3-marais/louer/paris/appartement-1-piece-53077731": {
+   "source": "Laforêt",
+   "vuLe": "2026-12-28",
+   "envoye": true,
+   "titre": "Location appartement près de PARIS - 1 pièce(s) - 28 m² - 1 300 €/mois",
+   "loyer": 1300,
+   "surface": 28,
+   "arr": 3,
+   "meuble": true,
+   "dispo": "Disponible immédiatement",
+   "photo": "https://laforetbusiness.laforet-intranet.com/office9/laforet_paris3marais/catalog/images/pr_p/5/3/0/7/7/7/3/1/53077731a.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.bienici.com/annonce/location/paris-15e/appartement/1piece/laforet-immo-facile-53076878": {
+   "source": "Bien'ici",
+   "vuLe": "2026-12-28",
+   "envoye": true,
+   "titre": "Location appartement meublé 1 pièce 29 m², Paris 15e - 1 225 €",
+   "loyer": 1225,
+   "surface": 29,
+   "arr": 15,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://file.bienici.com/photo/laforet-immo-facile-53076878_media.immo-facile.com_office9_lfparis15_060923_catalog_images_pr_p_5_3_0_7_6_8_7_8_53076878a.jpg_DATEMAJ_21_12_2026-09_58_23",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
@@ -3972,16 +4042,18 @@
    "modeLe": "2026-12-08",
    "mode": "navigateur"
   },
-  "CDC Habitat": {},
+  "CDC Habitat": {
+   "enEchecDepuis": "2026-12-28T18:54:15.948Z"
+  },
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-28T07:57:58.439Z"
+   "dernierPassage": "2026-12-28T18:54:15.948Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-28T07:57:58.439Z"
+   "dernierPassage": "2026-12-28T18:54:15.948Z"
   },
   "Foncia": {
    "enEchecDepuis": "2026-12-27T16:33:55.597Z",
@@ -4002,10 +4074,7 @@
   },
   "ERA Immobilier": {},
   "Oralia": {},
-  "Stéphane Plaza Immobilier": {
-   "enEchecDepuis": "2026-12-08T21:16:26.804Z",
-   "alerte": true
-  },
+  "Stéphane Plaza Immobilier": {},
   "Bien'ici": {}
  },
  "robots": {
