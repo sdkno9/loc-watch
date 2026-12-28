@@ -1,12 +1,12 @@
 # Dernier passage
 
-- Date : lundi 28 décembre 2026 à 01:56 (heure de Paris)
-- Durée : 325 s — 363 requêtes, 19 pages ouvertes au navigateur
+- Date : lundi 28 décembre 2026 à 08:57 (heure de Paris)
+- Durée : 151 s — 185 requêtes, 9 pages ouvertes au navigateur
 - Sources lues : 53 (dont 36 avec des annonces, 8 avec un problème)
-- Annonces repérées : 6106 — dans les critères : 149 — déjà connues : 148
-- Nouvelles annonces signalées ce passage : 1
+- Annonces repérées : 6106 — dans les critères : 151 — déjà connues : 151
+- Nouvelles annonces signalées ce passage : 0
 - Annonces suivies en mémoire : 135
-- E-mail : envoyé : « Veille location : 1 nouvelle annonce »
+- E-mail : rien à envoyer
 
 ## Par source
 
@@ -14,7 +14,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|
 | Agesloc | http | 1 | 3 | 2 | 2 | 0 | 0 | 0 | loyer 1 |  |
 | Avant-Garde | http | 1 | 7 | 0 | 0 | 0 | 0 | 0 | loyer 7 |  |
-| Bien'ici | navigateur | 1 | 3 | 0 | 0 | 0 | 0 | 0 | surface 3 |  |
+| Bien'ici | navigateur | 1 | 4 | 2 | 2 | 0 | 0 | 0 | surface 2 |  |
 | Cabinet Courtois | http | 1 | 1 | 0 | 0 | 0 | 0 | 0 | type de bien 1 |  |
 | Cabinet Gerloge | http | 1 | 25 | 4 | 4 | 0 | 0 | 0 | arrondissement 1, surface 6, loyer 3, type de bien 11 |  |
 | Cabinet KMI | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
@@ -39,10 +39,10 @@
 | Immotec | http | 1 | 6 | 1 | 1 | 0 | 0 | 0 | loyer 4, type de bien 1 |  |
 | Imodirect | navigateur | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
 | IVA Immo | http | 1 | 1 | 0 | 0 | 0 | 0 | 0 | vente 1 |  |
-| Laforêt | http | 1 | 40 | 5 | 5 | 0 | 0 | 0 | loyer 24, surface 6, arrondissement 5 |  |
+| Laforêt | http | 1 | 39 | 5 | 5 | 0 | 0 | 0 | loyer 25, surface 4, arrondissement 5 |  |
 | Léon Immobilier | http | 1 | 3 | 0 | 0 | 0 | 0 | 0 | loyer 1, type de bien 2 |  |
 | Les Agences de Nohé | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
-| LeSiteImmo | http | 1 | 8 | 0 | 0 | 0 | 0 | 0 | loyer 7, surface 1 |  |
+| LeSiteImmo | http | 1 | 8 | 0 | 0 | 0 | 0 | 0 | loyer 6, surface 2 |  |
 | Lodgis | http | 32 | 1587 | 36 | 36 | 0 | 0 | 0 | surface 406, libre trop tard 178, loyer 962, type de bien 5 |  |
 | Manda | navigateur | 1 | 20 | 0 | 0 | 0 | 0 | 0 | loyer 13, type de bien 4, vente 1, surface 1, arrondissement 1 |  |
 | Marnie Immobilier | http | 1 | 1 | 0 | 0 | 0 | 0 | 0 | loyer 1 |  |
@@ -53,7 +53,7 @@
 | OYD Gestion | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | page trop lourde |
 | Palisseaux Immobilier | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
 | Paris Attitude (catalogue) | http | 95 | 3728 | 50 | 50 | 0 | 0 | 0 | surface 467, loyer 2958, arrondissement 86, type de bien 36, libre trop tard 128, vente 3 |  |
-| Paris Attitude (studios 30 m²) | http | 5 | 200 | 8 | 7 | 1 | 0 | 0 | loyer 152, arrondissement 15, libre trop tard 24, type de bien 1 |  |
+| Paris Attitude (studios 30 m²) | http | 5 | 200 | 8 | 8 | 0 | 0 | 0 | loyer 153, arrondissement 15, libre trop tard 23, type de bien 1 |  |
 | Paris Gestion Immobilier | navigateur | 1 | 12 | 0 | 0 | 0 | 0 | 0 | surface 4, loyer 5, hors Paris 2, type de bien 1 |  |
 | Paris Housing | http | 13 | 282 | 24 | 24 | 0 | 0 | 0 | loyer 224, surface 31, arrondissement 3 |  |
 | Paris Seine Immobilier | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
@@ -66,15 +66,11 @@
 | Stéphane Plaza Immobilier | navigateur | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
 | STH Immo | navigateur | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
 
-## Signalées ce passage
-
-- Paris Attitude (studios 30 m²) : Paris 12e · 29 m² · 1 129 € — https://www.parisattitude.com/rent-apartment/porte-doree,apartment,studio,4220.aspx
-
 ## Exemple de carte lue par source (pour vérifier la lecture)
 
 - Agesloc : Appartement Paris 2 pièce(s) 47,77 m2 Paris Loyer 1 990 € /mois charges comprises 2 pi è ce(s) 47 m² R é f : 6 → https://www.agesloc.com/annonces/fiches/3-32-35_61863222/appartement-paris-2-piece-s-47-77-m2.html
 - Avant-Garde : Location meublée (réf. 2357) 4 000 € CC/mois 3 pièces meublé - Rue Saint Sulpice 75006 Paris Appartement de 3  → https://avant-garde.immo/biens/2357
-- Bien'ici : LAFORET JULES JOFFRIN 7 Appartement 1 pièce 23 m² 75011 Paris 11e (Belleville - Saint-Maur) 980 € par mois cha → https://www.bienici.com/annonce/location/paris-11e/appartement/1piece/laforet-immo-facile-53077012
+- Bien'ici : DAUCHEZ Administrateurs De Biens 3 Appartement 1 pièce 34 m² 75016 Paris 16e (Auteuil-Nord - Jasmin - Mirabeau → https://www.bienici.com/annonce/location/paris-16e/appartement/1piece/dauchez-38479
 - Cabinet Courtois : Exclusivité Location Bureaux 1 pi è ce - 35m ² - Grenelle PARIS 1 409 € → https://www.cabinetcourtois.com/locations/bureaux-1-piece-35m-grenelle-2540
 - Cabinet Gerloge : 1 / 7 T2 - APPARTEMENT REFAIT A NEUF 75019 Paris 41.00 m² · 2 pièces 1196 € + 100 € charges → https://cabinetgerloge.com/annonces/location/paris/appartement-2-pieces-244
 - Cabinet Michou : location Non soumis Non soumis Place de parking - Grenelle Paris (75007) parking/box Nous vous proposons une p → https://cabinet-michou.vercel.app/annonces/1174
@@ -91,7 +87,7 @@
 - IVA Immo : Vente 900 000 € PROPRIÉTÉ DE CARACTÈRE AVEC VUE MER PANORAMIQUE Maison — NONZA - Corse 100 m² 4 pièces 3 ch. → https://ivaimmo.com/biens/13
 - Laforêt : Appartement 1 332 €/mois PARIS (75011) 28 m² • 1 pièce Ascenseur • 1 cave • Balcon • Meublé (nouvel onglet) → https://www.laforet.com/agence-immobiliere/paris12nation/louer/paris-11/appartement-1-piece-53079577
 - Léon Immobilier : Appartement Paris 18 e — Jules Joffrin 1 450 € CC/mois 39,83 m² 2 pièces Etage 1 → https://leonimmobilier.fr/bien/appartement-2-pieces-40-00-m2/
-- LeSiteImmo : Locservice Appartement à louer Appartement de 42m2 à louer sur Paris 17 1 695 € CC /mois 40 € / m² 2 pièces •  → https://www.lesiteimmo.com/louer/appartement-2pieces/paris-17-75017/34405287
+- LeSiteImmo : Locservice Appartement à louer Studio de 13m2 à louer sur Paris 18 750 € CC /mois 58 € / m² 1 pièce • 1 chambr → https://www.lesiteimmo.com/louer/appartement-1piece/paris-18-75018/34407238
 - Lodgis : Studio meublé n°10115215 10 m² Louvre 695 € /mois Disponible à partir du 31-05-2027 Paris 1° → https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA15215-rue-de-l-oratoire-appartement-paris-1.mod.html
 - Manda : À la une Précédent Suivant 2 pièces • 46.35m² • Meublé Paris 75017 1 631 € cc → https://www.manda.fr/flats/location-rue-pierre-rebiere-75017-paris-paris-meublee-46
 - Marnie Immobilier : NEUILLY-SUR-SEINE – Avenue du Roule – 2 pièces meublé NEUILLY-SUR-SEINE – Avenue du Roule – 2 pièces meublé Ma → https://www.marnieimmobilier.com/annonces/fiches/3-32-34_61831070/neuilly-sur-seine-avenue-du-roule-2-pieces-meuble.html
