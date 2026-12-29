@@ -4006,6 +4006,133 @@
    "photo": "https://www.century21.fr/imagesBien/s3/202/69/c21_202_69_33824_8_F669B760-A022-43B4-9D0D-5EC2AA36AB98.jpg",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.parisattitude.com/rent-apartment/reuilly-diderot,apartment,studio-alcove,13077.aspx": {
+   "source": "Paris Attitude (studios 30 m²)",
+   "vuLe": "2026-12-29",
+   "envoye": true,
+   "titre": "Furnished studio alcove - 28m² - Reuilly-Diderot - Paris 12 75012 - 13077 | Paris Attitude",
+   "loyer": 1200,
+   "surface": 28,
+   "arr": 12,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/13077/photo/_PP_/00_rep.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=892ebe60221a24f8a480edd1a53c553596605c71&xyz&width=540&dpr=1.5&force_format=webp&q=70",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.parisattitude.com/rent-apartment/place-monge,apartment,studio,12782.aspx": {
+   "source": "Paris Attitude (studios 30 m²)",
+   "vuLe": "2026-12-29",
+   "envoye": true,
+   "titre": "Furnished studio - 27m² - Place Monge - Paris 5 75005 - 12782 | Paris Attitude",
+   "loyer": 1149,
+   "surface": 27,
+   "arr": 5,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/12782/photo/_PP_/06_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=beb2182241eef5b20cad7ab6d491be878a974ecc&xyz&width=540&dpr=1.5&force_format=webp&q=70",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.parisattitude.com/rent-apartment/victor-hugo,apartment,studio,12914.aspx": {
+   "source": "Paris Attitude (studios 30 m²)",
+   "vuLe": "2026-12-29",
+   "envoye": true,
+   "titre": "Furnished studio - 27m² - Victor Hugo - Paris 16 75016 - 12914 | Paris Attitude",
+   "loyer": 1300,
+   "surface": 27,
+   "arr": 16,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/12914/photo/_PP_/05_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=cfa64ebbb5e6720c99cb0de9129f050c955cfeea&xyz&width=540&dpr=1.5&force_format=webp&q=70",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.parisattitude.com/rent-apartment/belleville,apartment,studio-alcove,15406.aspx": {
+   "source": "Paris Attitude (studios 30 m²)",
+   "vuLe": "2026-12-29",
+   "envoye": true,
+   "titre": "Furnished studio alcove - 30m² - Belleville - Paris 11 75011 - 15406 | Paris Attitude",
+   "loyer": 1290,
+   "surface": 30,
+   "arr": 11,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/15406/photo/_PP_/04_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=ab7630c85808322abe8f047179304b2c89830717&xyz&width=540&dpr=1.5&force_format=webp&q=70",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.parisattitude.com/rent-apartment/boulogne-billancourt,apartment,studio-alcove,20744.aspx": {
+   "source": "Paris Attitude (studios 30 m²)",
+   "vuLe": "2026-12-29",
+   "envoye": false,
+   "titre": "Furnished studio alcove - 29m² - Boulogne-Billancourt 92100 - 20744 | Paris Attitude",
+   "loyer": 1300,
+   "surface": 29,
+   "arr": null,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/20744/photo/_PP_/IMG_9234.jpeg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=3c474679e95f7e7e6273403d1c2c59d7c39852d8&xyz&width=540&dpr=1.5&force_format=webp&q=70",
+   "drapeaux": [],
+   "statut": "ecartee",
+   "raison": "hors Paris"
+  },
+  "https://www.parisattitude.com/rent-apartment/bastille,apartment,studio,14360.aspx": {
+   "source": "Paris Attitude (studios 30 m²)",
+   "vuLe": "2026-12-29",
+   "envoye": true,
+   "titre": "Furnished studio - 31m² - Bastille - Paris 3 75003 - 14360 | Paris Attitude",
+   "loyer": 1180,
+   "surface": 31,
+   "arr": 3,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/14360/photo/_PP_/06_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=bf37a8ff6fab6db6d458c9aab07c34e3bfa90d58&xyz&width=540&dpr=1.5&force_format=webp&q=70",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.parisattitude.com/rent-apartment/belleville,apartment,studio-alcove,14656.aspx": {
+   "source": "Paris Attitude (studios 30 m²)",
+   "vuLe": "2026-12-29",
+   "envoye": true,
+   "titre": "Furnished studio alcove - 28m² - Belleville - Paris 11 75011 - 14656 | Paris Attitude",
+   "loyer": 1230,
+   "surface": 28,
+   "arr": 11,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/14656/photo/_PP_/07_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=17301661dea73a1d8488329ec5bc648b165da823&xyz&width=540&dpr=1.5&force_format=webp&q=70",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.parisattitude.com/rent-apartment/quartier-latin-st-michel,apartment,studio,749.aspx": {
+   "source": "Paris Attitude (studios 30 m²)",
+   "vuLe": "2026-12-29",
+   "envoye": true,
+   "titre": "Furnished studio - 28m² - Latin / Saint-Michel - Paris 5 75005 - 749 | Paris Attitude",
+   "loyer": 1189,
+   "surface": 28,
+   "arr": 5,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/749/photo/_PP_/00_rep.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=16a4c28c2616f7f658d6b61dc6e4fecc7f2f7f61&xyz&width=540&dpr=1.5&force_format=webp&q=70",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.parisattitude.com/rent-apartment/convention,apartment,studio,3810.aspx": {
+   "source": "Paris Attitude (studios 30 m²)",
+   "vuLe": "2026-12-29",
+   "envoye": true,
+   "titre": "Furnished studio - 32m² - Convention - Paris 15 75015 - 3810 | Paris Attitude",
+   "loyer": 1158,
+   "surface": 32,
+   "arr": 15,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/3810/photo/_PP_/04_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=a59435e31276bd6904409a2605e60702cad7677e&xyz&width=540&dpr=1.5&force_format=webp&q=70",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
@@ -4038,9 +4165,7 @@
   "Plusse": {},
   "Marnie Immobilier": {},
   "Deseyne": {},
-  "Samcoger": {
-   "enEchecDepuis": "2026-12-29T02:19:21.080Z"
-  },
+  "Samcoger": {},
   "Cabinet Courtois": {},
   "CPAB": {
    "modeLe": "2026-12-24"
@@ -4083,14 +4208,16 @@
   },
   "CDC Habitat": {},
   "LeSiteImmo": {},
-  "Cosy Home": {},
+  "Cosy Home": {
+   "enEchecDepuis": "2026-12-29T09:57:25.649Z"
+  },
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-29T02:19:21.080Z"
+   "dernierPassage": "2026-12-29T09:57:25.649Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-29T02:19:21.080Z"
+   "dernierPassage": "2026-12-29T09:57:25.649Z"
   },
   "Foncia": {
    "enEchecDepuis": "2026-12-27T16:33:55.597Z",
