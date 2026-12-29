@@ -4133,6 +4133,34 @@
    "photo": "https://cmlgxkkdza.cloudimg.io/_PA_/3810/photo/_PP_/04_liv.jpg?ci_eqs=d2F0PTEmd2F0X3VybD1odHRwczovL2Fzc2V0cy5wYXJpc2F0dGl0dWRlLmNvbS93YXRlcm1hcmsvUGFyaXNBdHRpdHVkZV9rZXlob2xlX3doaXRlX3JnYi5wbmcmd2F0X3NjYWxlPTMwcCZ3YXRfb3BhY2l0eT0wLjI1&ci_seal=a59435e31276bd6904409a2605e60702cad7677e&xyz&width=540&dpr=1.5&force_format=webp&q=70",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://plusse.co/location/86-rue-olivier-de-serres-paris-75015-t1-meuble-1208-54-cc/": {
+   "source": "Plusse",
+   "vuLe": "2026-12-29",
+   "envoye": true,
+   "titre": "Location 86 rue Olivier de Serres Paris 75015 - T1 Meublé - 1150 €CC - Plusse",
+   "loyer": 1150,
+   "surface": 31,
+   "arr": 15,
+   "meuble": true,
+   "dispo": "Disponible à partir du 3 décembre 2026",
+   "photo": "https://plusse.co/wp-content/uploads/1-794.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.laforet.com/agence-immobiliere/paris13-jeannedarc/louer/paris/appartement-1-piece-53082744": {
+   "source": "Laforêt",
+   "vuLe": "2026-12-29",
+   "envoye": true,
+   "titre": "Location appartement près de PARIS - 1 pièce(s) - 26 m² - 1 110 €/mois",
+   "loyer": 1110,
+   "surface": 26,
+   "arr": 13,
+   "meuble": true,
+   "dispo": "Disponible immédiatement",
+   "photo": "https://laforetbusiness.laforet-intranet.com/office9/laforet_paris13jeannedarc_gwe/catalog/images/pr_p/5/3/0/8/2/7/4/4/53082744a.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
@@ -4163,7 +4191,9 @@
    "mode": "navigateur"
   },
   "Plusse": {},
-  "Marnie Immobilier": {},
+  "Marnie Immobilier": {
+   "enEchecDepuis": "2026-12-29T17:53:20.415Z"
+  },
   "Deseyne": {},
   "Samcoger": {},
   "Cabinet Courtois": {},
@@ -4208,16 +4238,14 @@
   },
   "CDC Habitat": {},
   "LeSiteImmo": {},
-  "Cosy Home": {
-   "enEchecDepuis": "2026-12-29T09:57:25.649Z"
-  },
+  "Cosy Home": {},
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-29T09:57:25.649Z"
+   "dernierPassage": "2026-12-29T17:53:20.415Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-29T09:57:25.649Z"
+   "dernierPassage": "2026-12-29T17:53:20.415Z"
   },
   "Foncia": {
    "enEchecDepuis": "2026-12-27T16:33:55.597Z",
