@@ -4181,6 +4181,20 @@
    "photo": "https://www.cosyhome.net/images/canape.jpg",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://www.century21.fr/trouver_logement/detail/17243601908/": {
+   "source": "Century 21",
+   "vuLe": "2026-12-30",
+   "envoye": true,
+   "titre": "Appartement à louer - 2 pièces - 36,35 m2 - Paris - 75012 - ILE-DE-FRANCE",
+   "loyer": 1258,
+   "surface": 36.35,
+   "arr": 12,
+   "meuble": true,
+   "dispo": null,
+   "photo": "https://www.century21.fr/imagesBien/s3/202/3634/c21_202_3634_15697_8_E5342628-30F7-4E09-BF0A-A921FAD42FC9.jpg",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
@@ -4254,16 +4268,18 @@
    "modeLe": "2026-12-08",
    "mode": "navigateur"
   },
-  "CDC Habitat": {},
+  "CDC Habitat": {
+   "enEchecDepuis": "2026-12-30T11:45:45.598Z"
+  },
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-30T03:42:26.157Z"
+   "dernierPassage": "2026-12-30T11:45:45.598Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-30T03:42:26.157Z"
+   "dernierPassage": "2026-12-30T11:45:45.598Z"
   },
   "Foncia": {
    "enEchecDepuis": "2026-12-27T16:33:55.597Z",
