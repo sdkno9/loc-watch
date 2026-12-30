@@ -4187,9 +4187,7 @@
   "Cabinet Gerloge": {},
   "GTF": {},
   "Paris Gestion Immobilier": {},
-  "Agesloc": {
-   "enEchecDepuis": "2026-12-29T23:27:12.299Z"
-  },
+  "Agesloc": {},
   "Léon Immobilier": {},
   "Parisloc": {},
   "Groupe Thisse": {},
@@ -4227,8 +4225,7 @@
    "modeLe": "2026-12-17"
   },
   "Paris Seine Immobilier": {
-   "modeLe": "2026-12-24",
-   "enEchecDepuis": "2026-12-29T23:27:12.299Z"
+   "modeLe": "2026-12-24"
   },
   "Cabinet KMI": {
    "modeLe": "2026-12-24"
@@ -4257,18 +4254,16 @@
    "modeLe": "2026-12-08",
    "mode": "navigateur"
   },
-  "CDC Habitat": {
-   "enEchecDepuis": "2026-12-29T23:27:12.299Z"
-  },
+  "CDC Habitat": {},
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-29T17:53:20.415Z"
+   "dernierPassage": "2026-12-30T03:42:26.157Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-29T17:53:20.415Z"
+   "dernierPassage": "2026-12-30T03:42:26.157Z"
   },
   "Foncia": {
    "enEchecDepuis": "2026-12-27T16:33:55.597Z",
