@@ -4246,11 +4246,41 @@
    "photo": "https://d7b3sch6x3cpd.cloudfront.net/annonces/2d/f8/2b/cc/e6/74/bc/c4/74/b4/51/53/c4/a2/44/50/lg.jpeg",
    "drapeaux": [],
    "statut": "signalee"
+  },
+  "https://fr.foncia.com/location/paris-75012/appartement/331735483.htm": {
+   "source": "Foncia",
+   "vuLe": "2026-12-31",
+   "envoye": true,
+   "titre": "Appartement 2 pièces T2 F2 30 m² à louer - 908.23 €/mois - Paris 12ᵉ (75012)",
+   "loyer": 908.23,
+   "surface": 30,
+   "arr": 12,
+   "meuble": true,
+   "dispo": "Disponibilité Immédiate",
+   "photo": "https://d7b3sch6x3cpd.cloudfront.net/annonces/d9/ba/8c/a3/5a/b4/40/54/fd/4a/2f/93/45/53/b0/88/lg.jpeg",
+   "drapeaux": [],
+   "statut": "signalee"
+  },
+  "https://www.bienici.com/annonce/location/paris-11e/appartement/2pieces/laforet-immo-facile-53069587": {
+   "source": "Bien'ici",
+   "vuLe": "2026-12-31",
+   "envoye": true,
+   "titre": "Location appartement 2 pièces 35 m², Paris 11e - 1 221 €",
+   "loyer": 1221,
+   "surface": 35,
+   "arr": 11,
+   "meuble": false,
+   "dispo": "DISPONIBLE DE SUITE",
+   "photo": "https://file.bienici.com/photo/laforet-immo-facile-53069587_media.immo-facile.com_office6_laforet_paris11voltaire_catalog_images_pr_p_5_3_0_6_9_5_8_7_53069587a.jpg_DATEMAJ_23_12_2026-09_55_49",
+   "drapeaux": [],
+   "statut": "signalee"
   }
  },
  "sources": {
   "Cabinet Gerloge": {},
-  "GTF": {},
+  "GTF": {
+   "enEchecDepuis": "2026-12-31T22:08:01.962Z"
+  },
   "Paris Gestion Immobilier": {},
   "Agesloc": {},
   "Léon Immobilier": {},
@@ -4319,37 +4349,39 @@
    "modeLe": "2026-12-08",
    "mode": "navigateur"
   },
-  "CDC Habitat": {},
+  "CDC Habitat": {
+   "enEchecDepuis": "2026-12-31T22:08:01.962Z"
+  },
   "LeSiteImmo": {},
   "Cosy Home": {},
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-31T16:18:00.244Z"
+   "dernierPassage": "2026-12-31T22:08:01.962Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-31T16:18:00.244Z"
+   "dernierPassage": "2026-12-31T22:08:01.962Z"
   },
-  "Foncia": {
-   "enEchecDepuis": "2026-12-31T07:53:23.277Z",
-   "alerte": true
+  "Foncia": {},
+  "Laforêt": {
+   "enEchecDepuis": "2026-12-31T22:08:01.962Z"
   },
-  "Laforêt": {},
   "Orpi": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
    "alerte": true
   },
   "Century 21": {},
   "Guy Hoquet": {
-   "modeLe": "2026-12-24",
-   "enEchecDepuis": "2026-12-31T16:18:00.244Z"
+   "modeLe": "2026-12-24"
   },
   "Citya": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
    "alerte": true
   },
   "ERA Immobilier": {},
-  "Oralia": {},
+  "Oralia": {
+   "enEchecDepuis": "2026-12-31T22:08:01.962Z"
+  },
   "Stéphane Plaza Immobilier": {},
   "Bien'ici": {}
  },
