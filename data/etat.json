@@ -4325,13 +4325,14 @@
   "Lodgis": {},
   "Paris Attitude (studios 30 m²)": {},
   "Paris Attitude (catalogue)": {
-   "dernierPassage": "2026-12-31T07:53:23.277Z"
+   "dernierPassage": "2026-12-31T16:18:00.244Z"
   },
   "Paris Housing": {
-   "dernierPassage": "2026-12-31T07:53:23.277Z"
+   "dernierPassage": "2026-12-31T16:18:00.244Z"
   },
   "Foncia": {
-   "enEchecDepuis": "2026-12-31T07:53:23.277Z"
+   "enEchecDepuis": "2026-12-31T07:53:23.277Z",
+   "alerte": true
   },
   "Laforêt": {},
   "Orpi": {
@@ -4340,7 +4341,8 @@
   },
   "Century 21": {},
   "Guy Hoquet": {
-   "modeLe": "2026-12-24"
+   "modeLe": "2026-12-24",
+   "enEchecDepuis": "2026-12-31T16:18:00.244Z"
   },
   "Citya": {
    "enEchecDepuis": "2026-12-08T21:16:26.804Z",
