@@ -1,20 +1,20 @@
 # Dernier passage
 
-- Date : vendredi 1 janvier 2027 à 12:45 (heure de Paris)
-- Durée : 148 s — 185 requêtes, 10 pages ouvertes au navigateur
-- Sources lues : 53 (dont 38 avec des annonces, 7 avec un problème)
-- Annonces repérées : 6118 — dans les critères : 141 — déjà connues : 140
-- Nouvelles annonces signalées ce passage : 1
+- Date : vendredi 1 janvier 2027 à 20:45 (heure de Paris)
+- Durée : 151 s — 185 requêtes, 9 pages ouvertes au navigateur
+- Sources lues : 53 (dont 37 avec des annonces, 8 avec un problème)
+- Annonces repérées : 6116 — dans les critères : 138 — déjà connues : 138
+- Nouvelles annonces signalées ce passage : 0
 - Annonces suivies en mémoire : 153
-- E-mail : envoyé : « Veille location : 1 nouvelle annonce »
+- E-mail : rien à envoyer
 
 ## Par source
 
 | Source | Lecture | Pages | Repérées | Dans les critères | Connues | Signalées | Déjà louées | Écartées | Hors critères | Problème |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Agesloc | http | 1 | 3 | 2 | 2 | 0 | 0 | 0 | loyer 1 |  |
+| Agesloc | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | TimeoutError The operation was aborted due to timeout |
 | Avant-Garde | http | 1 | 8 | 0 | 0 | 0 | 0 | 0 | loyer 8 |  |
-| Bien'ici | navigateur | 1 | 2 | 1 | 0 | 1 | 0 | 0 | surface 1 |  |
+| Bien'ici | navigateur | 1 | 1 | 0 | 0 | 0 | 0 | 0 | surface 1 |  |
 | Cabinet Courtois | http | 1 | 1 | 0 | 0 | 0 | 0 | 0 | type de bien 1 |  |
 | Cabinet Gerloge | http | 1 | 22 | 4 | 4 | 0 | 0 | 0 | loyer 2, arrondissement 1, surface 4, type de bien 11 |  |
 | Cabinet KMI | http | 1 | 1 | 0 | 0 | 0 | 0 | 0 | surface 1 |  |
@@ -63,18 +63,13 @@
 | Plusse | http | 1 | 9 | 2 | 2 | 0 | 0 | 0 | loyer 5, vente 1, surface 1 |  |
 | Samcoger | http | 1 | 25 | 0 | 0 | 0 | 0 | 0 | surface 3, loyer 7, type de bien 14, vente 1 |  |
 | Sogestim | http | 1 | 2 | 0 | 0 | 0 | 0 | 0 | surface 1, type de bien 1 |  |
-| Stéphane Plaza Immobilier | navigateur | 1 | 7 | 0 | 0 | 0 | 0 | 0 | surface 2, loyer 5 |  |
+| Stéphane Plaza Immobilier | navigateur | 1 | 9 | 0 | 0 | 0 | 0 | 0 | surface 2, loyer 6, hors Paris 1 |  |
 | STH Immo | navigateur | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
-
-## Signalées ce passage
-
-- Bien'ici : Paris 13e · 26 m² · 1 110 € — https://www.bienici.com/annonce/location/paris-13e/appartement/1piece/laforet-immo-facile-53082744
 
 ## Exemple de carte lue par source (pour vérifier la lecture)
 
-- Agesloc : Appartement Paris 2 pièce(s) 47,77 m2 Paris Loyer 1 990 € /mois charges comprises 2 pi è ce(s) 47 m² R é f : 6 → https://www.agesloc.com/annonces/fiches/3-32-35_61863222/appartement-paris-2-piece-s-47-77-m2.html
 - Avant-Garde : Location meublée (réf. 6951) 2 150 € CC/mois 2 Pièces Meublé - Avenue de Wagram 75017 Paris Appartement de 2 p → https://avant-garde.immo/biens/6951
-- Bien'ici : Laforêt PARIS 13 JEANNE D'ARC 12 Vidéo Appartement meublé 1 pièce 26 m² 75013 Paris 13e (Bibliothèque - Dunois → https://www.bienici.com/annonce/location/paris-13e/appartement/1piece/laforet-immo-facile-53082744
+- Bien'ici : 0 Appartement meublé 1 pièce 22 m² 75013 Paris 13e (Croulebarbe) 1 113 € par mois charges comprises LOCATION M → https://www.bienici.com/annonce/location/paris-13e/appartement/1piece/ag756341-568609799
 - Cabinet Courtois : Exclusivité Location Bureaux 1 pi è ce - 35m ² - Grenelle PARIS 1 409 € → https://www.cabinetcourtois.com/locations/bureaux-1-piece-35m-grenelle-2540
 - Cabinet Gerloge : 1 / 7 PIECES - RUE BARDINET - PARIS 14EME - 2207.94 € CC 75014 Paris 78.49 m² · 4 pièces · DPE D 1978 € + 230  → https://cabinetgerloge.com/annonces/location/paris/appartement-4-pieces-248
 - Cabinet KMI : 6 75016 , Paris Location Disponible Studio, 14 m², Paris 16e 900 € C.C/mois LA3328-KMI – Paris 16ème – La Muet → https://www.cabinet-kmi.com/estate_property/studio-cave-11/
@@ -113,6 +108,7 @@
 
 ## Sources sans aucune annonce repérée
 
+- Agesloc (http, réponses : aucune) — TimeoutError The operation was aborted due to timeout
 - Citya (http, réponses : 403×1) — HTTP 403
 - Cogeim (http, réponses : 200×1)
 - CPAB (http, réponses : 200×1)
