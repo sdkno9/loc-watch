@@ -1,12 +1,12 @@
 # Dernier passage
 
-- Date : vendredi 1 janvier 2027 à 04:09 (heure de Paris)
-- Durée : 255 s — 276 requêtes, 24 pages ouvertes au navigateur
-- Sources lues : 51 (dont 36 avec des annonces, 7 avec un problème)
-- Annonces repérées : 2104 — dans les critères : 71 — déjà connues : 69
-- Nouvelles annonces signalées ce passage : 2
-- Annonces suivies en mémoire : 152
-- E-mail : envoyé : « Veille location : 2 nouvelles annonces »
+- Date : vendredi 1 janvier 2027 à 12:45 (heure de Paris)
+- Durée : 148 s — 185 requêtes, 10 pages ouvertes au navigateur
+- Sources lues : 53 (dont 38 avec des annonces, 7 avec un problème)
+- Annonces repérées : 6118 — dans les critères : 141 — déjà connues : 140
+- Nouvelles annonces signalées ce passage : 1
+- Annonces suivies en mémoire : 153
+- E-mail : envoyé : « Veille location : 1 nouvelle annonce »
 
 ## Par source
 
@@ -14,7 +14,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|
 | Agesloc | http | 1 | 3 | 2 | 2 | 0 | 0 | 0 | loyer 1 |  |
 | Avant-Garde | http | 1 | 8 | 0 | 0 | 0 | 0 | 0 | loyer 8 |  |
-| Bien'ici | navigateur | 1 | 3 | 1 | 1 | 0 | 0 | 0 | surface 2 |  |
+| Bien'ici | navigateur | 1 | 2 | 1 | 0 | 1 | 0 | 0 | surface 1 |  |
 | Cabinet Courtois | http | 1 | 1 | 0 | 0 | 0 | 0 | 0 | type de bien 1 |  |
 | Cabinet Gerloge | http | 1 | 22 | 4 | 4 | 0 | 0 | 0 | loyer 2, arrondissement 1, surface 4, type de bien 11 |  |
 | Cabinet KMI | http | 1 | 1 | 0 | 0 | 0 | 0 | 0 | surface 1 |  |
@@ -24,26 +24,26 @@
 | CDC Habitat | http | 1 | 16 | 0 | 0 | 0 | 0 | 0 | hors Paris 11, surface 5 |  |
 | Century 21 | http | 1 | 20 | 2 | 2 | 0 | 0 | 0 | surface 4, loyer 13, arrondissement 1 |  |
 | Citya | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
-| Cogeim | http | 2 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
+| Cogeim | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
 | Cosy Home | http | 1 | 9 | 9 | 9 | 0 | 0 | 0 |  |  |
-| CPAB | http | 2 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
+| CPAB | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
 | Deseyne | http | 1 | 6 | 0 | 0 | 0 | 0 | 0 | loyer 6 |  |
-| Doly | http | 2 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
+| Doly | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
 | ERA Immobilier | http | 1 | 10 | 0 | 0 | 0 | 0 | 0 | loyer 8, surface 2 |  |
 | Foncia | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
 | Foncière 17 | navigateur | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
 | Groupe Thisse | http | 1 | 6 | 1 | 1 | 0 | 0 | 0 | type de bien 1, loyer 2, surface 2 |  |
 | GTF | http | 1 | 20 | 1 | 1 | 0 | 0 | 0 | vente 1, loyer 15, type de bien 1, surface 2 |  |
-| Guy Hoquet | http | 2 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
+| Guy Hoquet | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
 | Henri Martin Immobilier | navigateur | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
 | Immotec | http | 1 | 6 | 1 | 1 | 0 | 0 | 0 | loyer 4, type de bien 1 |  |
 | Imodirect | navigateur | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | HTTP 403 |
 | IVA Immo | http | 1 | 1 | 0 | 0 | 0 | 0 | 0 | vente 1 |  |
-| Laforêt | http | 1 | 40 | 5 | 5 | 0 | 0 | 0 | arrondissement 7, loyer 23, surface 5 |  |
+| Laforêt | http | 1 | 40 | 5 | 5 | 0 | 0 | 0 | arrondissement 6, loyer 25, surface 4 |  |
 | Léon Immobilier | http | 1 | 3 | 0 | 0 | 0 | 0 | 0 | loyer 1, type de bien 2 |  |
-| Les Agences de Nohé | http | 2 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
+| Les Agences de Nohé | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
 | LeSiteImmo | http | 1 | 8 | 1 | 1 | 0 | 0 | 0 | loyer 7 |  |
-| Lodgis | http | 32 | 1589 | 34 | 33 | 1 | 0 | 0 | surface 407, libre trop tard 180, loyer 955, type de bien 13 |  |
+| Lodgis | http | 32 | 1589 | 34 | 34 | 0 | 0 | 0 | surface 407, libre trop tard 180, loyer 955, type de bien 13 |  |
 | Manda | navigateur | 1 | 20 | 0 | 0 | 0 | 0 | 0 | loyer 15, type de bien 3, vente 1, surface 1 |  |
 | Marnie Immobilier | http | 1 | 1 | 0 | 0 | 0 | 0 | 0 | loyer 1 |  |
 | My Apartment in Paris | http | 1 | 12 | 0 | 0 | 0 | 0 | 0 | loyer 12 |  |
@@ -51,12 +51,12 @@
 | Oralia | http | 1 | 5 | 0 | 0 | 0 | 0 | 0 | type de bien 2, loyer 3 |  |
 | Orpi | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | lecture interdite par robots.txt |
 | OYD Gestion | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  | page trop lourde |
-| Palisseaux Immobilier | http | 2 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
-| Paris Attitude (catalogue) | pas ce passage | | | | | | | | | |
-| Paris Attitude (studios 30 m²) | http | 5 | 200 | 7 | 6 | 1 | 0 | 0 | arrondissement 14, loyer 154, libre trop tard 24, type de bien 1 |  |
+| Palisseaux Immobilier | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
+| Paris Attitude (catalogue) | http | 95 | 3733 | 46 | 46 | 0 | 0 | 0 | surface 469, loyer 2964, arrondissement 87, type de bien 36, libre trop tard 128, vente 3 |  |
+| Paris Attitude (studios 30 m²) | http | 5 | 200 | 7 | 7 | 0 | 0 | 0 | arrondissement 14, loyer 154, libre trop tard 24, type de bien 1 |  |
 | Paris Gestion Immobilier | navigateur | 1 | 12 | 0 | 0 | 0 | 0 | 0 | surface 4, loyer 5, hors Paris 2, type de bien 1 |  |
-| Paris Housing | pas ce passage | | | | | | | | | |
-| Paris Seine Immobilier | http | 2 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
+| Paris Housing | http | 13 | 282 | 24 | 24 | 0 | 0 | 0 | loyer 224, surface 31, arrondissement 3 |  |
+| Paris Seine Immobilier | http | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
 | Parisloc | http | 1 | 7 | 1 | 1 | 0 | 0 | 0 | hors Paris 1, surface 1, loyer 4 |  |
 | Patrimoine Immo | http | 1 | 6 | 0 | 0 | 0 | 0 | 0 | loyer 6 |  |
 | Perenium | http | 1 | 7 | 0 | 0 | 0 | 0 | 0 | loyer 7 |  |
@@ -68,18 +68,13 @@
 
 ## Signalées ce passage
 
-- Lodgis : Paris 15e · 26 m² · 1 250 € — https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA8227-rue-cambronne-appartement-paris-15.mod.html
-- Paris Attitude (studios 30 m²) : Paris 13e · 30 m² · 1 290 € — https://www.parisattitude.com/rent-apartment/porte-quai-d-ivry,apartment,studio,12648.aspx
-
-## Devenues indisponibles (contrôle du jour)
-
-- https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA5830-rue-de-fecamp-appartement-paris-12.mod.html
+- Bien'ici : Paris 13e · 26 m² · 1 110 € — https://www.bienici.com/annonce/location/paris-13e/appartement/1piece/laforet-immo-facile-53082744
 
 ## Exemple de carte lue par source (pour vérifier la lecture)
 
 - Agesloc : Appartement Paris 2 pièce(s) 47,77 m2 Paris Loyer 1 990 € /mois charges comprises 2 pi è ce(s) 47 m² R é f : 6 → https://www.agesloc.com/annonces/fiches/3-32-35_61863222/appartement-paris-2-piece-s-47-77-m2.html
 - Avant-Garde : Location meublée (réf. 6951) 2 150 € CC/mois 2 Pièces Meublé - Avenue de Wagram 75017 Paris Appartement de 2 p → https://avant-garde.immo/biens/6951
-- Bien'ici : BDI GESTION 6 Appartement meublé 1 pièce 25 m² 75002 Paris 2e (Sentier) 1 170 € par mois charges comprises Stu → https://www.bienici.com/annonce/location/paris-2e/appartement/1piece/gedeon-27330491
+- Bien'ici : Laforêt PARIS 13 JEANNE D'ARC 12 Vidéo Appartement meublé 1 pièce 26 m² 75013 Paris 13e (Bibliothèque - Dunois → https://www.bienici.com/annonce/location/paris-13e/appartement/1piece/laforet-immo-facile-53082744
 - Cabinet Courtois : Exclusivité Location Bureaux 1 pi è ce - 35m ² - Grenelle PARIS 1 409 € → https://www.cabinetcourtois.com/locations/bureaux-1-piece-35m-grenelle-2540
 - Cabinet Gerloge : 1 / 7 PIECES - RUE BARDINET - PARIS 14EME - 2207.94 € CC 75014 Paris 78.49 m² · 4 pièces · DPE D 1978 € + 230  → https://cabinetgerloge.com/annonces/location/paris/appartement-4-pieces-248
 - Cabinet KMI : 6 75016 , Paris Location Disponible Studio, 14 m², Paris 16e 900 € C.C/mois LA3328-KMI – Paris 16ème – La Muet → https://www.cabinet-kmi.com/estate_property/studio-cave-11/
@@ -104,8 +99,10 @@
 - My Apartment in Paris : 4,500 € /month 3 rooms - 1 bathroom Available now Details 133 m 2 3rd floor - Stairs → https://www.my-apartment-in-paris.com/apt/v151224/
 - Oqoro : Disponible Appartement T4 - location meublée 146m² 3 Balcon Paris 16eme arrondissement 4 850 € /mois cc → https://www.oqoro.com/location/paris-16/t4-7-rue-guy-de-maupassant-88d49643
 - Oralia : 105 € par mois / CC Parking · 5m² Paris (75012) → https://oralia.fr/location/nos-biens-a-louer/ile-de-france/paris-75/paris-75012/parking-paris-75012-fay02080442-903
+- Paris Attitude (catalogue) : 1 bedroom 18m² Notre-Dame de Lorette, Paris 9 1 200 € /Month Available from 09 Jan 2027 Ref. 26905 → https://www.parisattitude.com/rent-apartment/notre-dame-de-lorette,apartment,1-bedroom,26905.aspx
 - Paris Attitude (studios 30 m²) : Studio 28m² Jules Joffrin - Mairie du 18ème, Paris 18 1 250 € /Month Available from 06 Jan 2027 Ref. 25710 → https://www.parisattitude.com/rent-apartment/jules-joffrin---mairie-du-18eme,apartment,studio,25710.aspx
 - Paris Gestion Immobilier : Appartement · Cergy Appartement location chambre 14 place du Montoir CERGY 95000 - Cergy Cergy 12,18 m² 1 pièc → https://www.paris-gestion-immobilier.com/property/appartement-location-chambre-14-place-du-montoir-cergy-95000-cergy/
+- Paris Housing : Rent ​ Furnished studio in Paris 7th ​ 1 room / 28.38m² living area without lift €1,500 / mois → https://www.paris-housing.com/rent/studios/140288
 - Parisloc : Studio • 32,93 m ² • 995 € / mois CC ALFORTVILLE (94140) Voir le bien → https://www.parisloc.com/pl_liste.pl?ACTION=DETAIL&NUM=10192
 - Patrimoine Immo : Location meublée 1 350 € / mois Paris 18e 28.22 m² · 2 pièces Disponible à partir du 05/12/2026 → https://patrimoine-immo.com/annonce-immobiliere/48173615-location-appartement-28m2-paris-18/
 - Perenium : APPARTEMENT T2 A LOUER PARIS 19EME ARRONDISSEMENT 28.25 m 2 956 € charges comprises par mois → https://www.perenium.eu/fiche-type-2-a-louer-paris-19eme-arrondissement-ref-3010880.php
@@ -117,17 +114,17 @@
 ## Sources sans aucune annonce repérée
 
 - Citya (http, réponses : 403×1) — HTTP 403
-- Cogeim (http, réponses : 200×2)
-- CPAB (http, réponses : 200×2)
-- Doly (http, réponses : 200×2)
+- Cogeim (http, réponses : 200×1)
+- CPAB (http, réponses : 200×1)
+- Doly (http, réponses : 200×1)
 - Foncia (http, réponses : 403×1) — HTTP 403
 - Foncière 17 (navigateur, réponses : 403×1) — HTTP 403
-- Guy Hoquet (http, réponses : 200×2)
+- Guy Hoquet (http, réponses : 200×1)
 - Henri Martin Immobilier (navigateur, réponses : 200×1)
 - Imodirect (navigateur, réponses : 403×1) — HTTP 403
-- Les Agences de Nohé (http, réponses : 200×2)
+- Les Agences de Nohé (http, réponses : 200×1)
 - Orpi (http, réponses : aucune) — lecture interdite par robots.txt
 - OYD Gestion (http, réponses : 200×1) — page trop lourde
-- Palisseaux Immobilier (http, réponses : 200×2)
-- Paris Seine Immobilier (http, réponses : 200×1, 202×1)
+- Palisseaux Immobilier (http, réponses : 200×1)
+- Paris Seine Immobilier (http, réponses : 200×1)
 - STH Immo (navigateur, réponses : 403×1) — HTTP 403
